@@ -16,9 +16,7 @@
 
 <div class="prose">
   <p>
-    <strong>Le jour</strong>, je suis CTO chez Hexa, un venture builder, où je
-    construis TokenX : aider les équipes à devenir vraiment meilleures avec
-    l'IA.
+    <strong>Le jour</strong>, je suis CTO chez Hexa, un venture builder.
   </p>
   <p>
     <strong>Mangeur Perdu</strong>, mon livre sur la nutrition, sort en mars
