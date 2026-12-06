@@ -16,7 +16,7 @@
 
 <div class="prose">
   <p>
-    <strong>Le jour</strong>, je suis CTO chez Hexa, un venture builder.
+    En ce moment, je me consacre entièrement à mes propres projets.
   </p>
   <p>
     <strong>Mangeur Perdu</strong>, mon livre sur la nutrition, sort en mars

@@ -26,8 +26,8 @@
   <p>
     Je m'appelle Vincent Battaglia (le «&nbsp;g&nbsp;» est muet), mais ceux qui me
     connaissent m'appellent Vinch. Je fais de l'informatique depuis le début du
-    siècle et je suis CTO de métier. À côté, je construis des projets qui me
-    tiennent à cœur.
+    siècle et j'ai été CTO de plusieurs startups. Aujourd'hui, je me consacre
+    aux projets qui me tiennent à cœur.
   </p>
 </section>
 
