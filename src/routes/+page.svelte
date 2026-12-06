@@ -1,12 +1,13 @@
 <script lang="ts">
   import { SITE_URL } from "#lib/format.ts";
-  import { projects } from "#lib/projects.ts";
+  import { host, projects } from "#lib/projects.ts";
 
-  const TITLE = "Vinch, les projets de Vincent Battaglia";
+  const TITLE = "Vinch, Vincent Battaglia";
   const DESCRIPTION =
-    "Rehuman, Mangeur Perdu, Encore, Mezzaterra et Chaos Warriors : les projets de Vincent Battaglia.";
+    "Vincent Battaglia, dit Vinch : entrepreneur technique et créatif. Mangeur Perdu, Rehuman, Encore, Mezzaterra, Chaos Warriors.";
 
-  const host = (url: string) => new URL(url).host;
+  const [feature, ...others] = projects;
+  const number = (i: number) => `N°${i + 1}`;
 </script>
 
 <svelte:head>
@@ -21,145 +22,80 @@
   <meta name="twitter:creator" content="@vinchbat" />
 </svelte:head>
 
-<section class="intro">
-  <h1 class="page-title">Vinch</h1>
-  <p>
-    Je m'appelle Vincent Battaglia (le «&nbsp;g&nbsp;» est muet), mais ceux qui me
-    connaissent m'appellent Vinch. Je fais de l'informatique depuis le début du
-    siècle et j'ai été CTO de plusieurs startups. Aujourd'hui, je me consacre
-    aux projets qui me tiennent à cœur.
-  </p>
+<section class="container hero">
+  <div class="hero__text">
+    <p class="label label--accent">Vincent Battaglia, dit Vinch</p>
+    <h1>Entrepreneur technique et créatif. J’invente des produits, <em>et je finis souvent CTO.</em></h1>
+    <p class="hero__intro">
+      Je m'appelle Vincent Battaglia (le «&nbsp;g&nbsp;» est muet), mais ceux qui me connaissent
+      m'appellent Vinch. Je fais de l'informatique depuis le début du siècle et j'ai été CTO de
+      plusieurs startups. Aujourd'hui, je me consacre aux projets qui me tiennent à cœur.
+    </p>
+    <div class="hero__actions">
+      <a class="btn btn--ink" href="/now">Ce que je fais en ce moment <span aria-hidden="true">→</span></a>
+      <a class="text-link" href="#projets">Voir les projets</a>
+    </div>
+  </div>
+  <figure class="portrait">
+    <img src="/vincent.webp" alt="Vincent Battaglia" width="880" height="855" />
+    <figcaption>Battaglia. Le «&nbsp;g&nbsp;» est muet, le reste non.</figcaption>
+  </figure>
 </section>
 
-<section class="projects" aria-label="Projets">
-  {#each projects as project, i (project.id)}
-    <svelte:element
-      this={project.url ? "a" : "div"}
-      href={project.url}
-      target={project.url ? "_blank" : undefined}
-      rel={project.url ? "noopener" : undefined}
-      class="card"
-      class:featured={i === 0}
-    >
-      <div class="visual {project.fit}" style:background={project.background}>
-        <img src={project.image} alt={project.imageAlt} loading={i < 3 ? "eager" : "lazy"} />
-      </div>
-      <div class="text">
-        <h2>{project.name}</h2>
-        <p class="tagline">{project.tagline}</p>
-        <p class="description">{project.description}</p>
-        <p class="link">
-          {#if project.url}
-            {host(project.url)} <span aria-hidden="true">↗</span>
-          {:else}
-            {project.status}
+<section class="projects" id="projets">
+  <div class="container projects__inner">
+    <div class="section-head">
+      <h2>Les projets</h2>
+      <p>Cinq projets, du livre au club de moto.</p>
+    </div>
+
+    <article class="feature">
+      <img
+        class="feature__visual"
+        src={feature.image.src}
+        alt={feature.image.alt}
+        width={feature.image.width}
+        height={feature.image.height}
+      />
+      <div class="feature__body">
+        <p class="label">{number(0)} · À la une</p>
+        <h3>{feature.name}</h3>
+        <p class="feature__hook">{feature.tagline}</p>
+        <p class="feature__desc">{feature.description}</p>
+        <div class="feature__actions">
+          {#if feature.url}
+            <a class="btn btn--ink" href={feature.url}>{host(feature.url)} <span aria-hidden="true">↗</span></a>
           {/if}
-        </p>
+          {#if feature.tag}
+            <span class="tag">{feature.tag}</span>
+          {/if}
+        </div>
       </div>
-    </svelte:element>
-  {/each}
+    </article>
+
+    <div class="cards">
+      {#each others as project, i (project.id)}
+        <article class="card">
+          <div class="card__frame card__frame--{project.frame}">
+            <img
+              src={project.image.src}
+              alt={project.image.alt}
+              width={project.image.width}
+              height={project.image.height}
+              loading="lazy"
+            />
+          </div>
+          <p class="label label--soft">{number(i + 1)}</p>
+          <h3>{project.name}</h3>
+          <p class="card__hook">{project.tagline}</p>
+          <p class="card__desc">{project.description}</p>
+          {#if project.url}
+            <a class="card__link" href={project.url}>{host(project.url)} ↗</a>
+          {:else if project.status}
+            <p class="card__status">{project.status}</p>
+          {/if}
+        </article>
+      {/each}
+    </div>
+  </div>
 </section>
-
-<style>
-  .intro p {
-    max-width: 38rem;
-    font-size: clamp(1.2rem, 2.2vw, 1.45rem);
-    line-height: 1.55;
-    margin-bottom: clamp(3.5rem, 8vw, 6rem);
-  }
-
-  .projects {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: clamp(2.5rem, 5vw, 4rem) clamp(1.5rem, 4vw, 3rem);
-  }
-
-  .card {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-    color: inherit;
-    text-decoration: none;
-  }
-  .card.featured {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: 3fr 2fr;
-    align-items: center;
-    gap: clamp(1.5rem, 4vw, 3rem);
-  }
-
-  .visual {
-    aspect-ratio: 4 / 3;
-    overflow: hidden;
-    border: 1px solid var(--color-line);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .featured .visual {
-    aspect-ratio: 1200 / 630;
-  }
-  .visual img {
-    transition: transform 0.4s ease;
-  }
-  .visual.cover img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-  .visual.contain img {
-    width: 55%;
-    height: 70%;
-    object-fit: contain;
-  }
-  .visual.icon img {
-    width: 45%;
-    height: auto;
-    aspect-ratio: 1;
-    border-radius: 22%;
-  }
-  a.card:hover .visual img {
-    transform: scale(1.03);
-  }
-
-  h2 {
-    font-family: var(--font-serif);
-    font-weight: 400;
-    font-size: clamp(2rem, 3.5vw, 2.6rem);
-    line-height: 1.1;
-    margin-bottom: 0.5rem;
-  }
-  .featured h2 {
-    font-size: clamp(2.4rem, 5vw, 3.6rem);
-  }
-  .tagline {
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-size: 1.25rem;
-    line-height: 1.4;
-    margin-bottom: 0.75rem;
-  }
-  .description {
-    font-size: 1.05rem;
-    line-height: 1.6;
-    color: #333;
-    margin-bottom: 1rem;
-  }
-  .link {
-    font-size: 0.95rem;
-    color: var(--color-muted);
-  }
-  a.card:hover .link {
-    color: var(--color-link);
-  }
-
-  @media (max-width: 48rem) {
-    .projects {
-      grid-template-columns: 1fr;
-    }
-    .card.featured {
-      display: flex;
-    }
-  }
-</style>

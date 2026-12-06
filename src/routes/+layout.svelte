@@ -1,33 +1,35 @@
 <script lang="ts">
-  import "../app.css";
+  import "../styles/tokens.css";
+  import "../styles/site.css";
   import { page } from "$app/state";
 
   let { children } = $props();
 
   const links = [
     { href: "/", label: "Projets" },
-    { href: "/blog", label: "Blog" },
     { href: "/now", label: "Now" },
+    { href: "/blog", label: "Blog" },
   ];
 
-  const isCurrent = (href: string) =>
-    href === "/"
-      ? page.url.pathname === "/"
-      : page.url.pathname.startsWith(href) ||
-        (href === "/blog" && page.url.pathname.startsWith("/article/"));
+  // Sur un article, c'est « Blog » qui est actif.
+  const isCurrent = (href: string) => {
+    const path = page.url.pathname;
+    if (href === "/") return path === "/";
+    if (href === "/blog") return path.startsWith("/blog") || path.startsWith("/article/");
+    return path.startsWith(href);
+  };
 </script>
 
-<header>
-  <div class="bar">
-    <a href="/" class="brand" aria-label="Vinch, accueil">
-      <img src="/logo.svg" alt="" width="48" height="48" />
-      <span>Vinch</span>
-    </a>
-    <nav>
+<svelte:head>
+  <link rel="preload" href="/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+</svelte:head>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="/"><img src="/logo.svg" alt="" width="40" height="40" /><span>Vinch</span></a>
+    <nav class="nav" aria-label="Navigation principale">
       {#each links as link (link.href)}
-        <a href={link.href} aria-current={isCurrent(link.href) ? "page" : undefined}>
-          {link.label}
-        </a>
+        <a href={link.href} aria-current={isCurrent(link.href) ? "page" : undefined}>{link.label}</a>
       {/each}
     </nav>
   </div>
@@ -37,123 +39,36 @@
   {@render children()}
 </main>
 
-<footer>
-  <div class="bar">
-    <span>Vincent Battaglia</span>
-    <div class="social">
-      <a href="https://instagram.com/vinchbat" target="_blank" rel="noopener" aria-label="Instagram">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-          ><path
-            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
-          /></svg
-        >
-      </a>
-      <a href="https://x.com/vinchbat" target="_blank" rel="noopener" aria-label="X">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-          ><path
-            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
-          /></svg
-        >
-      </a>
-      <a href="https://youtube.com/@vinchbat" target="_blank" rel="noopener" aria-label="YouTube">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-          ><path
-            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"
-          /></svg
-        >
-      </a>
-      <a href="/rss.xml" aria-label="Flux RSS">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-          ><path
-            d="M6.503 20.752c0 1.794-1.456 3.248-3.251 3.248-1.796 0-3.252-1.454-3.252-3.248 0-1.794 1.456-3.248 3.252-3.248 1.795.001 3.251 1.454 3.251 3.248zm-6.503-12.572v4.811c6.05.062 10.96 4.966 11.022 11.009h4.817c-.062-8.71-7.118-15.758-15.839-15.82zm0-3.368c10.58.046 19.152 8.594 19.183 19.188h4.817c-.03-13.231-10.755-23.954-24-24v4.812z"
-          /></svg
-        >
-      </a>
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="signature">
+      <img src="/logo.svg" alt="" width="48" height="48" />
+      <div>
+        <span class="signature__name">Vincent Battaglia</span>
+        <span class="signature__role">Entrepreneur technique et créatif.</span>
+      </div>
     </div>
+    <nav class="social" aria-label="Réseaux">
+      <a href="https://instagram.com/vinchbat"
+        ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          ><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" /></svg
+        >Instagram</a
+      >
+      <a href="https://x.com/vinchbat"
+        ><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          ><path d="M4 4l16 16M20 4L4 20" /></svg
+        >X</a
+      >
+      <a href="https://youtube.com/@vinchbat"
+        ><svg aria-hidden="true" width="20" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          ><rect x="2" y="5" width="20" height="14" rx="4" /><path d="M10 9l5 3-5 3z" fill="currentColor" /></svg
+        >YouTube</a
+      >
+      <a href="/rss.xml"
+        ><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          ><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" /><circle cx="5" cy="19" r="1.5" fill="currentColor" /></svg
+        >RSS</a
+      >
+    </nav>
   </div>
 </footer>
-
-<style>
-  .bar {
-    max-width: var(--page-width);
-    margin: 0 auto;
-    padding: 0 var(--gutter);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1.5rem;
-  }
-
-  header {
-    border-bottom: 1px solid var(--color-line);
-  }
-  header .bar {
-    height: 5rem;
-  }
-
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 0.875rem;
-    color: inherit;
-    text-decoration: none;
-    font-family: var(--font-serif);
-    font-size: 1.5rem;
-  }
-  .brand img {
-    width: 3rem;
-    height: 3rem;
-  }
-
-  nav {
-    display: flex;
-    gap: clamp(1rem, 3vw, 2.25rem);
-  }
-  nav a {
-    color: inherit;
-    text-decoration: none;
-    padding: 0.25rem 0;
-    border-bottom: 1px solid transparent;
-  }
-  nav a:hover {
-    color: inherit;
-    border-bottom-color: currentColor;
-  }
-  nav a[aria-current="page"] {
-    border-bottom-color: currentColor;
-  }
-
-  main {
-    max-width: var(--page-width);
-    margin: 0 auto;
-    padding: clamp(3rem, 8vw, 5rem) var(--gutter);
-  }
-
-  footer {
-    border-top: 1px solid var(--color-line);
-    font-size: 0.9rem;
-  }
-  footer .bar {
-    height: 5rem;
-  }
-  .social {
-    display: flex;
-    gap: 1.25rem;
-  }
-  .social a {
-    color: inherit;
-  }
-  .social a:hover {
-    opacity: 0.6;
-  }
-  .social svg {
-    display: block;
-    fill: currentColor;
-  }
-
-  @media (max-width: 30rem) {
-    .brand span {
-      display: none;
-    }
-  }
-</style>

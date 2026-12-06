@@ -1,11 +1,28 @@
 <script lang="ts">
-  import { SITE_URL, formatDate, plainTitle, resolveAsset } from "#lib/format.ts";
+  import { LANGUAGE_NAMES, SITE_URL, formatDate, plainTitle, resolveAsset } from "#lib/format.ts";
 
   let { data } = $props();
 
   const article = $derived(data.article);
   const title = $derived(plainTitle(article.title));
   const image = $derived(resolveAsset(article.image));
+
+  let body: HTMLElement | undefined = $state();
+
+  // Lecteurs YouTube : l'iframe (youtube-nocookie) n'est chargée qu'au clic.
+  $effect(() => {
+    data.html;
+    for (const el of body?.querySelectorAll<HTMLElement>(".video[data-youtube-id]") ?? []) {
+      el.querySelector(".video__play")?.addEventListener("click", () => {
+        const iframe = document.createElement("iframe");
+        iframe.src = `https://www.youtube-nocookie.com/embed/${el.dataset.youtubeId}?autoplay=1`;
+        iframe.title = "Vidéo YouTube";
+        iframe.allow = "autoplay; encrypted-media; picture-in-picture";
+        iframe.allowFullscreen = true;
+        el.replaceChildren(iframe);
+      });
+    }
+  });
 </script>
 
 <svelte:head>
@@ -23,123 +40,43 @@
   <meta name="twitter:title" content={title} />
 </svelte:head>
 
-<article lang={article.language}>
-  <h1>{@html article.title}</h1>
-  <div class="date">{formatDate(article.date)}</div>
-  {#if article.excerpt}
-    <div class="excerpt">{article.excerpt}</div>
-  {/if}
-  <div class="content">
-    {@html data.html}
-  </div>
-</article>
+<div class="container">
+  <article class="article" lang={article.language}>
+    <header class="article__head">
+      <a class="back" href="/blog"><span aria-hidden="true">←</span> Tous les articles</a>
+      <p class="meta">
+        <time datetime={article.date}>{formatDate(article.date)}</time><span aria-hidden="true">·</span><span
+          >{LANGUAGE_NAMES[article.language] ?? article.language}</span
+        >
+      </p>
+      <h1>{@html article.title}</h1>
+      {#if article.excerpt}
+        <p class="standfirst">{article.excerpt}</p>
+      {/if}
+    </header>
 
-<style>
-  article {
-    max-width: 800px;
-  }
-  h1 {
-    font-family: var(--font-serif);
-    font-weight: 400;
-    font-size: clamp(2.5rem, 6vw, 4rem);
-    line-height: 1em;
-    margin-bottom: 0.5rem;
-  }
-  .date {
-    font-size: 1rem;
-    margin-bottom: 3rem;
-    color: #999;
-  }
-  .excerpt {
-    font-size: 1.4rem;
-    line-height: 1.5em;
-    font-weight: 400;
-    margin-bottom: 3rem;
-  }
-  .content {
-    font-size: 1.2rem;
-    line-height: 1.5em;
-    font-weight: 400;
-    /* margin-bottom: 5rem; */
-  }
-  .content :global(p) {
-    margin-bottom: 1.5rem;
-  }
-  .content :global(p:has(> img)) {
-    margin: 3rem 0;
-  }
-  .content :global(ul),
-  .content :global(ol) {
-    padding-left: 4rem;
-    margin-bottom: 1.5rem;
-  }
-  .content :global(ul) {
-    list-style-type: square;
-  }
-  .content :global(li) {
-    margin-bottom: 0.25rem;
-  }
-  .content :global(img) {
-    display: block;
-    max-width: 100%;
-    box-shadow: rgba(0, 0, 0, 0.15) 0px 20px 35px 0px,
-      rgba(0, 0, 0, 0.05) 0px 5px 9px 0px;
-    margin: 0 auto;
-  }
-  .content :global(img) + :global(em) {
-    display: block;
-    padding-top: 0.75rem;
-    color: #999;
-    font-size: 1.2rem;
-    line-height: 1.5rem;
-    text-align: center;
-    font-family: var(--font-serif);
-  }
+    <div class="prose prose--first" bind:this={body}>
+      {@html data.html}
+    </div>
 
-  .content :global(h2) {
-    font-size: 2rem;
-    line-height: 1.25em;
-    margin: 3rem 0px 1.5rem;
-    font-weight: 400;
-    font-family: var(--font-serif);
-  }
-
-  .content :global(pre) {
-    background: #fee;
-    display: block;
-    margin-bottom: 1.5rem;
-    padding: 1.5rem;
-    overflow: auto;
-  }
-
-  .content :global(code) {
-    background: #fee;
-    font-family: "Monaco", monospace;
-    font-size: 0.9em;
-  }
-
-  .content :global(blockquote) {
-    margin: 2rem 0px;
-    padding: 1rem 0px 1rem 3rem;
-    border-left-width: 0.625rem;
-    border-left-style: solid;
-    border-left-color: #ddd;
-    font-style: italic;
-  }
-  .content :global(blockquote) > :global(p:last-child) {
-    margin: 0;
-  }
-
-  .content :global(div.youtube) {
-    margin: 3rem auto;
-    aspect-ratio: 16/9;
-    box-shadow: rgba(0, 0, 0, 0.15) 0px 20px 35px 0px,
-      rgba(0, 0, 0, 0.05) 0px 5px 9px 0px;
-  }
-
-  .content :global(div.youtube) > :global(iframe) {
-    display: block;
-    width: 100%;
-    height: 100%;
-  }
-</style>
+    <footer class="article__end" lang="fr">
+      <div class="author">
+        <img src="/logo.svg" alt="" width="56" height="56" />
+        <div>
+          <span class="author__name">Vincent Battaglia</span>
+          <span class="author__role"
+            >Entrepreneur technique, auteur de <a href="https://mangeurperdu.com">Mangeur Perdu</a>.</span
+          >
+        </div>
+      </div>
+      <nav class="pager" aria-label="Articles voisins">
+        {#if data.previous}
+          <a href="/article/{data.previous.slug}"
+            ><small>← Article précédent</small><span lang={data.previous.language}>{@html data.previous.title}</span></a
+          >
+        {/if}
+        <a href="/blog"><small>Tous les articles →</small><span>{data.total} articles depuis {data.since}</span></a>
+      </nav>
+    </footer>
+  </article>
+</div>

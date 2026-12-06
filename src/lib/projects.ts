@@ -7,16 +7,14 @@ export type Project = {
   url?: string;
   /** Mention affichée à la place du lien, par exemple « Bientôt ». */
   status?: string;
-  image: string;
-  imageAlt: string;
-  /**
-   * `cover` : l'image remplit le cadre ; `contain` : un logo centré sur la couleur de fond ;
-   * `icon` : une icône d'application, aux coins arrondis.
-   */
-  fit: "cover" | "contain" | "icon";
-  background: string;
+  /** Étiquette du projet à la une, par exemple « Livre · mars 2027 ». */
+  tag?: string;
+  image: { src: string; alt: string; width: number; height: number };
+  /** Cadre de la carte (`card__frame--<frame>` dans site.css). Absent pour le projet à la une. */
+  frame?: "rehuman" | "encore" | "mezzaterra" | "chaos";
 };
 
+/** Le premier projet est mis à la une, les suivants sont en cartes. */
 export const projects: Project[] = [
   {
     id: "mangeurperdu",
@@ -25,10 +23,13 @@ export const projects: Project[] = [
     description:
       "Un compte Instagram suivi par plus de 44 000 personnes et un livre chez Thierry Souccar Éditions, en librairie en mars 2027.",
     url: "https://mangeurperdu.com",
-    image: "/projects/mangeurperdu.jpg",
-    imageAlt: "Un homme préhistorique perdu dans un rayon de supermarché",
-    fit: "cover",
-    background: "#d99a3c",
+    tag: "Livre · mars 2027",
+    image: {
+      src: "/projects/mangeurperdu.webp",
+      alt: "Un homme des cavernes perplexe dans un rayon de supermarché",
+      width: 1200,
+      height: 630,
+    },
   },
   {
     id: "rehuman",
@@ -37,11 +38,13 @@ export const projects: Project[] = [
     description:
       "Une masterclass de cinquante leçons, en français et en anglais, sur la façon de vivre à l'époque des machines intelligentes.",
     status: "Bientôt",
-    image: "/projects/rehuman.jpg",
-    imageAlt:
-      "Caspar David Friedrich, Le Voyageur contemplant une mer de nuages",
-    fit: "cover",
-    background: "#0d0c0b",
+    image: {
+      src: "/projects/rehuman.webp",
+      alt: "Le Voyageur contemplant une mer de nuages, Caspar David Friedrich",
+      width: 1091,
+      height: 1400,
+    },
+    frame: "rehuman",
   },
   {
     id: "encore",
@@ -50,10 +53,8 @@ export const projects: Project[] = [
     description:
       "Plus de cent jeux classiques dans le navigateur, sans pub ni abonnement, que je construis avec mes enfants.",
     url: "https://encore.vg",
-    image: "/projects/encore.svg",
-    imageAlt: "Le logo d'Encore",
-    fit: "icon",
-    background: "#0d0e14",
+    image: { src: "/projects/encore.svg", alt: "Logo d'Encore", width: 32, height: 32 },
+    frame: "encore",
   },
   {
     id: "mezzaterra",
@@ -62,10 +63,13 @@ export const projects: Project[] = [
     description:
       "Les vins de trois domaines familiaux des Abruzzes, importés en direct et dégustés sur invitation.",
     url: "https://mezzaterra.be",
-    image: "/projects/mezzaterra.png",
-    imageAlt: "Le logo de Mezzaterra",
-    fit: "cover",
-    background: "#e8e5de",
+    image: {
+      src: "/projects/mezzaterra.webp",
+      alt: "Logo de Mezzaterra",
+      width: 1000,
+      height: 1000,
+    },
+    frame: "mezzaterra",
   },
   {
     id: "chaoswarriors",
@@ -74,9 +78,14 @@ export const projects: Project[] = [
     description:
       "Un club dont je suis le président et, pour l'instant, le seul membre.",
     url: "https://chaoswarriorsmc.com",
-    image: "/projects/chaoswarriors.png",
-    imageAlt: "Le logo de Chaos Warriors",
-    fit: "contain",
-    background: "#ffffff",
+    image: {
+      src: "/projects/chaoswarriors.webp",
+      alt: "Écusson du club Chaos Warriors",
+      width: 800,
+      height: 800,
+    },
+    frame: "chaos",
   },
 ];
+
+export const host = (url: string) => new URL(url).host;

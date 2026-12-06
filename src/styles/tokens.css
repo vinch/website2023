@@ -1,0 +1,104 @@
+/* vinch.be — design tokens ("Carnet d'atelier")
+   Every colour, font and spacing value of the site lives here. */
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("/fonts/fraunces-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("/fonts/fraunces-var-italic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("/fonts/instrument-sans-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("/fonts/instrument-sans-500.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("/fonts/instrument-sans-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/jetbrains-mono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* Site */
+  --paper: #f5f0e7;
+  --paper-deep: #ebe3d5;
+  --line: #d8cebd;
+  --ink: #1c1915;
+  --ink-soft: #5a5248;   /* 6.6:1 on --paper */
+  --accent: #b4432a;     /* 5.4:1 on --paper */
+  --accent-dark: #8f3420;
+  --footer-muted: #b9ae9d;
+  --footer-edge: #3a352f;
+  --code-bg: var(--ink);
+  --code-text: #efe7da;
+  --code-comment: #a39886;
+  --code-keyword: #e7a17a;
+  --code-string: #c9d98f;
+  --video-bg: #17140f;
+
+  /* Projects (brand colours) */
+  --mp: #d98a30;
+  --rh-ink: #0d0c0b;
+  --rh-cream: #f3ede2;
+  --en-night: #0d0e14;
+  --en-green: #c8f23a;
+  --en-pink: #ff5fa8;
+  --mz-teal: #256169;
+  --mz-paper: #e8e5de;
+  --cw: #000000;
+
+  /* Type */
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-text: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-ui: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+
+  --fs-h1: clamp(42px, 5vw, 72px);
+  --fs-h2: clamp(34px, 3.6vw, 52px);
+  --fs-lead: clamp(18px, 1.6vw, 21px);
+  --fs-body: clamp(18px, 1.4vw, 20px);
+  --fs-ui: 15px;
+  --fs-label: 13px;
+
+  /* Spacing */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  /* Layout */
+  --container: 1200px;
+  --measure: 42rem;   /* article text */
+  --wide: 60rem;      /* article images, quotes, videos */
+  --gutter: clamp(20px, 5vw, 64px);
+  --radius-pill: 999px;
+  --tap: 44px;        /* minimum touch target */
+}

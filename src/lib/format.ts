@@ -21,3 +21,16 @@ const formatter = new Intl.DateTimeFormat("fr", {
 export function formatDate(date: string): string {
   return formatter.format(new Date(`${date}T00:00:00Z`));
 }
+
+const dayMonthFormatter = new Intl.DateTimeFormat("fr", {
+  month: "long",
+  day: "numeric",
+  timeZone: "UTC",
+});
+
+/** « 29 novembre », pour les listes groupées par année. */
+export function formatDayMonth(date: string): string {
+  return dayMonthFormatter.format(new Date(`${date}T00:00:00Z`));
+}
+
+export const LANGUAGE_NAMES: Record<string, string> = { fr: "Français", en: "English" };
