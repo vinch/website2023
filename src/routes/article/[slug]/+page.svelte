@@ -1,5 +1,4 @@
 <script lang="ts">
-  import { onMount } from "svelte";
   import { SITE_URL, formatDate, plainTitle, resolveAsset } from "#lib/format.ts";
 
   let { data } = $props();
@@ -7,10 +6,6 @@
   const article = $derived(data.article);
   const title = $derived(plainTitle(article.title));
   const image = $derived(resolveAsset(article.image));
-
-  onMount(() => {
-    document.getElementsByTagName("main")[0].scrollTo(0, 0);
-  });
 </script>
 
 <svelte:head>
@@ -44,9 +39,9 @@
     max-width: 800px;
   }
   h1 {
-    font-family: "IBM Plex Serif", "Georgia", "Times New Roman", Times, serif;
+    font-family: var(--font-serif);
     font-weight: 400;
-    font-size: 4rem;
+    font-size: clamp(2.5rem, 6vw, 4rem);
     line-height: 1em;
     margin-bottom: 0.5rem;
   }
@@ -98,7 +93,7 @@
     font-size: 1.2rem;
     line-height: 1.5rem;
     text-align: center;
-    font-family: "IBM Plex Serif", "Georgia", "Times New Roman", Times, serif;
+    font-family: var(--font-serif);
   }
 
   .content :global(h2) {
@@ -106,7 +101,7 @@
     line-height: 1.25em;
     margin: 3rem 0px 1.5rem;
     font-weight: 400;
-    font-family: "IBM Plex Serif", "Georgia", "Times New Roman", Times, serif;
+    font-family: var(--font-serif);
   }
 
   .content :global(pre) {

@@ -1,14 +1,9 @@
 <script lang="ts">
-  import { onMount } from "svelte";
   import { formatDate } from "#lib/format.ts";
 
   let { data } = $props();
 
   const OG_IMAGE = "https://arweave.net/EjnAIpt6EUtJfhSavQLOjAQiv0ZCdYSfsEB-c7qHIDM";
-
-  onMount(() => {
-    document.getElementsByTagName("main")[0].scrollTo(0, 0);
-  });
 </script>
 
 <svelte:head>
@@ -41,7 +36,7 @@
   />
 </svelte:head>
 
-<h1>Blog</h1>
+<h1 class="page-title">Blog</h1>
 <ul>
   {#each data.articles as article (article.slug)}
     <li>
@@ -52,13 +47,6 @@
 </ul>
 
 <style>
-  h1 {
-    font-family: "IBM Plex Serif", "Georgia", "Times New Roman", Times, serif;
-    font-weight: 400;
-    font-size: 10rem;
-    line-height: 1em;
-    margin-bottom: 5rem;
-  }
   ul {
     list-style: none;
     display: flex;
@@ -82,9 +70,6 @@
     flex: 1;
   }
   @media (max-width: 800px) {
-    h1 {
-      font-size: 8rem;
-    }
     li {
       flex-direction: column;
       margin-bottom: 1rem;

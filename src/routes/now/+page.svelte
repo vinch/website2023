@@ -1,100 +1,58 @@
-<h1>/now</h1>
+<script lang="ts">
+  import { formatDate } from "#lib/format.ts";
 
-<div class="content">
+  const UPDATED = "2026-12-06";
+</script>
+
+<svelte:head>
+  <title>/now, ce que fait Vinch en ce moment</title>
+  <meta
+    name="description"
+    content="Ce que Vincent Battaglia fait en ce moment : son travail, ses projets, sa vie."
+  />
+</svelte:head>
+
+<h1 class="page-title">/now</h1>
+
+<div class="prose">
   <p>
-    Mon nom est Vincent Battaglia (le "g" est muet) mais les gens qui me
-    connaissent depuis longtemps m'appellent "Vinch". Ceux qui ne me connaissent
-    pas depuis longtemps m'appellent "Vince" et je n'aime pas trop (mais je ne
-    leur en tient pas trop rigueur).
+    <strong>Le jour</strong>, je suis CTO chez Hexa, un venture builder, où je
+    construis TokenX : aider les équipes à devenir vraiment meilleures avec
+    l'IA.
   </p>
   <p>
-    Je suis informaticien, spécialisé dans le développement web, depuis très
-    très (très) longtemps (j'ai commencé au début du 21ème siècle). Je suis
-    actuellement le CTO (Chief Technology Officer) de <a
-      href="https://rivamedical.com">Riva</a
-    >, une startup dans le domaine de la santé située en Belgique.
+    <strong>Mangeur Perdu</strong>, mon livre sur la nutrition, sort en mars
+    2027 chez Thierry Souccar Éditions. Une adaptation en BD est en
+    préparation, et je continue à publier sur
+    <a href="https://instagram.com/mangeurperdu">Instagram</a>.
   </p>
   <p>
-    Au niveau de ma vie personnelle, j'ai deux enfants (un garçon et une fille)
-    qui ont bientôt l'âge de me trouver ringard.
+    <strong>Rehuman</strong> : je prépare une masterclass sur la façon de vivre
+    quand le travail prend moins de place.
   </p>
   <p>
-    J'ai énormément de hobbies et de centre d'intérêts, tellement que je vais
-    devoir vous en faire une liste :
+    <strong>Encore</strong> : avec mes enfants, on construit une salle de jeux
+    pour toute la famille sur <a href="https://encore.vg">encore.vg</a>.
   </p>
-  <ul>
-    <li>
-      Je suis fortement intéressé par la nutrition, j'en ai fait <a
-        href="https://www.youtube.com/@vinchbat">plusieurs vidéos sur YouTube</a
-      >
-      et je suis en train d'écrire <a href="/books">un bouquin sur le sujet</a> (plus
-      d'informations bientôt).
-    </li>
-    <li>
-      Je pratique le CrossFit de façon régulière, ainsi que le cyclisme (route
-      et gravel), surtout quand il fait beau.
-    </li>
-    <li>
-      En automne, je suis un mycologue amateur (principalement pour les
-      champignons comestibles, pas spécialement pour ceux qui sont
-      hallucinogènes) et en été je suis un mixologue amateur (je fais plein de
-      bons cocktails et mes spécialités sont la margarita, le pisco sour et
-      l'espresso martini).
-    </li>
-    <li>
-      Je commence à développer une véritable passion pour le survivalisme, avec
-      l’objectif d’être prêt et d’éviter de succomber dès le premier jour d’un
-      éventuel événement apocalyptique (même si la probabilité qu’il survienne
-      de mon vivant reste faible, il mieux vaut être prudent). Dans cette
-      optique, et pour tendre vers une vie autosuffisante, j’ai commencé à
-      stocker des biens essentiels, à m’entraîner au maniement d’armes en tous
-      genres, et à m'intéresser à toutes les facettes de la production
-      alimentaire.
-    </li>
-    <li>
-      Je suis aussi un grand fan de moto, et je suis le président du club <a
-        href="https://chaoswarriorsmc.com">Chaos Warriors</a
-      > (qui compte un seul membre pour le moment = moi).
-    </li>
-  </ul>
+  <p>
+    <strong>Mezzaterra</strong> : j'importe les vins de trois domaines familiaux
+    des Abruzzes, où j'ai aussi une maison.
+  </p>
+  <p>
+    <strong>Côté perso</strong> : deux enfants qui ont désormais l'âge de me
+    trouver ringard. CrossFit quatre à cinq fois par semaine, foot en vétérans,
+    vélo quand il fait beau et moto dès que je peux. Mycologue amateur en
+    automne, mixologue amateur en été (margarita, pisco sour, espresso
+    martini).
+  </p>
 </div>
 
-<p class="last-update">Dernière mise à jour le 28/12/2024</p>
+<p class="updated">Dernière mise à jour le {formatDate(UPDATED)}</p>
 
 <style>
-  h1 {
-    font-family: "IBM Plex Serif", "Georgia", "Times New Roman", Times, serif;
-    font-weight: 400;
-    font-size: 10rem;
-    line-height: 1em;
-    margin-bottom: 5rem;
-  }
-
-  .content {
-    max-width: 800px;
-    font-size: 1.2rem;
-    line-height: 1.5em;
-    font-weight: 400;
-    margin-bottom: 5rem;
-  }
-
-  .content p {
-    margin-bottom: 1.5rem;
-  }
-
-  .content ul {
-    padding-left: 4rem;
-    margin-bottom: 1.5rem;
-    list-style-type: square;
-  }
-
-  .content li {
-    margin-bottom: 0.25rem;
-  }
-
-  .last-update {
-    color: #666;
+  .updated {
+    margin-top: 3rem;
+    color: var(--color-muted);
     font-size: 0.9rem;
-    margin-bottom: 4rem;
   }
 </style>
