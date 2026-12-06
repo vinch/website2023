@@ -1,12 +1,13 @@
-export const load = async ({ fetch, params }: { fetch: any; params: any }) => {
-  const slug = params.slug;
+import { error } from "@sveltejs/kit";
+import { getArticle, listArticles, renderArticle } from "#lib/server/articles.ts";
 
-  const response = await fetch(
-    `${
-      import.meta.env.VITE_API_URL
-    }/5GSxHUHfdIIKYAsdmGUEpuKfbsALB7DlwzyA5W-EnZk/${slug}`
-  );
-  const article = await response.json();
+export function entries() {
+  return listArticles().map(({ slug }) => ({ slug }));
+}
 
-  return { article };
-};
+export function load({ params }) {
+  const found = getArticle(params.slug);
+  if (!found) error(404, "Article introuvable");
+  const { content, ...article } = found;
+  return { article, html: renderArticle(content) };
+}

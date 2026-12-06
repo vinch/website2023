@@ -1,79 +1,42 @@
 <script lang="ts">
   import { onMount } from "svelte";
-  import { marked } from "marked";
-  import { browser } from "$app/environment";
+  import { SITE_URL, formatDate, plainTitle, resolveAsset } from "#lib/format.ts";
 
-  export let data: any;
+  let { data } = $props();
 
-  const article = data.article;
-
-  const ARWEAVE_GATEWAY_URL = import.meta.env.VITE_ARWEAVE_GATEWAY_URL;
+  const article = $derived(data.article);
+  const title = $derived(plainTitle(article.title));
+  const image = $derived(resolveAsset(article.image));
 
   onMount(() => {
-    if (browser) {
-      document.getElementsByTagName("main")[0].scrollTo(0, 0);
-    }
-  });
-
-  const renderer = new marked.Renderer();
-
-  renderer.link = (href, title, text) => {
-    return `<a href="${href}" rel="external">${text}</a>`;
-  };
-
-  marked.setOptions({
-    renderer,
+    document.getElementsByTagName("main")[0].scrollTo(0, 0);
   });
 </script>
 
 <svelte:head>
-  <title>{article.title.replace(/&nbsp;/g, " ")}</title>
+  <title>{title}</title>
   <meta name="description" content={article.excerpt} />
   <meta property="og:description" content={article.excerpt} />
-  <meta
-    property="og:image"
-    content={article.featureImage.replace("ar://", `${ARWEAVE_GATEWAY_URL}/`)}
-  />
-  <meta property="og:title" content={article.title.replace(/&nbsp;/g, " ")} />
+  <meta property="og:image" content={image} />
+  <meta property="og:title" content={title} />
   <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://vinch.be/article/{article.id}" />
+  <meta property="og:url" content="{SITE_URL}/article/{article.slug}" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:creator" content="@vinchbat" />
   <meta name="twitter:description" content={article.excerpt} />
-  <meta
-    name="twitter:image:src"
-    content={article.featureImage.replace("ar://", `${ARWEAVE_GATEWAY_URL}/`)}
-  />
-  <meta name="twitter:title" content={article.title.replace(/&nbsp;/g, " ")} />
+  <meta name="twitter:image:src" content={image} />
+  <meta name="twitter:title" content={title} />
 </svelte:head>
 
-<article>
+<article lang={article.language}>
   <h1>{@html article.title}</h1>
-  <div class="date">
-    {new Intl.DateTimeFormat("fr", {
-      year: "numeric",
-      month: "long",
-      day: "numeric",
-    }).format(article.publishDate)}
-  </div>
+  <div class="date">{formatDate(article.date)}</div>
   {#if article.excerpt}
     <div class="excerpt">{article.excerpt}</div>
   {/if}
   <div class="content">
-    {@html marked.parse(
-      article.content
-        .replaceAll("ar://", `${ARWEAVE_GATEWAY_URL}/`)
-        .replace(
-          /\nhttps\:\/\/www\.youtube\.com\/watch\?v=([a-zA-Z0-9_]+)\n/g,
-          '\n<div class="youtube"><iframe src="//www.youtube.com/embed/$1" frameborder="0" allowfullscreen></iframe></div>\n'
-        )
-    )}
+    {@html data.html}
   </div>
-  <!-- <div class="arweave">
-    <a href="{ARWEAVE_GATEWAY_URL}/{article.txId}" target="_blank"
-      >View on Arweave →</a
-    >
-  </div> -->
 </article>
 
 <style>

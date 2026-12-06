@@ -1,15 +1,13 @@
 <script lang="ts">
   import { onMount } from "svelte";
-  import { browser } from "$app/environment";
+  import { formatDate } from "#lib/format.ts";
 
-  export let data: any;
+  let { data } = $props();
 
-  const ARWEAVE_GATEWAY_URL = import.meta.env.VITE_ARWEAVE_GATEWAY_URL;
+  const OG_IMAGE = "https://arweave.net/EjnAIpt6EUtJfhSavQLOjAQiv0ZCdYSfsEB-c7qHIDM";
 
   onMount(() => {
-    if (browser) {
-      document.getElementsByTagName("main")[0].scrollTo(0, 0);
-    }
+    document.getElementsByTagName("main")[0].scrollTo(0, 0);
   });
 </script>
 
@@ -22,7 +20,7 @@
   />
   <meta
     property="og:image"
-    content={`${ARWEAVE_GATEWAY_URL}/EjnAIpt6EUtJfhSavQLOjAQiv0ZCdYSfsEB-c7qHIDM`}
+    content={OG_IMAGE}
   />
   <meta property="og:title" content="Le blog de Vincent Battaglia, aka Vinch" />
   <meta property="og:type" content="website" />
@@ -35,7 +33,7 @@
   />
   <meta
     name="twitter:image:src"
-    content={`${ARWEAVE_GATEWAY_URL}/EjnAIpt6EUtJfhSavQLOjAQiv0ZCdYSfsEB-c7qHIDM`}
+    content={OG_IMAGE}
   />
   <meta
     name="twitter:title"
@@ -45,16 +43,10 @@
 
 <h1>Blog</h1>
 <ul>
-  {#each data.articles as article}
+  {#each data.articles as article (article.slug)}
     <li>
-      <span
-        >{new Intl.DateTimeFormat("fr", {
-          year: "numeric",
-          month: "long",
-          day: "numeric",
-        }).format(article.publishDate)}</span
-      >
-      <strong><a href="/article/{article.id}">{@html article.title}</a></strong>
+      <span>{formatDate(article.date)}</span>
+      <strong><a href="/article/{article.slug}">{@html article.title}</a></strong>
     </li>
   {/each}
 </ul>
