@@ -37,7 +37,7 @@
     </div>
   </div>
   <figure class="portrait">
-    <img src="/vincent.webp" alt="Vincent Battaglia" width="880" height="855" />
+    <img src="/vincent.webp" alt="Vincent Battaglia" width="880" height="880" />
     <figcaption>Battaglia. Le «&nbsp;g&nbsp;» est muet, le reste non.</figcaption>
   </figure>
 </section>
