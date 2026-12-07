@@ -25,10 +25,10 @@ export const projects: Project[] = [
     url: "https://mangeurperdu.com",
     tag: "Livre · mars 2027",
     image: {
-      src: "/projects/mangeurperdu-livre.webp",
-      alt: "Le livre Mangeur Perdu",
+      src: "/projects/mangeurperdu.webp",
+      alt: "Un homme des cavernes perplexe dans un rayon de supermarché",
       width: 1200,
-      height: 900,
+      height: 630,
     },
   },
   {
