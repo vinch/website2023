@@ -58,7 +58,7 @@
         <p class="label">{number(0)} · À la une</p>
         <h3>{feature.name}</h3>
         <p class="feature__hook">{feature.tagline}</p>
-        <p class="feature__desc">{feature.description}</p>
+        <p class="feature__desc">{@html feature.description}</p>
         <div class="feature__actions">
           {#if feature.url}
             <a class="btn btn--ink" href={feature.url}>{host(feature.url)} <span aria-hidden="true">↗</span></a>
@@ -85,7 +85,7 @@
           <p class="label label--soft">{number(i + 1)}</p>
           <h3>{project.name}</h3>
           <p class="card__hook">{project.tagline}</p>
-          <p class="card__desc">{project.description}</p>
+          <p class="card__desc">{@html project.description}</p>
           {#if project.url}
             <a class="card__link" href={project.url}>{host(project.url)} ↗</a>
           {:else if project.status}

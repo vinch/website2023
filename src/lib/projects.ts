@@ -2,6 +2,7 @@ export type Project = {
   id: string;
   name: string;
   tagline: string;
+  /** HTML court (liens autorisés), rendu tel quel. */
   description: string;
   /** Adresse publique, absente tant que le projet n'est pas lancé. */
   url?: string;
@@ -21,7 +22,7 @@ export const projects: Project[] = [
     name: "Mangeur Perdu",
     tagline: "Bien manger ne devrait pas être compliqué.",
     description:
-      "Un compte Instagram suivi par plus de 44 000 personnes et un livre chez Thierry Souccar Éditions, en librairie en mars 2027.",
+      'Un <a href="https://instagram.com/mangeurperdu">compte Instagram</a> suivi par plus de 40 000 personnes et un livre chez Thierry Souccar Éditions, en librairie en mars 2027.',
     url: "https://mangeurperdu.com",
     tag: "Livre · mars 2027",
     image: {
