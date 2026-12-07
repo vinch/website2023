@@ -58,11 +58,32 @@ export function getArticle(slug: string): Article | undefined {
   return articles.find((a) => a.slug === slug);
 }
 
+const escapeAttr = (text: string) =>
+  text.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
+
 const markdown = new Marked({
   renderer: {
     // Tous les liens des articles s'ouvrent comme des liens externes.
     link({ href, tokens }) {
       return `<a href="${href}" rel="external">${this.parser.parseInline(tokens)}</a>`;
+    },
+    // Un paragraphe qui ne contient qu'une image, suivie ou non d'une légende
+    // en italique, devient une figure.
+    paragraph({ tokens }) {
+      const parts = tokens.filter((t) => !(t.type === "text" && !t.raw.trim()));
+      const [image, caption] = parts;
+      if (
+        image?.type === "image" &&
+        (parts.length === 1 || (parts.length === 2 && caption.type === "em"))
+      ) {
+        const img = `<img src="${escapeAttr(image.href)}" alt="${escapeAttr(image.text)}" loading="lazy">`;
+        const figcaption =
+          caption && "tokens" in caption && caption.tokens
+            ? `<figcaption>${this.parser.parseInline(caption.tokens)}</figcaption>`
+            : "";
+        return `<figure class="figure">${img}${figcaption}</figure>\n`;
+      }
+      return `<p>${this.parser.parseInline(tokens)}</p>\n`;
     },
   },
 });
@@ -70,14 +91,13 @@ const markdown = new Marked({
 const YOUTUBE_LINE =
   /\nhttps:\/\/www\.youtube\.com\/watch\?v=([a-zA-Z0-9_-]+)\n/g;
 
+// Le lecteur YouTube n'est chargé qu'au clic (voir la page article).
+const VIDEO_HTML =
+  '\n<div class="video" data-youtube-id="$1"><button class="video__play" type="button" aria-label="Lire la vidéo"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l12 7-12 7z"/></svg></button></div>\n';
+
 /** HTML d'un article. Avec `embeds`, une ligne YouTube seule devient un lecteur intégré. */
 export function renderArticle(content: string, { embeds = true } = {}): string {
   let source = resolveAsset(content);
-  if (embeds) {
-    source = source.replace(
-      YOUTUBE_LINE,
-      '\n<div class="youtube"><iframe src="https://www.youtube.com/embed/$1" title="YouTube" frameborder="0" allowfullscreen></iframe></div>\n',
-    );
-  }
+  if (embeds) source = source.replace(YOUTUBE_LINE, VIDEO_HTML);
   return markdown.parse(source, { async: false });
 }

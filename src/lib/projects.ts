@@ -1,0 +1,91 @@
+export type Project = {
+  id: string;
+  name: string;
+  tagline: string;
+  description: string;
+  /** Adresse publique, absente tant que le projet n'est pas lancé. */
+  url?: string;
+  /** Mention affichée à la place du lien, par exemple « Bientôt ». */
+  status?: string;
+  /** Étiquette du projet à la une, par exemple « Livre · mars 2027 ». */
+  tag?: string;
+  image: { src: string; alt: string; width: number; height: number };
+  /** Cadre de la carte (`card__frame--<frame>` dans site.css). Absent pour le projet à la une. */
+  frame?: "rehuman" | "encore" | "mezzaterra" | "chaos";
+};
+
+/** Le premier projet est mis à la une, les suivants sont en cartes. */
+export const projects: Project[] = [
+  {
+    id: "mangeurperdu",
+    name: "Mangeur Perdu",
+    tagline: "Bien manger ne devrait pas être compliqué.",
+    description:
+      "Un compte Instagram suivi par plus de 44 000 personnes et un livre chez Thierry Souccar Éditions, en librairie en mars 2027.",
+    url: "https://mangeurperdu.com",
+    tag: "Livre · mars 2027",
+    image: {
+      src: "/projects/mangeurperdu.webp",
+      alt: "Un homme des cavernes perplexe dans un rayon de supermarché",
+      width: 1200,
+      height: 630,
+    },
+  },
+  {
+    id: "rehuman",
+    name: "Rehuman",
+    tagline: "Learn to live again.",
+    description:
+      "Une masterclass de cinquante leçons, en français et en anglais, sur la façon de vivre à l'époque des machines intelligentes.",
+    status: "Bientôt",
+    image: {
+      src: "/projects/rehuman.webp",
+      alt: "Le Voyageur contemplant une mer de nuages, Caspar David Friedrich",
+      width: 1091,
+      height: 1400,
+    },
+    frame: "rehuman",
+  },
+  {
+    id: "encore",
+    name: "Encore",
+    tagline: "Une salle de jeux pour toute la famille.",
+    description:
+      "Plus de cent jeux classiques dans le navigateur, sans pub ni abonnement, que je construis avec mes enfants.",
+    url: "https://encore.vg",
+    image: { src: "/projects/encore.svg", alt: "Logo d'Encore", width: 32, height: 32 },
+    frame: "encore",
+  },
+  {
+    id: "mezzaterra",
+    name: "Mezzaterra",
+    tagline: "Les vins des Abruzzes, en petit comité.",
+    description:
+      "Les vins de trois domaines familiaux des Abruzzes, importés en direct et dégustés sur invitation.",
+    url: "https://mezzaterra.be",
+    image: {
+      src: "/projects/mezzaterra.webp",
+      alt: "Logo de Mezzaterra",
+      width: 1000,
+      height: 1000,
+    },
+    frame: "mezzaterra",
+  },
+  {
+    id: "chaoswarriors",
+    name: "Chaos Warriors",
+    tagline: "Un club de moto.",
+    description:
+      "Un club dont je suis le président et, pour l'instant, le seul membre.",
+    url: "https://chaoswarriorsmc.com",
+    image: {
+      src: "/projects/chaoswarriors.webp",
+      alt: "Écusson du club Chaos Warriors",
+      width: 800,
+      height: 800,
+    },
+    frame: "chaos",
+  },
+];
+
+export const host = (url: string) => new URL(url).host;
