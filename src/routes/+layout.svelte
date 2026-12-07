@@ -7,7 +7,6 @@
 
   const links = [
     { href: "/", label: "Projets" },
-    { href: "/now", label: "Now" },
     { href: "/blog", label: "Blog" },
   ];
 
@@ -49,25 +48,25 @@
       </div>
     </div>
     <nav class="social" aria-label="Réseaux">
-      <a href="https://instagram.com/vinchbat"
-        ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+      <a href="https://instagram.com/vinchbat" aria-label="Instagram" title="Instagram"
+        ><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
           ><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" /></svg
-        >Instagram</a
+        ></a
       >
-      <a href="https://x.com/vinchbat"
-        ><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      <a href="https://x.com/vinchbat" aria-label="X" title="X"
+        ><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
           ><path d="M4 4l16 16M20 4L4 20" /></svg
-        >X</a
+        ></a
       >
-      <a href="https://youtube.com/@vinchbat"
-        ><svg aria-hidden="true" width="20" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+      <a href="https://youtube.com/@vinchbat" aria-label="YouTube" title="YouTube"
+        ><svg aria-hidden="true" width="24" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
           ><rect x="2" y="5" width="20" height="14" rx="4" /><path d="M10 9l5 3-5 3z" fill="currentColor" /></svg
-        >YouTube</a
+        ></a
       >
-      <a href="/rss.xml"
-        ><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      <a href="/rss.xml" aria-label="RSS" title="RSS"
+        ><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
           ><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" /><circle cx="5" cy="19" r="1.5" fill="currentColor" /></svg
-        >RSS</a
+        ></a
       >
     </nav>
   </div>

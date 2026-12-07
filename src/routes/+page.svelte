@@ -24,7 +24,6 @@
 
 <section class="container hero">
   <div class="hero__text">
-    <p class="label label--accent">Vincent Battaglia, dit Vinch</p>
     <h1>Entrepreneur technique et créatif. J’invente des produits <em>et je les construis.</em></h1>
     <p class="hero__intro">
       Je m'appelle Vincent Battaglia (le «&nbsp;g&nbsp;» est muet), mais ceux qui me connaissent
@@ -32,13 +31,11 @@
       plusieurs startups. Aujourd'hui, je me consacre aux projets qui me tiennent à cœur.
     </p>
     <div class="hero__actions">
-      <a class="btn btn--ink" href="/now">Ce que je fais en ce moment <span aria-hidden="true">→</span></a>
-      <a class="text-link" href="#projets">Voir les projets</a>
+      <a class="btn btn--ink" href="#projets">Voir les projets <span aria-hidden="true">↓</span></a>
     </div>
   </div>
   <figure class="portrait">
     <img src="/vincent.webp" alt="Vincent Battaglia" width="880" height="880" />
-    <figcaption>Battaglia. Le «&nbsp;g&nbsp;» est muet, le reste non.</figcaption>
   </figure>
 </section>
 
@@ -61,7 +58,7 @@
         <p class="label">{number(0)} · À la une</p>
         <h3>{feature.name}</h3>
         <p class="feature__hook">{feature.tagline}</p>
-        <p class="feature__desc">{feature.description}</p>
+        <p class="feature__desc">{@html feature.description}</p>
         <div class="feature__actions">
           {#if feature.url}
             <a class="btn btn--ink" href={feature.url}>{host(feature.url)} <span aria-hidden="true">↗</span></a>
@@ -88,7 +85,7 @@
           <p class="label label--soft">{number(i + 1)}</p>
           <h3>{project.name}</h3>
           <p class="card__hook">{project.tagline}</p>
-          <p class="card__desc">{project.description}</p>
+          <p class="card__desc">{@html project.description}</p>
           {#if project.url}
             <a class="card__link" href={project.url}>{host(project.url)} ↗</a>
           {:else if project.status}
