@@ -58,6 +58,11 @@
           ><path d="M4 4l16 16M20 4L4 20" /></svg
         ></a
       >
+      <a href="https://www.linkedin.com/in/vinch" aria-label="LinkedIn" title="LinkedIn"
+        ><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          ><rect x="3" y="3" width="18" height="18" rx="4" /><path d="M8 10.5V16M8 7.5v.01M12 16v-5.5M12 13a2.5 2.5 0 0 1 5 0v3" stroke-linecap="round" /></svg
+        ></a
+      >
       <a href="https://youtube.com/@vinchbat" aria-label="YouTube" title="YouTube"
         ><svg aria-hidden="true" width="24" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
           ><rect x="2" y="5" width="20" height="14" rx="4" /><path d="M10 9l5 3-5 3z" fill="currentColor" /></svg

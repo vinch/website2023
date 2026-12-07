@@ -16,12 +16,6 @@
     }
     return groups;
   });
-
-  const summary = $derived.by(() => {
-    const first = data.articles.at(-1)?.date.slice(0, 4);
-    const last = data.articles[0]?.date.slice(0, 4);
-    return `${data.articles.length} articles, de ${first} à ${last}, en français et en anglais.`;
-  });
 </script>
 
 <svelte:head>
@@ -56,10 +50,7 @@
 
 <div class="container page">
   <div class="blog-head">
-    <div>
-      <h1>Le blog</h1>
-      <p>{summary}</p>
-    </div>
+    <h1>Le blog</h1>
     <a class="btn btn--outline" href="/rss.xml"
       ><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
         ><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" /><circle cx="5" cy="19" r="1.5" fill="currentColor" /></svg
