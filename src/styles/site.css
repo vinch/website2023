@@ -52,6 +52,19 @@ a:hover { color: var(--accent-dark); }
 .btn--ink:hover { background: #000; color: var(--paper); }
 .btn--outline { border: 1.5px solid var(--ink); color: var(--ink); min-height: var(--tap); padding: 0 18px; font-size: 14px; }
 .btn--outline:hover { background: var(--ink); color: var(--paper); }
+.btn { transition: background-color 0.35s ease, color 0.35s ease; }
+
+/* RSS : les ondes se diffusent en boucle au survol */
+.btn--rss:hover .rss-wave { animation: rss-wave 1.2s ease-in-out infinite; }
+.btn--rss:hover .rss-wave--2 { animation-delay: 0.2s; }
+@keyframes rss-wave {
+  0%, 100% { opacity: 1; }
+  40% { opacity: 0.15; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn { transition: none; }
+  .btn--rss:hover .rss-wave { animation: none; }
+}
 
 /* ---------- Header ---------- */
 .site-header { border-bottom: 1px solid var(--line); }
