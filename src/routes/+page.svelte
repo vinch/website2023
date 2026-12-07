@@ -47,7 +47,14 @@
     </div>
 
     <article class="feature">
-      <div class="feature__visual">
+      <!-- Le lien de l'image double le bouton : caché aux lecteurs d'écran et au clavier. -->
+      <svelte:element
+        this={feature.url ? "a" : "div"}
+        class="feature__visual"
+        href={feature.url}
+        tabindex={feature.url ? -1 : undefined}
+        aria-hidden={feature.url ? "true" : undefined}
+      >
         <img
           src={feature.image.src}
           alt={feature.image.alt}
@@ -63,7 +70,7 @@
             height={feature.image.height}
           />
         {/if}
-      </div>
+      </svelte:element>
       <div class="feature__body">
         <p class="label">{number(0)} · À la une</p>
         <h3>{feature.name}</h3>
@@ -83,7 +90,7 @@
     <div class="cards">
       {#each others as project, i (project.id)}
         <article class="card">
-          <div class="card__frame card__frame--{project.frame}">
+          {#snippet visual()}
             <img
               src={project.image.src}
               alt={project.image.alt}
@@ -91,7 +98,13 @@
               height={project.image.height}
               loading="lazy"
             />
-          </div>
+          {/snippet}
+          {#if project.url}
+            <!-- Doublon du lien de la carte : caché aux lecteurs d'écran et au clavier. -->
+            <a class="card__frame card__frame--{project.frame}" href={project.url} tabindex="-1" aria-hidden="true">{@render visual()}</a>
+          {:else}
+            <div class="card__frame card__frame--{project.frame}">{@render visual()}</div>
+          {/if}
           <p class="label label--soft">{number(i + 1)}</p>
           <h3>{project.name}</h3>
           <p class="card__hook">{project.tagline}</p>

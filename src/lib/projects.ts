@@ -40,7 +40,7 @@ export const projects: Project[] = [
     tagline: "Learn to live again.",
     description:
       "Une masterclass de cinquante leçons, en français et en anglais, sur la façon de vivre à l'époque des machines intelligentes.",
-    status: "Bientôt",
+    url: "https://rehuman.now",
     image: {
       src: "/projects/rehuman.webp",
       alt: "Le Voyageur contemplant une mer de nuages, Caspar David Friedrich",
@@ -80,12 +80,12 @@ export const projects: Project[] = [
     tagline: "Un club de moto.",
     description:
       "Un club dont je suis le président et, pour l'instant, le seul membre.",
-    url: "https://chaoswarriorsmc.com",
+    url: "https://chaoswarriors.com",
     image: {
-      src: "/projects/chaoswarriors.webp",
+      src: "/projects/chaoswarriors.svg",
       alt: "Écusson du club Chaos Warriors",
-      width: 800,
-      height: 800,
+      width: 938,
+      height: 938,
     },
     frame: "chaos",
   },
