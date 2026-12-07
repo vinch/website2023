@@ -47,13 +47,21 @@
     </div>
 
     <article class="feature">
-      <img
-        class="feature__visual"
-        src={feature.image.src}
-        alt={feature.image.alt}
-        width={feature.image.width}
-        height={feature.image.height}
-      />
+      {#snippet featureVisual()}
+        <img
+          class="feature__visual"
+          src={feature.image.src}
+          alt={feature.image.alt}
+          width={feature.image.width}
+          height={feature.image.height}
+        />
+      {/snippet}
+      {#if feature.url}
+        <!-- Doublon du bouton : caché aux lecteurs d'écran et au clavier. -->
+        <a class="feature__media" href={feature.url} tabindex="-1" aria-hidden="true">{@render featureVisual()}</a>
+      {:else}
+        {@render featureVisual()}
+      {/if}
       <div class="feature__body">
         <p class="label">{number(0)} · À la une</p>
         <h3>{feature.name}</h3>
@@ -73,7 +81,7 @@
     <div class="cards">
       {#each others as project, i (project.id)}
         <article class="card">
-          <div class="card__frame card__frame--{project.frame}">
+          {#snippet visual()}
             <img
               src={project.image.src}
               alt={project.image.alt}
@@ -81,7 +89,13 @@
               height={project.image.height}
               loading="lazy"
             />
-          </div>
+          {/snippet}
+          {#if project.url}
+            <!-- Doublon du lien de la carte : caché aux lecteurs d'écran et au clavier. -->
+            <a class="card__frame card__frame--{project.frame}" href={project.url} tabindex="-1" aria-hidden="true">{@render visual()}</a>
+          {:else}
+            <div class="card__frame card__frame--{project.frame}">{@render visual()}</div>
+          {/if}
           <p class="label label--soft">{number(i + 1)}</p>
           <h3>{project.name}</h3>
           <p class="card__hook">{project.tagline}</p>
