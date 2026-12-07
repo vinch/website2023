@@ -10,7 +10,8 @@ export type Project = {
   status?: string;
   /** Étiquette du projet à la une, par exemple « Livre · mars 2027 ». */
   tag?: string;
-  image: { src: string; alt: string; width: number; height: number };
+  /** `overlay` : calque transparent aux mêmes dimensions, posé au-dessus de l'image sans le fondu. */
+  image: { src: string; alt: string; width: number; height: number; overlay?: string };
   /** Cadre de la carte (`card__frame--<frame>` dans site.css). Absent pour le projet à la une. */
   frame?: "rehuman" | "encore" | "mezzaterra" | "chaos";
 };
@@ -30,6 +31,7 @@ export const projects: Project[] = [
       alt: "Un homme des cavernes perplexe dans un rayon de supermarché",
       width: 1200,
       height: 630,
+      overlay: "/projects/mangeurperdu-questions.webp",
     },
   },
   {
