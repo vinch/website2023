@@ -25,7 +25,7 @@
 <section class="container hero">
   <div class="hero__text">
     <p class="label label--accent">Vincent Battaglia, dit Vinch</p>
-    <h1>Entrepreneur technique et créatif. J’invente des produits, <em>et je finis souvent CTO.</em></h1>
+    <h1>Entrepreneur technique et créatif. J’invente des produits <em>et je les construis.</em></h1>
     <p class="hero__intro">
       Je m'appelle Vincent Battaglia (le «&nbsp;g&nbsp;» est muet), mais ceux qui me connaissent
       m'appellent Vinch. Je fais de l'informatique depuis le début du siècle et j'ai été CTO de
