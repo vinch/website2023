@@ -47,21 +47,30 @@
     </div>
 
     <article class="feature">
-      {#snippet featureVisual()}
+      <!-- Le lien de l'image double le bouton : caché aux lecteurs d'écran et au clavier. -->
+      <svelte:element
+        this={feature.url ? "a" : "div"}
+        class="feature__visual"
+        href={feature.url}
+        tabindex={feature.url ? -1 : undefined}
+        aria-hidden={feature.url ? "true" : undefined}
+      >
         <img
-          class="feature__visual"
           src={feature.image.src}
           alt={feature.image.alt}
           width={feature.image.width}
           height={feature.image.height}
         />
-      {/snippet}
-      {#if feature.url}
-        <!-- Doublon du bouton : caché aux lecteurs d'écran et au clavier. -->
-        <a class="feature__media" href={feature.url} tabindex="-1" aria-hidden="true">{@render featureVisual()}</a>
-      {:else}
-        {@render featureVisual()}
-      {/if}
+        {#if feature.image.overlay}
+          <img
+            class="feature__overlay"
+            src={feature.image.overlay}
+            alt=""
+            width={feature.image.width}
+            height={feature.image.height}
+          />
+        {/if}
+      </svelte:element>
       <div class="feature__body">
         <p class="label">{number(0)} · À la une</p>
         <h3>{feature.name}</h3>
