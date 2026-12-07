@@ -1,9 +1,9 @@
-<script>
+<script lang="ts">
   import "../app.css";
 
-  const ARWEAVE_GATEWAY_URL = import.meta.env.VITE_ARWEAVE_GATEWAY_URL;
+  let { children } = $props();
 
-  let isMenuOpen = false;
+  let isMenuOpen = $state(false);
   const toggleMenu = () => (isMenuOpen = !isMenuOpen);
 </script>
 
@@ -11,12 +11,12 @@
   <header>
     <a href="/">
       <img
-        src="{ARWEAVE_GATEWAY_URL}/_YZkieSBM8gzkiY-vu3zXE5-RmIuku4CJwNJqCjwjZM"
+        src="https://arweave.net/_YZkieSBM8gzkiY-vu3zXE5-RmIuku4CJwNJqCjwjZM"
         alt="vinch.be logo"
       />
     </a>
 
-    <button class="hamburger" on:click={toggleMenu} aria-label="Menu">
+    <button class="hamburger" onclick={toggleMenu} aria-label="Menu">
       <span></span>
       <span></span>
       <span></span>
@@ -29,7 +29,7 @@
         <a href="/now">Now</a>
       </nav>
       <div class="social-links">
-        <a href="https://x.com/vinchbat" target="_blank" rel="noopener">
+        <a href="https://x.com/vinchbat" target="_blank" rel="noopener" aria-label="X">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="20"
@@ -40,7 +40,7 @@
             /></svg
           >
         </a>
-        <a href="https://instagram.com/vinchbat" target="_blank" rel="noopener">
+        <a href="https://instagram.com/vinchbat" target="_blank" rel="noopener" aria-label="Instagram">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="20"
@@ -51,7 +51,7 @@
             /></svg
           >
         </a>
-        <a href="https://youtube.com/@vinchbat" target="_blank" rel="noopener">
+        <a href="https://youtube.com/@vinchbat" target="_blank" rel="noopener" aria-label="YouTube">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="20"
@@ -66,7 +66,7 @@
     </div>
   </header>
   <main>
-    <slot />
+    {@render children()}
   </main>
 </div>
 
