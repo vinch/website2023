@@ -47,13 +47,23 @@
     </div>
 
     <article class="feature">
-      <img
-        class="feature__visual"
-        src={feature.image.src}
-        alt={feature.image.alt}
-        width={feature.image.width}
-        height={feature.image.height}
-      />
+      <div class="feature__visual">
+        <img
+          src={feature.image.src}
+          alt={feature.image.alt}
+          width={feature.image.width}
+          height={feature.image.height}
+        />
+        {#if feature.image.overlay}
+          <img
+            class="feature__overlay"
+            src={feature.image.overlay}
+            alt=""
+            width={feature.image.width}
+            height={feature.image.height}
+          />
+        {/if}
+      </div>
       <div class="feature__body">
         <p class="label">{number(0)} · À la une</p>
         <h3>{feature.name}</h3>
