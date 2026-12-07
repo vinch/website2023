@@ -24,7 +24,6 @@
 
 <section class="container hero">
   <div class="hero__text">
-    <p class="label label--accent">Vincent Battaglia, dit Vinch</p>
     <h1>Entrepreneur technique et créatif. J’invente des produits <em>et je les construis.</em></h1>
     <p class="hero__intro">
       Je m'appelle Vincent Battaglia (le «&nbsp;g&nbsp;» est muet), mais ceux qui me connaissent
@@ -32,13 +31,11 @@
       plusieurs startups. Aujourd'hui, je me consacre aux projets qui me tiennent à cœur.
     </p>
     <div class="hero__actions">
-      <a class="btn btn--ink" href="/now">Ce que je fais en ce moment <span aria-hidden="true">→</span></a>
-      <a class="text-link" href="#projets">Voir les projets</a>
+      <a class="btn btn--ink" href="#projets">Voir les projets <span aria-hidden="true">↓</span></a>
     </div>
   </div>
   <figure class="portrait">
     <img src="/vincent.webp" alt="Vincent Battaglia" width="880" height="880" />
-    <figcaption>Battaglia. Le «&nbsp;g&nbsp;» est muet, le reste non.</figcaption>
   </figure>
 </section>
 
