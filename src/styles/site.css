@@ -254,7 +254,7 @@ a.card__frame:hover img { transform: scale(1.03); }
 /* Body text from the CMS/markdown: style children, not classes */
 .prose { display: flex; flex-direction: column; gap: var(--s-5); font-size: var(--fs-body); line-height: 1.7; text-wrap: pretty; }
 .prose--first { padding-top: var(--s-6); border-top: 1px solid var(--line); }
-.prose--first > p:first-child::first-letter { float: left; font-family: var(--font-display); font-size: 76px; line-height: 0.82; padding: 8px 10px 0 0; color: var(--accent); }
+.prose--dropcap > p:first-child::first-letter { float: left; font-family: var(--font-display); font-size: 76px; line-height: 0.82; padding: 8px 10px 0 0; color: var(--accent); }
 .prose p { margin: 0; }
 .prose a { text-decoration-thickness: 1.5px; }
 .prose h2 { margin: var(--s-5) 0 0; font-family: var(--font-display); font-size: clamp(26px, 2.4vw, 32px); line-height: 1.2; font-weight: 500; letter-spacing: -0.015em; }
@@ -344,7 +344,7 @@ a.card__frame:hover img { transform: scale(1.03); }
 
   .article { padding-top: var(--s-5); gap: var(--s-6); }
   .prose { font-size: 18px; line-height: 1.65; }
-  .prose--first > p:first-child::first-letter { font-size: 62px; padding: 6px 8px 0 0; }
+  .prose--dropcap > p:first-child::first-letter { font-size: 62px; padding: 6px 8px 0 0; }
   .prose pre, .article > .wide { margin-inline: calc(-1 * var(--gutter)); width: calc(100% + 2 * var(--gutter)); border-radius: 0; }
   .figure { --tilt: -0.5deg; padding: 8px 8px 0; }
   .figure:nth-of-type(even) { --tilt: 0.5deg; }
