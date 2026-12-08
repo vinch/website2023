@@ -1,6 +1,17 @@
 import { error } from "@sveltejs/kit";
 import { getArticle, listArticles, renderArticle } from "#lib/server/articles.ts";
 
+// La lettrine occupe deux lignes : sous ~120 caractères, le premier paragraphe
+// tient sur une ligne ou presque et la lettrine pend dans le vide.
+const DROP_CAP_MIN_CHARS = 120;
+
+function hasDropCap(html: string): boolean {
+  const first = html.match(/^<p>([\s\S]*?)<\/p>/);
+  if (!first) return false;
+  const text = first[1].replace(/<[^>]+>/g, "").replace(/&[^;]+;/g, "_");
+  return text.length >= DROP_CAP_MIN_CHARS;
+}
+
 export function entries() {
   return listArticles().map(({ slug }) => ({ slug }));
 }
@@ -15,9 +26,12 @@ export function load({ params }) {
   const index = all.findIndex((a) => a.slug === article.slug);
   const older = all[index + 1];
 
+  const html = renderArticle(content);
+
   return {
     article,
-    html: renderArticle(content),
+    html,
+    dropCap: hasDropCap(html),
     previous: older ? { slug: older.slug, title: older.title, language: older.language } : null,
     total: all.length,
     since: all.at(-1)?.date.slice(0, 4) ?? "",

@@ -55,7 +55,7 @@
       {/if}
     </header>
 
-    <div class="prose prose--first" bind:this={body}>
+    <div class="prose prose--first" class:prose--dropcap={data.dropCap} bind:this={body}>
       {@html data.html}
     </div>
 
