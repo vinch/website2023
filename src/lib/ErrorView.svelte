@@ -1,14 +1,14 @@
 <script lang="ts">
   // Vue commune des pages d'erreur : la 404 prérendue (routes/[[lang]]/404) et +error.svelte.
   import { page } from "$app/state";
-  import { langOf, localize } from "#lib/i18n.ts";
+  import { currentLang } from "#lib/lang.svelte.ts";
 
   type Suggestion = { href: string; title: string; language: string };
 
   let { status, suggestion = null }: { status: number; suggestion?: Suggestion | null } = $props();
 
   const notFound = $derived(status === 404);
-  const lang = $derived(langOf(page.url.pathname));
+  const lang = $derived(currentLang());
 
   const T = $derived({
     fr: {
@@ -69,7 +69,7 @@
     {/if}
 
     {#if suggestion}
-      <a class="error__suggestion" href={localize(suggestion.href, lang)}>
+      <a class="error__suggestion" href={suggestion.href}>
         <small>{t.suggestion}</small>
         <span lang={suggestion.language}>{@html suggestion.title}</span>
       </a>
@@ -77,11 +77,11 @@
 
     <div class="hero__actions">
       {#if notFound}
-        <a class="btn btn--ink" href={localize("/", lang)}><span aria-hidden="true">←</span> {t.home}</a>
-        <a class="btn btn--outline" href={localize("/blog", lang)}>{t.blog}</a>
+        <a class="btn btn--ink" href="/"><span aria-hidden="true">←</span> {t.home}</a>
+        <a class="btn btn--outline" href="/blog">{t.blog}</a>
       {:else}
         <button class="btn btn--ink" type="button" onclick={() => location.reload()}>{t.reload}</button>
-        <a class="btn btn--outline" href={localize("/", lang)}>{t.home}</a>
+        <a class="btn btn--outline" href="/">{t.home}</a>
       {/if}
     </div>
   </div>

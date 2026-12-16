@@ -1,24 +1,31 @@
-/** Les langues du site. Le français est à la racine (/parcours), l'anglais sous /en (/en/parcours).
+/** Les langues du site. Une seule adresse par page (/journey), servie en français ou en anglais.
+ *  Au build, chaque page est prérendue deux fois : /journey (français) et /_en/journey (anglais).
+ *  Ces adresses /_en restent internes : Vercel sert l'une ou l'autre version sous l'adresse publique,
+ *  d'après le cookie `lang` (le choix du visiteur) ou, à défaut, la langue du navigateur (vite.config.ts).
  *  Seule l'interface est traduite : les articles restent dans la langue où ils ont été écrits. */
 export type Lang = "fr" | "en";
 
 /** Un texte dans les deux langues. */
 export type Text = Record<Lang, string>;
 
-/** La langue d'une adresse, d'après son premier segment. */
+/** Le cookie qui retient la langue choisie avec le bouton du header. */
+export const LANG_COOKIE = "lang";
+
+export const isLang = (value: unknown): value is Lang => value === "fr" || value === "en";
+
+/** Le premier segment des pages anglaises prérendues (voir params.ts). Pas « en » : les anciennes
+ *  adresses publiques /en/… redirigent vers l'adresse sans /en, et la réécriture ne doit pas s'y prendre. */
+export const EN_SEGMENT = "_en";
+const EN_PREFIX = `/${EN_SEGMENT}`;
+
+/** La langue d'une adresse prérendue, d'après son premier segment. */
 export function langOf(pathname: string): Lang {
-  return pathname === "/en" || pathname.startsWith("/en/") ? "en" : "fr";
+  return pathname === EN_PREFIX || pathname.startsWith(`${EN_PREFIX}/`) ? "en" : "fr";
 }
 
-/** L'adresse sans le préfixe de langue : /en/parcours → /parcours. */
+/** L'adresse publique d'une page : /_en/journey (prérendu) → /journey. */
 export function unlocalize(pathname: string): string {
-  return langOf(pathname) === "en" ? pathname.slice(3) || "/" : pathname;
-}
-
-/** Une adresse interne dans la langue voulue : /parcours → /en/parcours, /#projets → /en#projets. */
-export function localize(href: string, lang: Lang): string {
-  if (lang === "fr" || !href.startsWith("/")) return href;
-  return href === "/" || href.startsWith("/#") ? `/en${href.slice(1)}` : `/en${href}`;
+  return langOf(pathname) === "en" ? pathname.slice(EN_PREFIX.length) || "/" : pathname;
 }
 
 /** Le nom de chaque langue, écrit dans cette langue. */

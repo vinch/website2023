@@ -104,8 +104,9 @@ a:hover { color: var(--accent-hover); }
 /* Le bouton montre le thème vers lequel il bascule : la lune en clair, le soleil en sombre. */
 .theme-toggle__sun, :root[data-theme="dark"] .theme-toggle__moon { display: none; }
 :root[data-theme="dark"] .theme-toggle__sun { display: block; }
-/* Sans JavaScript, pas de bascule possible : le site suit le système. */
-:root:not([data-theme]) .theme-toggle { display: none; }
+/* Sans JavaScript, pas de bascule possible : le site suit le système et la langue servie. */
+:root:not([data-theme]) .theme-toggle,
+:root:not([data-theme]) .lang-toggle { display: none; }
 @media (prefers-reduced-motion: reduce) { .pref { transition: none; } }
 
 /* La langue d'un article, en pastille (liste du blog, en-tête d'article) */
@@ -338,7 +339,7 @@ a.card__frame:hover img { transform: scale(1.03); }
 .pager small { font-family: var(--font-ui); font-size: 13px; color: var(--ink-soft); }
 .pager span { font-family: var(--font-display); font-size: 20px; line-height: 1.3; }
 
-/* ---------- /parcours ----------
+/* ---------- /journey ----------
    Un plan de métro : la ligne du code (encre) court tout du long, celle de l'assiette (orange)
    naît en 2014 et la longe jusqu'au terminus. Les correspondances relient les deux. */
 .visually-hidden {

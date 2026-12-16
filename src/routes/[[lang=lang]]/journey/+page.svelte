@@ -1,10 +1,11 @@
 <script lang="ts">
   import { page } from "$app/state";
   import { SITE_URL } from "#lib/format.ts";
-  import { langOf, localize, tr } from "#lib/i18n.ts";
+  import { tr, unlocalize } from "#lib/i18n.ts";
+  import { currentLang } from "#lib/lang.svelte.ts";
   import { principles, route, stops, type Country } from "#lib/parcours.ts";
 
-  const lang = $derived(langOf(page.url.pathname));
+  const lang = $derived(currentLang());
 
   const T = {
     fr: {
@@ -86,7 +87,7 @@
       ],
       quote:
         "“I don’t do technology for the sake of technology. I do technology because it helps me build great products.”",
-      quoteSource: 'Me, in 2017, in <a href="/en/article/heroku">a post about Ludus</a>',
+      quoteSource: 'Me, in 2017, in <a href="/article/heroku">a post about Ludus</a>',
       map: "The line map",
       legend: "Legend",
       codeLine: "Code, since 2001",
@@ -136,7 +137,7 @@
   <meta property="og:title" content={t.title} />
   <meta property="og:description" content={t.description} />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="{SITE_URL}{page.url.pathname}" />
+  <meta property="og:url" content="{SITE_URL}{unlocalize(page.url.pathname)}" />
   <meta property="og:image" content="{SITE_URL}/apple-touch-icon.png" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:creator" content="@vinchbat" />
@@ -284,7 +285,7 @@
             </div>
           {/if}
           {#if stop.link}
-            <a class="stop__link" href={localize(stop.link.href, lang)}>{stop.link.label[lang]} <span aria-hidden="true">→</span></a>
+            <a class="stop__link" href={stop.link.href}>{stop.link.label[lang]} <span aria-hidden="true">→</span></a>
           {/if}
         </div>
       </li>
