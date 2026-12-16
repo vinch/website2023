@@ -10,6 +10,11 @@
   const foodStart = stops.findIndex((stop) => stop.line !== "code");
 
   const lineName = { code: "Ligne du code", food: "Ligne de l'assiette", both: "Correspondance" };
+
+  // L'arc du vol, et un petit avion dessiné nez à droite, centré sur l'origine pour suivre l'arc.
+  const ARC = "M14 54 Q120 -14 226 54";
+  const PLANE =
+    "M13 0c0-1.4-1.3-2.2-2.8-2.2H4.5L-2.5-12h-3.6l3.4 9.8H-8.6l-2.6-3.8h-2.6l1.7 5.4v1.2l-1.7 5.4h2.6l2.6-3.8h5.9l-3.4 9.8h3.6l7-9.8h5.7c1.5 0 2.8-.8 2.8-2.2z";
 </script>
 
 <svelte:head>
@@ -113,6 +118,43 @@
 
   <ol class="stops">
     {#each stops as stop, i (i)}
+      {#if stop.flight}
+        {@const { from, to } = stop.flight}
+        <li class="stop stop--flight">
+          <span class="stop__year">{stop.flight.year}</span>
+          <span class="stop__track" aria-hidden="true">
+            <span class="rail rail--code"></span>
+            {#if foodStart !== -1 && i > foodStart}<span class="rail rail--food"></span>{/if}
+          </span>
+          <!-- Une carte d'embarquement : l'avion suit l'arc à mesure qu'on fait défiler la page. -->
+          <div class="pass">
+            <div class="pass__main">
+              <p class="label pass__ticket"><span class="visually-hidden">Déménagement · </span>{stop.flight.ticket}</p>
+              <div class="pass__route">
+                <p class="pass__airport">
+                  <span class="pass__code">{from.code}</span>
+                  <span class="pass__city">{@render flag(from.country)}{from.city}</span>
+                </p>
+                <svg class="pass__sky" viewBox="0 0 240 64" aria-hidden="true">
+                  <path class="pass__arc" d={ARC} />
+                  <path class="pass__trail" d={ARC} pathLength="1" />
+                  <path class="pass__plane" d={PLANE} style:offset-path="path('{ARC}')" />
+                </svg>
+                <span class="visually-hidden">vers</span>
+                <p class="pass__airport pass__airport--to">
+                  <span class="pass__code">{to.code}</span>
+                  <span class="pass__city">{@render flag(to.country)}{to.city}</span>
+                </p>
+              </div>
+              <dl class="pass__facts">
+                <div><dt>Distance</dt><dd>{stop.flight.distance}</dd></div>
+                <div><dt>Décalage horaire</dt><dd>{stop.flight.jetlag}</dd></div>
+              </dl>
+            </div>
+            <span class="pass__stub" aria-hidden="true"><span class="pass__barcode"></span></span>
+          </div>
+        </li>
+      {/if}
       <li
         class="stop stop--{stop.line}"
         class:stop--first={i === 0}

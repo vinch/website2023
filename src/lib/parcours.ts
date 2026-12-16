@@ -1,6 +1,25 @@
 /** Les deux lignes du plan : le métier (le code) et la nutrition (l'assiette). */
 export type Line = "code" | "food" | "both";
 
+export type Country = "be" | "us" | "es";
+
+type Airport = { code: string; city: string; country: Country };
+
+/** Un changement de pays : le métro ne traverse pas l'Atlantique, on prend l'avion. */
+export type Flight = {
+  year: string;
+  from: Airport;
+  to: Airport;
+  /** Le genre de billet, en tête de la carte d'embarquement. */
+  ticket: string;
+  distance: string;
+  jetlag: string;
+};
+
+const BRU: Airport = { code: "BRU", city: "Bruxelles", country: "be" };
+const SFO: Airport = { code: "SFO", city: "San Francisco", country: "us" };
+const BCN: Airport = { code: "BCN", city: "Barcelone", country: "es" };
+
 export type Stop = {
   /** Année affichée en face de la station. */
   year: string;
@@ -15,6 +34,8 @@ export type Stop = {
   clients?: { label: string; names: string[] };
   /** Article du blog écrit à l'époque, ou autre page du site. */
   link?: { href: string; label: string };
+  /** Le vol qui précède la station, quand on change de pays pour y arriver. */
+  flight?: Flight;
 };
 
 /** Du plus ancien au plus récent : on lit le plan de haut en bas. */
@@ -72,6 +93,7 @@ export const stops: Stop[] = [
   {
     year: "2011",
     place: "San Francisco",
+    flight: { year: "2011", from: BRU, to: SFO, ticket: "Aller simple", distance: "8 900 km", jetlag: "−9 h" },
     title: "Storify",
     role: "Product engineer",
     text: "Xavier Damman, le cofondateur belge, m'appelle. Trois mois plus tard, je vis en Californie. Je code l'interface et le serveur, et je tiens la roadmap d'un outil qui permet de raconter l'actualité à partir des réseaux sociaux. Storify sera rachetée par Livefyre, puis par Adobe.",
@@ -107,6 +129,7 @@ export const stops: Stop[] = [
   {
     year: "2015",
     place: "Barcelone",
+    flight: { year: "2015", from: SFO, to: BCN, ticket: "Aller simple, en famille", distance: "9 600 km", jetlag: "+9 h" },
     title: "Instaply en Europe",
     role: "Ouverture de la filiale",
     text: "On ouvre un bureau à Barcelone et je déménage avec ma famille. Moins de burgers, plus de menús del día.",
@@ -143,6 +166,7 @@ export const stops: Stop[] = [
   {
     year: "2019",
     place: "Bruxelles",
+    flight: { year: "2018", from: BCN, to: BRU, ticket: "Retour à la maison", distance: "1 100 km", jetlag: "Aucun" },
     title: "madewithlove",
     role: "CTO en résidence",
     text: "Le Philippe Etchebest de la tech, sans les cris. Comme dans <em>Cauchemar en cuisine</em>, je débarque quelques mois dans une entreprise en difficulté : je remets de l'ordre en cuisine (la technique), je recale la carte sur ce que veulent les clients (le produit), je remotive la brigade, et je repars quand elle tourne sans moi. Fishtripr, Qualifio, La niche, puis Routinely à Amsterdam. J'anime aussi Pulse, un podcast avec des responsables produit.",
@@ -219,8 +243,6 @@ export const principles = [
     text: "Plutôt quelques personnes solides et curieuses du produit qu'une armée. L'IA augmente leur levier, le jugement humain reste responsable du résultat.",
   },
 ];
-
-export type Country = "be" | "us" | "es";
 
 /** Les grandes étapes, en tête de page. */
 export const route: { place: string; when: string; country: Country }[] = [
