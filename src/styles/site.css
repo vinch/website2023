@@ -329,10 +329,10 @@ a.card__frame:hover img { transform: scale(1.03); }
 .parcours-hero__intro { margin: 0; max-width: 36rem; font-size: var(--fs-lead); line-height: 1.55; text-wrap: pretty; }
 
 /* Les villes, reliées en pointillés comme un itinéraire de vol */
-.route { list-style: none; margin: 0; padding: var(--s-6) 0 0; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); max-width: 68rem; }
+.route { list-style: none; margin: 0; padding: var(--s-6) 0 0; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); column-gap: var(--route-gap); max-width: 68rem; --route-gap: var(--s-6); }
 .route__stop { position: relative; display: flex; flex-direction: column; gap: 6px; padding-top: 30px; }
 .route__stop + .route__stop::before {
-  content: ""; position: absolute; top: 8px; left: calc(-100% + 18px); right: calc(100% - 4px);
+  content: ""; position: absolute; top: 8px; left: calc(-100% - var(--route-gap) + 18px); right: calc(100% - 4px);
   border-top: 2px dashed var(--ink-soft);
 }
 .route__dot { position: absolute; top: 0; left: 0; width: 18px; height: 18px; border-radius: 50%; border: 3px solid var(--ink); background: var(--paper); }
@@ -406,12 +406,17 @@ a.card__frame:hover img { transform: scale(1.03); }
 
 @media (prefers-reduced-motion: reduce) { .dot { transition: none; } }
 
-@media (max-width: 720px) {
-  .parcours-hero { padding-block: var(--s-7) var(--s-6); }
-  /* Deux villes par rangée : pas de pointillés pour le retour à la ligne */
-  .route { padding-top: var(--s-4); grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s-5); }
+/* Trop étroit pour cinq villes et leurs drapeaux sur une ligne : deux par rangée,
+   sans pointillés pour le retour à la ligne. */
+@media (max-width: 900px) {
+  .route { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s-5); max-width: 32rem; }
   .route__stop:nth-child(odd)::before { display: none; }
   .route__place { font-size: 20px; }
+}
+
+@media (max-width: 720px) {
+  .parcours-hero { padding-block: var(--s-7) var(--s-6); }
+  .route { padding-top: var(--s-4); }
   .route__stop { padding-top: 26px; }
   .route__when { font-size: 11px; letter-spacing: 0.05em; }
   .metier__inner { padding-block: var(--s-7); gap: var(--s-6); }
