@@ -50,7 +50,15 @@
 
   <!-- Un polaroid raté, dans la veine du portrait de la home. -->
   <figure class="portrait error__polaroid" aria-hidden="true">
-    <div class="error__photo"></div>
+    {#if notFound}
+      <div class="error__photo"></div>
+    {:else}
+      <!-- Le portrait de la home, en photo ratée : mal cadré, bougé, voilé. -->
+      <div class="error__photo error__photo--broken">
+        <img src="/vincent.webp" alt="" width="880" height="880" />
+        <img class="error__ghost" src="/vincent.webp" alt="" width="880" height="880" />
+      </div>
+    {/if}
     <figcaption>{notFound ? "Rien à voir ici." : "Photo ratée."}</figcaption>
   </figure>
 </section>
