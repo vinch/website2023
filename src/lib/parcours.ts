@@ -127,7 +127,7 @@ export const stops: Stop[] = [
     place: "Bruxelles",
     title: "madewithlove",
     role: "CTO en résidence",
-    text: "Je deviens CTO de passage : quelques mois dans une entreprise pour stabiliser la technique, remettre le produit en phase avec le business et monter une équipe qui tient sans moi. Fishtripr, Qualifio, La niche, puis Routinely à Amsterdam. J'anime aussi Pulse, un podcast avec des responsables produit.",
+    text: "Le Philippe Etchebest de la tech, sans les cris. Comme dans <em>Cauchemar en cuisine</em>, je débarque quelques mois dans une entreprise en difficulté : je remets de l'ordre en cuisine (la technique), je recale la carte sur ce que veulent les clients (le produit), je remotive la brigade, et je repars quand elle tourne sans moi. Fishtripr, Qualifio, La niche, puis Routinely à Amsterdam. J'anime aussi Pulse, un podcast avec des responsables produit.",
     line: "code",
   },
   {
