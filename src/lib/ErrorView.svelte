@@ -22,10 +22,11 @@
         Rien de grave, on repart d’ici.
       </p>
     {:else}
-      <h1>Quelque chose <em>s’est cassé.</em></h1>
+      <!-- Toutes les autres erreurs (500, 403, 503…) : un seul texte, valable pour chacune. -->
+      <h1>Quelque&nbsp;chose <em>a coincé.</em></h1>
       <p class="hero__intro">
-        Le site a trébuché en préparant cette page. Recharger suffit souvent&nbsp;; sinon, mieux vaut
-        repasser un peu plus tard.
+        Cette page n’a pas pu s’afficher. Recharger suffit souvent&nbsp;; sinon, mieux vaut repasser
+        un peu plus tard.
       </p>
     {/if}
 
