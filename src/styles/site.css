@@ -454,20 +454,29 @@ a.card__frame:hover img { transform: scale(1.03); }
 .pass__barcode span { background: var(--paper); }
 .pass__barcode span:nth-child(7n + 4) { opacity: 0; }
 
-/* L'avion décolle quand la carte entre à l'écran et se pose quand elle atteint le milieu. */
+/* L'avion décolle quand la carte entre à l'écran et se pose quand elle atteint le milieu.
+   La timeline couvre tout le passage de la carte (cover 0 % → 100 %) et les paliers sont dans
+   les keyframes : l'animation reste « en cours » tant que la carte est visible. Avec une plage
+   plus courte, l'avion revenait au milieu (Safari) au lieu de rester posé à l'arrivée. */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     .pass__plane, .pass__trail {
       animation: 1ms linear both;
       animation-timeline: --flight;
-      animation-range: entry 100% cover 55%;
+      animation-range: cover 0% cover 100%;
     }
-    .pass__plane { animation-name: fly; animation-timing-function: ease-in-out; }
-    .pass__trail { animation-name: trail; animation-timing-function: ease-in-out; }
+    .pass__plane { animation-name: fly; }
+    .pass__trail { animation-name: trail; }
   }
 }
-@keyframes fly { from { offset-distance: 0%; } to { offset-distance: 100%; } }
-@keyframes trail { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes fly {
+  0%, 22% { offset-distance: 0%; animation-timing-function: ease-in-out; }
+  55%, 100% { offset-distance: 100%; }
+}
+@keyframes trail {
+  0%, 22% { stroke-dashoffset: 1; animation-timing-function: ease-in-out; }
+  55%, 100% { stroke-dashoffset: 0; }
+}
 
 .trajet__end { margin: 0; padding-top: var(--s-6); border-top: 1px solid var(--line); font-family: var(--font-ui); font-size: var(--fs-ui); color: var(--ink-soft); }
 
