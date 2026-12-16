@@ -1,0 +1,55 @@
+<script lang="ts">
+  // Vue commune des pages d'erreur : la 404 prérendue (routes/404) et +error.svelte.
+  type Suggestion = { href: string; title: string; language: string };
+
+  let { status, suggestion = null }: { status: number; suggestion?: Suggestion | null } = $props();
+
+  const notFound = $derived(status === 404);
+</script>
+
+<svelte:head>
+  <title>{notFound ? "Page introuvable" : `Erreur ${status}`} · Vinch</title>
+  <meta name="robots" content="noindex" />
+</svelte:head>
+
+<section class="container hero error">
+  <div class="hero__text">
+    <p class="label error__label">Erreur {status}</p>
+    {#if notFound}
+      <h1>Cette page s’est <em>perdue en route.</em></h1>
+      <p class="hero__intro">
+        L’adresse ne mène nulle part&nbsp;: la page a peut-être déménagé, ou elle n’a jamais existé.
+        Rien de grave, on repart d’ici.
+      </p>
+    {:else}
+      <h1>Quelque chose <em>s’est cassé.</em></h1>
+      <p class="hero__intro">
+        Le site a trébuché en préparant cette page. Recharger suffit souvent&nbsp;; sinon, mieux vaut
+        repasser un peu plus tard.
+      </p>
+    {/if}
+
+    {#if suggestion}
+      <a class="error__suggestion" href={suggestion.href}>
+        <small>Ce ne serait pas plutôt…</small>
+        <span lang={suggestion.language}>{@html suggestion.title}</span>
+      </a>
+    {/if}
+
+    <div class="hero__actions">
+      {#if notFound}
+        <a class="btn btn--ink" href="/"><span aria-hidden="true">←</span> Retour à l’accueil</a>
+        <a class="btn btn--outline" href="/blog">Lire le blog</a>
+      {:else}
+        <button class="btn btn--ink" type="button" onclick={() => location.reload()}>Recharger la page</button>
+        <a class="btn btn--outline" href="/">Retour à l’accueil</a>
+      {/if}
+    </div>
+  </div>
+
+  <!-- Un polaroid raté, dans la veine du portrait de la home. -->
+  <figure class="portrait error__polaroid" aria-hidden="true">
+    <div class="error__photo"><span>{status}</span></div>
+    <figcaption>{notFound ? "Rien à voir ici." : "Photo ratée."}</figcaption>
+  </figure>
+</section>
