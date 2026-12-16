@@ -4,7 +4,7 @@
 
   const TITLE = "Parcours · Vincent Battaglia";
   const DESCRIPTION =
-    "Le parcours de Vincent Battaglia, dit Vinch : vingt-cinq ans à transformer des idées en logiciels, de Braine-le-Comte à San Francisco et Barcelone.";
+    "Le parcours de Vincent Battaglia, dit Vinch : vingt ans à transformer des idées en logiciels, de Braine-le-Comte à San Francisco et Barcelone.";
 
   // La ligne « assiette » naît à sa première station et court ensuite jusqu'au terminus.
   const foodStart = stops.findIndex((stop) => stop.line !== "code");
@@ -41,10 +41,10 @@
 
 <section class="container parcours-hero">
   <p class="label label--soft">Parcours</p>
-  <h1>Vingt-cinq ans à transformer des idées <em>en logiciels qui marchent.</em></h1>
+  <h1>Vingt ans à transformer des idées <em>en logiciels qui marchent.</em></h1>
   <p class="parcours-hero__intro">
     Développeur, cofondateur, responsable produit, CTO&nbsp;: les titres ont changé, le métier
-    beaucoup moins. Voici le trajet, station par station, avec un détour par l'assiette qui a pris
+    pas tant que ça. Voici le trajet, station par station, avec un détour par l'assiette qui a pris
     plus de place que prévu.
   </p>
 
