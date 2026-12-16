@@ -40,27 +40,47 @@
   font-display: swap;
 }
 
-:root {
-  /* Site */
-  --paper: #f5f0e7;
-  --paper-deep: #ebe3d5;
-  --line: #d8cebd;
-  --ink: #1c1915;
-  --ink-soft: #5a5248;   /* 6.6:1 on --paper */
-  --accent: #b4432a;     /* 5.4:1 on --paper */
-  --accent-dark: #8f3420;
+:root { color-scheme: light dark; }
+/* Le choix du visiteur (bouton du header) l'emporte sur le système. */
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+/* Un bloc qui garde le même thème quel que soit celui du site (le projet à la une, le pied de page). */
+.scheme-light { color-scheme: light; }
+.scheme-dark { color-scheme: dark; }
+
+/* Site, en clair et en sombre. light-dark() suit color-scheme : celui du système par défaut,
+   celui choisi par le visiteur quand <html data-theme> est posé (voir app.html).
+   Une variable qui contient light-dark() est résolue sur l'élément qui la déclare : les
+   blocs .scheme-* redéclarent donc les couleurs pour qu'elles suivent leur propre thème. */
+:root, .scheme-light, .scheme-dark {
+  --paper: light-dark(#f5f0e7, #1a1713);
+  --paper-deep: light-dark(#ebe3d5, #221e19);
+  --card: light-dark(#fffdf8, #2a2520);       /* polaroids, carte d'embarquement, pastilles */
+  --line: light-dark(#d8cebd, #3b352d);
+  --ink: light-dark(#1c1915, #efe8dc);
+  --ink-strong: light-dark(#000, #fff);
+  --ink-soft: light-dark(#5a5248, #a99f90);   /* 6.6:1 et 6.8:1 sur --paper */
+  --accent: light-dark(#b4432a, #e57a5f);     /* 5.4:1 et 6.2:1 sur --paper */
+  --accent-hover: light-dark(#8f3420, #f19a82);
+  --shadow: light-dark(rgb(30 25 20), #000);
+  --logo-edge: light-dark(transparent, #3a352f);
   --footer-muted: #b9ae9d;
   --footer-edge: #3a352f;
-  --code-bg: var(--ink);
+  --code-bg: light-dark(#1c1915, #110f0c);
   --code-text: #efe7da;
   --code-comment: #a39886;
   --code-keyword: #e7a17a;
   --code-string: #c9d98f;
   --video-bg: #17140f;
+  --mp-ink: light-dark(#a5621c, #e39b4b);   /* orange lisible en texte sur --paper */
+}
+
+:root {
+  /* Suit le thème du site, pas celui du pied de page (toujours sombre) : déclaré ici seulement. */
+  --footer: light-dark(#1c1915, #110f0c);
 
   /* Projects (brand colours) */
   --mp: #d98a30;
-  --mp-ink: #a5621c;   /* orange lisible en texte sur --paper */
   --rh-ink: #0d0c0b;
   --rh-cream: #f3ede2;
   --en-night: #0d0e14;

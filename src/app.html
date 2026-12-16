@@ -1,8 +1,22 @@
 <!doctype html>
-<html lang="fr">
+<html lang="%lang%">
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<script>
+			// Thème clair ou sombre : le choix du visiteur s'il en a fait un, sinon celui du système.
+			// Posé avant le premier rendu pour éviter un flash. Sans JavaScript, le CSS suit le système.
+			(() => {
+				const media = matchMedia("(prefers-color-scheme: dark)");
+				const apply = () => {
+					let saved = null;
+					try { saved = localStorage.getItem("theme"); } catch {}
+					document.documentElement.dataset.theme = saved || (media.matches ? "dark" : "light");
+				};
+				apply();
+				media.addEventListener("change", apply);
+			})();
+		</script>
 		<link rel="alternate" type="application/rss+xml" title="Vinch" href="/rss.xml" />
 		<link rel="icon" href="%sveltekit.assets%/favicon.png" sizes="32x32" />
 		<link rel="icon" href="%sveltekit.assets%/logo.svg" type="image/svg+xml" />
