@@ -405,6 +405,70 @@ a.card__frame:hover img { transform: scale(1.03); }
 .stop--food .stop__year { color: var(--mp-ink); }
 .stop--both h3 { color: var(--accent); }
 
+/* Changement de pays : le métro ne traverse pas l'océan. Les rails passent en
+   pointillés et une carte d'embarquement fait la jonction. */
+.stop--flight .rail--code { background: repeating-linear-gradient(to bottom, var(--ink) 0 8px, transparent 8px 16px); }
+.stop--flight .rail--food { background: repeating-linear-gradient(to bottom, var(--mp) 0 8px, transparent 8px 16px); }
+.stop--flight .stop__year { padding-top: var(--s-5); color: var(--ink-soft); }
+
+.pass {
+  --pass-bg: #fffdf8;
+  position: relative; grid-area: body; align-self: start;
+  display: grid; grid-template-columns: minmax(0, 1fr) 10.5rem;
+  max-width: 46rem; margin-bottom: var(--s-8);
+  background: var(--pass-bg); border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+  box-shadow: 0 1px 0 rgb(30 25 20 / 0.04), 0 14px 30px -18px rgb(30 25 20 / 0.35);
+  view-timeline-name: --flight;
+}
+.pass__main { display: flex; flex-direction: column; gap: var(--s-3); padding: var(--s-5) var(--s-6); }
+.pass__ticket { color: var(--accent); }
+.pass__route { display: flex; align-items: center; gap: var(--s-3); }
+.pass__airport { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.pass__airport--to { align-items: flex-end; text-align: right; }
+.pass__code { font-family: var(--font-display); font-size: clamp(40px, 4.4vw, 60px); font-weight: 500; line-height: 0.9; letter-spacing: -0.02em; }
+.pass__city { display: flex; align-items: center; gap: 0.5em; font-family: var(--font-ui); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap; }
+.pass__sky { flex: 1; min-width: 56px; height: auto; overflow: visible; }
+.pass__arc, .pass__trail { fill: none; stroke-width: 2.5; stroke-linecap: round; }
+.pass__arc { stroke: var(--line); stroke-dasharray: 2 7; }
+.pass__trail { stroke: var(--accent); stroke-dasharray: 1 1; stroke-dashoffset: 0.42; }
+.pass__plane { fill: var(--ink); offset-distance: 58%; } /* offset-path : posé dans le HTML, depuis le tracé de l'arc */
+.pass__facts { display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-6); margin: var(--s-2) 0 0; padding-top: var(--s-4); border-top: 1px dashed var(--line); }
+.pass__facts div { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.pass__facts dt { font-family: var(--font-ui); font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); }
+.pass__facts dd { margin: 0; font-family: var(--font-mono); font-size: 14px; text-transform: uppercase; white-space: nowrap; }
+/* Le talon détachable, en couleur, avec ses deux encoches et son code-barres */
+.pass__stub {
+  position: relative; display: flex; flex-direction: column; gap: var(--s-2);
+  padding: var(--s-5) var(--s-4); background: var(--accent); color: var(--paper);
+  border-left: 2px dashed rgb(245 240 231 / 0.5);
+}
+.pass__stub::before, .pass__stub::after {
+  content: ""; position: absolute; left: -12px; width: 22px; height: 22px; border-radius: 50%;
+  background: var(--paper); border: 1px solid var(--line);
+}
+.pass__stub::before { top: -12px; }
+.pass__stub::after { bottom: -12px; }
+.pass__stub-label { font-family: var(--font-ui); font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.85; }
+.pass__stub-route { font-family: var(--font-display); font-size: 22px; line-height: 1.1; white-space: nowrap; }
+.pass__barcode { flex: 1; min-height: 56px; display: flex; gap: 1.5px; margin-block: var(--s-2); }
+.pass__barcode span { background: var(--paper); }
+.pass__barcode span:nth-child(7n + 4) { opacity: 0; }
+
+/* L'avion décolle quand la carte entre à l'écran et se pose quand elle atteint le milieu. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .pass__plane, .pass__trail {
+      animation: 1ms linear both;
+      animation-timeline: --flight;
+      animation-range: entry 100% cover 55%;
+    }
+    .pass__plane { animation-name: fly; animation-timing-function: ease-in-out; }
+    .pass__trail { animation-name: trail; animation-timing-function: ease-in-out; }
+  }
+}
+@keyframes fly { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+@keyframes trail { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
 .trajet__end { margin: 0; padding-top: var(--s-6); border-top: 1px solid var(--line); font-family: var(--font-ui); font-size: var(--fs-ui); color: var(--ink-soft); }
 
 @media (prefers-reduced-motion: reduce) { .dot { transition: none; } }
@@ -436,6 +500,23 @@ a.card__frame:hover img { transform: scale(1.03); }
   .dot { width: 18px; height: 18px; border-width: 3px; }
   .stop--both .dot { width: calc(var(--rail-food) - var(--rail-code) + 20px); }
   .stop__body { padding-bottom: var(--s-7); }
+  .stop--flight .stop__year { padding-top: 0; }
+  .pass { grid-template-columns: minmax(0, 1fr); margin: var(--s-4) 0 var(--s-7); }
+  /* Le talon passe sous le billet : la découpe devient horizontale */
+  .pass__stub { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px var(--s-4); padding: var(--s-4); border-left: 0; border-top: 2px dashed rgb(245 240 231 / 0.5); }
+  .pass__stub::before { top: -12px; left: -12px; }
+  .pass__stub::after { top: -12px; bottom: auto; left: auto; right: -12px; }
+  .pass__stub-route { grid-row: 2; }
+  .pass__barcode { grid-column: 2; grid-row: 1 / 4; width: 110px; min-height: 48px; margin: 0; }
+  .pass__main { padding: var(--s-4); }
+  /* Trop étroit pour tout aligner : l'arc passe au-dessus des deux aéroports */
+  .pass__route { display: grid; grid-template-columns: auto auto; justify-content: space-between; gap: var(--s-2) var(--s-3); }
+  .pass__sky { grid-column: 1 / -1; grid-row: 1; width: 100%; max-width: 280px; justify-self: center; }
+  .pass__code { font-size: 38px; }
+  .pass__city { font-size: 11px; letter-spacing: 0.05em; }
+  .pass__facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pass__facts div:first-child { grid-column: 1 / -1; }
+  .pass__sky { margin-bottom: var(--s-2); }
 }
 
 /* Travailler avec moi : la une du guide en feuille penchée, et ses principes */
