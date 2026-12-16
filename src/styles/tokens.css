@@ -60,6 +60,7 @@
 
   /* Projects (brand colours) */
   --mp: #d98a30;
+  --mp-ink: #a5621c;   /* orange lisible en texte sur --paper */
   --rh-ink: #0d0c0b;
   --rh-cream: #f3ede2;
   --en-night: #0d0e14;

@@ -311,6 +311,124 @@ a.card__frame:hover img { transform: scale(1.03); }
 .pager small { font-family: var(--font-ui); font-size: 13px; color: var(--ink-soft); }
 .pager span { font-family: var(--font-display); font-size: 20px; line-height: 1.3; }
 
+/* ---------- /parcours ----------
+   Un plan de métro : la ligne du code (encre) court tout du long, celle de l'assiette (orange)
+   naît en 2014 et la longe jusqu'au terminus. Les correspondances relient les deux. */
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+.parcours-hero { display: flex; flex-direction: column; gap: var(--s-5); padding-block: var(--s-9) var(--s-8); }
+.parcours-hero h1 {
+  margin: 0; max-width: 15em;
+  font-family: var(--font-display); font-size: var(--fs-h1); line-height: 1.04; font-weight: 400;
+  letter-spacing: -0.025em; text-wrap: balance;
+}
+.parcours-hero h1 em { font-weight: 300; }
+.parcours-hero__intro { margin: 0; max-width: 36rem; font-size: var(--fs-lead); line-height: 1.55; text-wrap: pretty; }
+
+/* Les villes, reliées en pointillés comme un itinéraire de vol */
+.route { list-style: none; margin: 0; padding: var(--s-6) 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 52rem; }
+.route__stop { position: relative; display: flex; flex-direction: column; gap: 6px; padding-top: 30px; }
+.route__stop + .route__stop::before {
+  content: ""; position: absolute; top: 8px; left: calc(-100% + 18px); right: calc(100% - 4px);
+  border-top: 2px dashed var(--ink-soft);
+}
+.route__dot { position: absolute; top: 0; left: 0; width: 18px; height: 18px; border-radius: 50%; border: 3px solid var(--ink); background: var(--paper); }
+.route__stop:first-child .route__dot, .route__stop:last-child .route__dot { background: var(--accent); border-color: var(--accent); }
+.route__place { font-family: var(--font-display); font-size: clamp(17px, 1.8vw, 24px); line-height: 1.15; letter-spacing: -0.01em; }
+.route__when { font-family: var(--font-ui); font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
+
+/* Le métier, en trois verbes */
+.metier { background: var(--paper-deep); border-block: 1px solid var(--line); }
+.metier__inner { display: flex; flex-direction: column; gap: var(--s-7); padding-block: var(--s-9); }
+.metier__lead { margin: 0; max-width: 40rem; font-family: var(--font-display); font-style: italic; font-weight: 300; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.35; text-wrap: pretty; }
+.verbs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: var(--s-6); }
+.verbs li { display: flex; flex-direction: column; gap: var(--s-3); padding-top: var(--s-5); border-top: 1.5px solid var(--ink); }
+.verbs__n { font-family: var(--font-display); font-style: italic; font-weight: 300; font-size: 44px; line-height: 1; color: var(--accent); }
+.verbs h3 { margin: 0; font-family: var(--font-display); font-size: 30px; font-weight: 500; letter-spacing: -0.015em; }
+.verbs p { margin: 0; font-size: 17px; line-height: 1.55; color: var(--ink-soft); text-wrap: pretty; }
+.metier .pullquote { margin: 0; }
+.metier .pullquote footer a { color: inherit; }
+
+/* Le plan des lignes */
+.trajet { display: flex; flex-direction: column; gap: var(--s-8); padding-block: var(--s-9) var(--s-10); }
+.legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-6); font-family: var(--font-ui); font-size: var(--fs-ui); color: var(--ink-soft); }
+.legend li { display: flex; align-items: center; gap: 10px; }
+.legend__swatch { width: 28px; height: 5px; border-radius: 3px; }
+.legend__swatch--code { background: var(--ink); }
+.legend__swatch--food { background: var(--mp); }
+
+.stops { list-style: none; margin: 0; padding: 0; }
+.stop {
+  --dot-y: 14px;        /* hauteur du centre de la station */
+  --rail-code: 18px;    /* position des deux rails dans la colonne */
+  --rail-food: 44px;
+  display: grid;
+  grid-template-columns: 7.5rem 64px minmax(0, 1fr);
+  grid-template-areas: "year track body";
+  column-gap: var(--s-4);
+}
+.stop__year {
+  grid-area: year; justify-self: end; padding-top: 2px;
+  font-family: var(--font-display); font-style: italic; font-weight: 300; font-size: 30px; line-height: 1;
+  letter-spacing: -0.02em; color: var(--accent);
+}
+.stop__track { grid-area: track; position: relative; }
+.rail { position: absolute; top: 0; bottom: 0; width: 5px; transform: translateX(-50%); }
+.rail--code { left: var(--rail-code); background: var(--ink); }
+.rail--food { left: var(--rail-food); background: var(--mp); }
+.stop--first .rail--code, .rail--start { top: var(--dot-y); }
+.stop--last .rail { bottom: auto; height: var(--dot-y); }
+.dot {
+  position: absolute; top: var(--dot-y); left: var(--rail-code);
+  width: 22px; height: 22px; border-radius: 50%; transform: translate(-50%, -50%);
+  background: #fffdf8; border: 4px solid var(--ink);
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.stop--food .dot { left: var(--rail-food); border-color: var(--mp); }
+/* Correspondance : une pastille qui enjambe les deux rails */
+.stop--both .dot { left: calc((var(--rail-code) + var(--rail-food)) / 2); width: calc(var(--rail-food) - var(--rail-code) + 24px); border-radius: 999px; }
+.stop:hover .dot { transform: translate(-50%, -50%) scale(1.15); }
+
+.stop__body { grid-area: body; display: flex; flex-direction: column; gap: var(--s-2); padding-bottom: var(--s-8); max-width: 38rem; }
+.stop--last .stop__body { padding-bottom: 0; }
+.stop__body h3 { margin: 4px 0 0; font-family: var(--font-display); font-size: clamp(26px, 2.4vw, 34px); line-height: 1.1; font-weight: 500; letter-spacing: -0.015em; }
+.stop__role { margin: 0; font-family: var(--font-display); font-style: italic; font-size: 19px; line-height: 1.3; }
+.stop__text { margin: var(--s-2) 0 0; font-size: 17px; line-height: 1.6; color: var(--ink-soft); text-wrap: pretty; }
+.stop__link { align-self: flex-start; margin-top: var(--s-2); padding: 4px 0; font-family: var(--font-ui); font-size: 14px; font-weight: 500; }
+.stop--food .stop__year { color: var(--mp-ink); }
+.stop--both h3 { color: var(--accent); }
+
+.trajet__end { margin: 0; padding-top: var(--s-6); border-top: 1px solid var(--line); font-family: var(--font-ui); font-size: var(--fs-ui); color: var(--ink-soft); }
+
+@media (prefers-reduced-motion: reduce) { .dot { transition: none; } }
+
+@media (max-width: 720px) {
+  .parcours-hero { padding-block: var(--s-7) var(--s-6); }
+  /* Deux villes par rangée : pas de pointillés pour le retour à la ligne */
+  .route { padding-top: var(--s-4); grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s-5); }
+  .route__stop:nth-child(3)::before { display: none; }
+  .route__place { font-size: 20px; }
+  .route__stop { padding-top: 26px; }
+  .route__when { font-size: 11px; letter-spacing: 0.05em; }
+  .metier__inner { padding-block: var(--s-7); gap: var(--s-6); }
+  .trajet { padding-block: var(--s-7) var(--s-8); gap: var(--s-6); }
+  /* L'année passe au-dessus du texte, les rails restent à gauche */
+  .stop {
+    --dot-y: 13px; --rail-code: 12px; --rail-food: 34px;
+    grid-template-columns: 48px minmax(0, 1fr);
+    grid-template-areas: "track year" "track body";
+    column-gap: var(--s-3);
+  }
+  .stop__year { justify-self: start; font-size: 26px; }
+  .stop__track { grid-row: 1 / 3; }
+  .dot { width: 18px; height: 18px; border-width: 3px; }
+  .stop--both .dot { width: calc(var(--rail-food) - var(--rail-code) + 20px); }
+  .stop__body { padding-bottom: var(--s-7); }
+}
+
 /* ---------- Mobile (≤ 720px) ---------- */
 @media (max-width: 720px) {
   .site-header__inner { padding-block: 10px; }
