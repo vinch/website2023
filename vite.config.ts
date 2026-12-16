@@ -3,12 +3,15 @@ import staticAdapter from "@sveltejs/adapter-static";
 import type { Adapter } from "@sveltejs/kit";
 import { sveltekit } from "@sveltejs/kit/vite";
 import { defineConfig } from "vite";
-import { LANG_COOKIE } from "./src/lib/i18n.ts";
+import { EN_SEGMENT, LANG_COOKIE } from "./src/lib/i18n.ts";
 
 const VERCEL_CONFIG = ".vercel/output/config.json";
 
-// Les pages anglaises sont prérendues sous /en, une adresse interne (voir src/lib/i18n.ts).
-const EN = "/en";
+/** Une route du config.json de Vercel (Build Output API), pour ce qu'on en lit. */
+type Route = { src?: string; status?: number };
+
+// Les pages anglaises sont prérendues sous /_en, une adresse interne (voir src/lib/i18n.ts).
+const EN = `/${EN_SEGMENT}` as const;
 
 // La version anglaise est servie à qui l'a choisie (cookie lang=en), ou, sans choix,
 // à qui a un navigateur dans une autre langue que le français. Sans en-tête
@@ -21,24 +24,32 @@ const ENGLISH: { has?: object[]; missing?: object[] }[] = [
   },
 ];
 
-// Les adresses de pages, pas les fichiers : /_app, /fonts, /projects et les fichiers
-// à la racine (/logo.svg, /rss.xml…) ne sont jamais réécrits, ni une adresse déjà
-// réécrite en /en. Une adresse inconnue l'est, pour tomber sur la 404 anglaise ; une
-// adresse finissant par / ne l'est qu'après la redirection de l'adaptateur vers l'adresse sans /.
-const PAGE = "^/(?!_app/|fonts/|projects/|en(?:/|$)|[^/]+\\.\\w+$)(.*[^/])$";
-
-/** Les routes Vercel du site bilingue, à placer avant celles de l'adaptateur. */
-function languageRoutes(redirects: object[]) {
+/** Les routes Vercel du site bilingue, à placer avant celles de l'adaptateur.
+ *  `redirects` : les redirections des load() prérendus (/parcours → /journey…). */
+function languageRoutes(redirects: Route[]) {
+  // Ce qu'on ne réécrit jamais : les fichiers (/_app, /fonts, /projects, /logo.svg, /rss.xml…),
+  // les adresses déjà réécrites en /_en, et les redirections prérendues, qui doivent
+  // rediriger dans les deux langues. Une adresse inconnue est réécrite, pour tomber sur
+  // la 404 anglaise ; une adresse finissant par / ne l'est qu'après la redirection de
+  // l'adaptateur vers l'adresse sans /.
+  const kept = [
+    "_app/",
+    "fonts/",
+    "projects/",
+    `${EN_SEGMENT}(?:/|$)`,
+    "[^/]+\\.\\w+$",
+    ...redirects.map((route) => `${route.src!.replace(/^\^?\//, "").replace(/\$$/, "")}$`),
+  ];
+  const page = `^/(?!${kept.join("|")})(.*[^/])$`;
   return [
-    // Les anciennes adresses en /en (et toute adresse tapée à la main) : une seule adresse par page.
-    { src: `^${EN}(?:/(.*))?$`, status: 308, headers: { Location: "/$1" } },
-    // Les redirections prérendues (/articles, /parcours…), avant la réécriture qui les cacherait.
+    // Les anciennes adresses en /en, publiques quelques heures : une seule adresse par page.
+    { src: "^/en(?:/(.*))?$", status: 308, headers: { Location: "/$1" } },
     ...redirects,
     // Réécritures, sans changer l'adresse du visiteur ; « continue » laisse les routes
-    // de l'adaptateur et le système de fichiers traiter l'adresse /en/… comme avant.
+    // de l'adaptateur et le système de fichiers traiter l'adresse /_en/… comme les autres.
     ...ENGLISH.flatMap((condition) => [
       { src: "^/$", dest: EN, ...condition, continue: true },
-      { src: PAGE, dest: `${EN}/$1`, ...condition, continue: true },
+      { src: page, dest: `${EN}/$1`, ...condition, continue: true },
     ]),
   ];
 }
@@ -48,7 +59,7 @@ function languageRoutes(redirects: object[]) {
 // - au début, le choix de la langue (languageRoutes) ;
 // - à la fin, après les fichiers, deux règles qui servent la 404 avec un statut 404
 //   (sinon Vercel répond par sa propre 404 en texte brut) : en anglais pour une adresse
-//   réécrite en /en, en français ailleurs (sauf pour les fichiers de /_app).
+//   réécrite en /_en, en français ailleurs (sauf pour les fichiers de /_app).
 function adapter(): Adapter {
   const base = staticAdapter();
   return {
@@ -58,7 +69,7 @@ function adapter(): Adapter {
       if (!process.env.VERCEL || !fs.existsSync(VERCEL_CONFIG)) return;
       const config = JSON.parse(fs.readFileSync(VERCEL_CONFIG, "utf8"));
       // Les redirections des load() prérendus sont en 301 ; celles de l'adaptateur (/blog/ → /blog) en 308.
-      const routes: { status?: number }[] = config.routes;
+      const routes: Route[] = config.routes;
       const redirects = routes.filter((route) => route.status === 301);
       config.routes = [
         ...languageRoutes(redirects),
@@ -86,7 +97,7 @@ export default defineConfig({
       paths: { relative: false },
       // Les liens du site mènent aux pages françaises : on donne les anglaises au prérendu
       // (les articles anglais viennent de entries(), dans la route article).
-      prerender: { entries: ["*", "/en", "/en/journey", "/en/blog", "/en/404"] },
+      prerender: { entries: ["*", EN, `${EN}/journey`, `${EN}/blog`, `${EN}/404`] },
     }),
   ],
 });

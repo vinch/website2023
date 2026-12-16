@@ -1,6 +1,6 @@
 /** Les langues du site. Une seule adresse par page (/journey), servie en français ou en anglais.
- *  Au build, chaque page est prérendue deux fois : /journey (français) et /en/journey (anglais).
- *  Ces adresses /en restent internes : Vercel sert l'une ou l'autre version sous l'adresse publique,
+ *  Au build, chaque page est prérendue deux fois : /journey (français) et /_en/journey (anglais).
+ *  Ces adresses /_en restent internes : Vercel sert l'une ou l'autre version sous l'adresse publique,
  *  d'après le cookie `lang` (le choix du visiteur) ou, à défaut, la langue du navigateur (vite.config.ts).
  *  Seule l'interface est traduite : les articles restent dans la langue où ils ont été écrits. */
 export type Lang = "fr" | "en";
@@ -13,14 +13,19 @@ export const LANG_COOKIE = "lang";
 
 export const isLang = (value: unknown): value is Lang => value === "fr" || value === "en";
 
+/** Le premier segment des pages anglaises prérendues (voir params.ts). Pas « en » : les anciennes
+ *  adresses publiques /en/… redirigent vers l'adresse sans /en, et la réécriture ne doit pas s'y prendre. */
+export const EN_SEGMENT = "_en";
+const EN_PREFIX = `/${EN_SEGMENT}`;
+
 /** La langue d'une adresse prérendue, d'après son premier segment. */
 export function langOf(pathname: string): Lang {
-  return pathname === "/en" || pathname.startsWith("/en/") ? "en" : "fr";
+  return pathname === EN_PREFIX || pathname.startsWith(`${EN_PREFIX}/`) ? "en" : "fr";
 }
 
-/** L'adresse publique d'une page : /en/journey (prérendu) → /journey. */
+/** L'adresse publique d'une page : /_en/journey (prérendu) → /journey. */
 export function unlocalize(pathname: string): string {
-  return langOf(pathname) === "en" ? pathname.slice(3) || "/" : pathname;
+  return langOf(pathname) === "en" ? pathname.slice(EN_PREFIX.length) || "/" : pathname;
 }
 
 /** Le nom de chaque langue, écrit dans cette langue. */

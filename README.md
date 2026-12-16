@@ -13,7 +13,7 @@ npm run build   # site statique dans build/
 
 Le site existe en français et en anglais, avec une seule adresse par page (`/journey`, `/blog`…). Par défaut, la langue est celle du navigateur : français si c'est sa première langue, anglais sinon. Le bouton FR/EN du header change la langue sans recharger la page et retient le choix dans un cookie `lang`.
 
-Au build, chaque page est prérendue deux fois : en français sous son adresse, en anglais sous `/en/…`. Ces adresses `/en` sont internes : sur Vercel, des règles de routage (dans `vite.config.ts`) servent la version anglaise sous l'adresse publique d'après le cookie ou, à défaut, l'en-tête `Accept-Language`. Sans cet en-tête (les robots des moteurs de recherche), c'est le français. Une adresse `/en/…` tapée à la main redirige vers l'adresse sans `/en`. En local, sans ce routage, la page arrive en français puis bascule.
+Au build, chaque page est prérendue deux fois : en français sous son adresse, en anglais sous `/_en/…`. Ces adresses `/_en` sont internes : sur Vercel, des règles de routage (dans `vite.config.ts`) servent la version anglaise sous l'adresse publique d'après le cookie ou, à défaut, l'en-tête `Accept-Language`. Sans cet en-tête (les robots des moteurs de recherche), c'est le français. Une adresse `/en/…` tapée à la main redirige vers l'adresse sans `/en`. En local, sans ce routage, la page arrive en français puis bascule.
 
 Seule l'interface est traduite : les textes sont à côté de leur page, dans un objet `{ fr, en }`, et les données (`src/lib/projects.ts`, `src/lib/parcours.ts`) ont chaque texte dans les deux langues. Les articles ne sont pas traduits : ils restent dans la langue où ils ont été écrits, avec une pastille FR ou EN.
 

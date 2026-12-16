@@ -9,7 +9,7 @@ const ONE_YEAR = 60 * 60 * 24 * 365;
 const served = browser ? document.documentElement.lang : "";
 let current = $state<Lang>(isLang(served) ? served : "fr");
 
-/** La langue de l'interface : celle de l'adresse prérendue (/en/…) au build, l'état partagé dans le navigateur. */
+/** La langue de l'interface : celle de l'adresse prérendue (/_en/…) au build, l'état partagé dans le navigateur. */
 export function currentLang(): Lang {
   return browser ? current : langOf(page.url.pathname);
 }
