@@ -133,6 +133,14 @@
           <h3>{stop.title}</h3>
           {#if stop.role}<p class="stop__role">{stop.role}</p>{/if}
           <p class="stop__text">{@html stop.text}</p>
+          {#if stop.clients}
+            <div class="stop__clients">
+              <p class="label label--soft">{stop.clients.label}</p>
+              <ul>
+                {#each stop.clients.names as name (name)}<li>{name}</li>{/each}
+              </ul>
+            </div>
+          {/if}
           {#if stop.link}
             <a class="stop__link" href={stop.link.href}>{stop.link.label} <span aria-hidden="true">→</span></a>
           {/if}
