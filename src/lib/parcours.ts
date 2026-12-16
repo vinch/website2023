@@ -144,6 +144,7 @@ export const stops: Stop[] = [
 /** Les grandes étapes, en tête de page. */
 export const route = [
   { place: "Hennuyères", when: "l'enfance" },
+  { place: "Bruxelles", when: "2007" },
   { place: "San Francisco", when: "2011" },
   { place: "Barcelone", when: "2015" },
   { place: "Hennuyères", when: "le retour" },
