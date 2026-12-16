@@ -224,9 +224,9 @@ export type Country = "be" | "us" | "es";
 
 /** Les grandes étapes, en tête de page. */
 export const route: { place: string; when: string; country: Country }[] = [
-  { place: "Hennuyères", when: "l'enfance", country: "be" },
+  { place: "Hennuyères", when: "1983", country: "be" },
   { place: "Bruxelles", when: "2007", country: "be" },
   { place: "San Francisco", when: "2011", country: "us" },
   { place: "Barcelone", when: "2015", country: "es" },
-  { place: "Hennuyères", when: "le retour", country: "be" },
+  { place: "Hennuyères", when: "2018", country: "be" },
 ];

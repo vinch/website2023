@@ -52,8 +52,8 @@
     {#each route as stop, i (i)}
       <li class="route__stop">
         <span class="route__dot" aria-hidden="true"></span>
-        <span class="route__place">{stop.place}{@render flag(stop.country)}</span>
-        <span class="route__when">{stop.when}</span>
+        <span class="route__place">{stop.place}</span>
+        <span class="route__when">{@render flag(stop.country)}{stop.when}</span>
       </li>
     {/each}
   </ol>
