@@ -3,8 +3,9 @@
   import "../styles/site.css";
   import { page } from "$app/state";
   import { afterNavigate, beforeNavigate } from "$app/navigation";
-  import { SITE_URL } from "#lib/format.ts";
-  import { OG_LOCALES, langOf, localize, unlocalize } from "#lib/i18n.ts";
+  import { onMount } from "svelte";
+  import { OG_LOCALES, unlocalize } from "#lib/i18n.ts";
+  import { chooseLang, currentLang, syncLang } from "#lib/lang.svelte.ts";
 
   let { children } = $props();
 
@@ -18,15 +19,15 @@
     document.documentElement.style.scrollBehavior = "";
   });
 
-  const lang = $derived(langOf(page.url.pathname));
+  const lang = $derived(currentLang());
   const other = $derived(lang === "fr" ? "en" : "fr");
-  /** L'adresse de la page, sans préfixe de langue. */
+  /** L'adresse publique de la page (au prérendu, la version anglaise est sous /en). */
   const path = $derived(unlocalize(page.url.pathname));
 
   const T = {
     fr: {
       nav: "Navigation principale",
-      links: { "/": "Projets", "/parcours": "Parcours", "/blog": "Blog" },
+      links: { "/": "Projets", "/journey": "Parcours", "/blog": "Blog" },
       prefs: "Langue et thème",
       switchLang: "Read in English",
       dark: "Mode sombre",
@@ -35,7 +36,7 @@
     },
     en: {
       nav: "Main navigation",
-      links: { "/": "Projects", "/parcours": "Journey", "/blog": "Blog" },
+      links: { "/": "Projects", "/journey": "Journey", "/blog": "Blog" },
       prefs: "Language and theme",
       switchLang: "Lire en français",
       dark: "Dark mode",
@@ -52,14 +53,8 @@
     return path.startsWith(href);
   };
 
-  // Les deux versions d'une page s'annoncent l'une l'autre. Pas pour les articles, qui ont
-  // une seule version de référence (voir la page article), ni pour les pages d'erreur.
-  const alternates = $derived(!page.error && !page.route.id?.includes("/article/"));
-
-  // <html lang> est posé au rendu serveur (hooks.server.ts) ; on le suit quand on change de langue sans recharger.
-  $effect(() => {
-    document.documentElement.lang = lang;
-  });
+  // <html lang> est posé au prérendu (hooks.server.ts), puis suivi par chooseLang().
+  onMount(syncLang);
 
   // Thème : <html data-theme> est posé par app.html avant le rendu, d'après le choix enregistré
   // ou le système. On le suit ici pour l'état du bouton.
@@ -88,31 +83,20 @@
 <svelte:head>
   <link rel="preload" href="/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
   <meta property="og:locale" content={OG_LOCALES[lang]} />
-  {#if alternates}
-    <link rel="alternate" hreflang="fr" href="{SITE_URL}{localize(path, 'fr')}" />
-    <link rel="alternate" hreflang="en" href="{SITE_URL}{localize(path, 'en')}" />
-    <link rel="alternate" hreflang="x-default" href="{SITE_URL}{localize(path, 'fr')}" />
-  {/if}
 </svelte:head>
 
 <header class="site-header">
   <div class="container site-header__inner">
-    <a class="brand" href={localize("/", lang)}><img src="/logo.svg" alt="" width="40" height="40" /><span>Vinch</span></a>
+    <a class="brand" href="/"><img src="/logo.svg" alt="" width="40" height="40" /><span>Vinch</span></a>
     <div class="site-header__end">
       <nav class="nav" aria-label={t.nav}>
         {#each Object.entries(t.links) as [href, label] (href)}
-          <a href={localize(href, lang)} aria-current={isCurrent(href) ? "page" : undefined}>{label}</a>
+          <a {href} aria-current={isCurrent(href) ? "page" : undefined}>{label}</a>
         {/each}
       </nav>
       <div class="prefs" role="group" aria-label={t.prefs}>
-        <a
-          class="pref"
-          href={localize(path, other)}
-          hreflang={other}
-          lang={other}
-          title={t.switchLang}
-          aria-label={t.switchLang}
-          data-sveltekit-noscroll>{other.toUpperCase()}</a
+        <button class="pref lang-toggle" type="button" lang={other} title={t.switchLang} aria-label={t.switchLang} onclick={() => chooseLang(other)}
+          >{other.toUpperCase()}</button
         >
         <button class="pref theme-toggle" type="button" aria-label={t.dark} title={t.dark} aria-pressed={dark} onclick={toggleTheme}>
           <svg class="theme-toggle__moon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"

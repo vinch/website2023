@@ -1,13 +1,14 @@
 <script lang="ts">
   import { page } from "$app/state";
   import { SITE_URL, formatDayMonth } from "#lib/format.ts";
-  import { LANGUAGE_NAMES, langOf, localize } from "#lib/i18n.ts";
+  import { LANGUAGE_NAMES, unlocalize } from "#lib/i18n.ts";
+  import { currentLang } from "#lib/lang.svelte.ts";
 
   let { data } = $props();
 
   const OG_IMAGE = "https://arweave.net/EjnAIpt6EUtJfhSavQLOjAQiv0ZCdYSfsEB-c7qHIDM";
 
-  const lang = $derived(langOf(page.url.pathname));
+  const lang = $derived(currentLang());
 
   const T = {
     fr: {
@@ -45,7 +46,7 @@
   <meta property="og:image" content={OG_IMAGE} />
   <meta property="og:title" content={t.title} />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="{SITE_URL}{page.url.pathname}" />
+  <meta property="og:url" content="{SITE_URL}{unlocalize(page.url.pathname)}" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:creator" content="@vinchbat" />
   <meta name="twitter:description" content={t.description} />
@@ -69,7 +70,7 @@
       <ul class="posts">
         {#each group.articles as article (article.slug)}
           <li>
-            <a class="post-link" href={localize(`/article/${article.slug}`, lang)}>
+            <a class="post-link" href={`/article/${article.slug}`}>
               <time datetime={article.date}>{formatDayMonth(article.date, lang)}</time>
               <span class="post-link__title" lang={article.language}>{@html article.title}</span>
               <span class="post-link__lang lang-pill" title={LANGUAGE_NAMES[article.language]}

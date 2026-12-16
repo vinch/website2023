@@ -1,12 +1,13 @@
 <script lang="ts">
   import { page } from "$app/state";
   import { SITE_URL, formatDate, plainTitle, resolveAsset } from "#lib/format.ts";
-  import { LANGUAGE_NAMES, langOf, localize } from "#lib/i18n.ts";
+  import { LANGUAGE_NAMES } from "#lib/i18n.ts";
+  import { currentLang } from "#lib/lang.svelte.ts";
 
   let { data } = $props();
 
-  // L'interface suit la langue de l'adresse, le texte reste dans celle de l'article.
-  const lang = $derived(langOf(page.url.pathname));
+  // L'interface suit la langue du visiteur, le texte reste dans celle de l'article.
+  const lang = $derived(currentLang());
 
   const T = {
     fr: {
@@ -33,10 +34,7 @@
   const article = $derived(data.article);
   const title = $derived(plainTitle(article.title));
   const image = $derived(resolveAsset(article.image));
-  // Une seule version de référence pour les moteurs : celle dont l'interface parle la langue de l'article.
-  const canonical = $derived(
-    SITE_URL + localize(`/article/${article.slug}`, article.language === "en" ? "en" : "fr"),
-  );
+  const canonical = $derived(`${SITE_URL}/article/${article.slug}`);
 
   let body: HTMLElement | undefined = $state();
 
@@ -75,7 +73,7 @@
 <div class="container">
   <article class="article">
     <header class="article__head">
-      <a class="back" href={localize("/blog", lang)}><span aria-hidden="true">←</span> {t.back}</a>
+      <a class="back" href="/blog"><span aria-hidden="true">←</span> {t.back}</a>
       <p class="meta">
         <time datetime={article.date}>{formatDate(article.date, lang)}</time>
         <span class="lang-pill" title={LANGUAGE_NAMES[article.language]}
@@ -104,11 +102,11 @@
       </div>
       <nav class="pager" aria-label={t.pager}>
         {#if data.previous}
-          <a href={localize(`/article/${data.previous.slug}`, lang)}
+          <a href={`/article/${data.previous.slug}`}
             ><small>{t.previous}</small><span lang={data.previous.language}>{@html data.previous.title}</span></a
           >
         {/if}
-        <a href={localize("/blog", lang)}><small>{t.all}</small><span>{t.count(data.total, data.since)}</span></a>
+        <a href="/blog"><small>{t.all}</small><span>{t.count(data.total, data.since)}</span></a>
       </nav>
     </footer>
   </article>

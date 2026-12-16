@@ -12,7 +12,7 @@ function hasDropCap(html: string): boolean {
   return text.length >= DROP_CAP_MIN_CHARS;
 }
 
-// Chaque article existe dans les deux interfaces : /article/x et /en/article/x.
+// Chaque article est prérendu dans les deux interfaces : /article/x et /en/article/x (adresse interne, voir i18n.ts).
 export function entries() {
   return listArticles().flatMap(({ slug }) => [{ slug }, { slug, lang: "en" }]);
 }

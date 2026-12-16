@@ -311,7 +311,7 @@ export const stops: Stop[] = [
       en: "I focus on the projects closest to my heart: a book in March 2027, a masterclass, an online arcade, wines from Abruzzo and a few others. I dream them up, and I build them.",
     },
     line: "both",
-    link: { href: "/#projets", label: { fr: "Voir les projets", en: "See the projects" } },
+    link: { href: "/#projects", label: { fr: "Voir les projets", en: "See the projects" } },
   },
 ];
 

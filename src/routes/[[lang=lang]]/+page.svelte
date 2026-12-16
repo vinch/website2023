@@ -1,10 +1,11 @@
 <script lang="ts">
   import { page } from "$app/state";
   import { SITE_URL } from "#lib/format.ts";
-  import { langOf } from "#lib/i18n.ts";
+  import { unlocalize } from "#lib/i18n.ts";
+  import { currentLang } from "#lib/lang.svelte.ts";
   import { host, projects } from "#lib/projects.ts";
 
-  const lang = $derived(langOf(page.url.pathname));
+  const lang = $derived(currentLang());
 
   const T = {
     fr: {
@@ -40,7 +41,7 @@
   <meta property="og:title" content={t.title} />
   <meta property="og:description" content={t.description} />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="{SITE_URL}{page.url.pathname}" />
+  <meta property="og:url" content="{SITE_URL}{unlocalize(page.url.pathname)}" />
   <meta property="og:image" content="{SITE_URL}/apple-touch-icon.png" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:creator" content="@vinchbat" />
@@ -64,7 +65,7 @@
       </p>
     {/if}
     <div class="hero__actions">
-      <a class="btn btn--ink" href="#projets">{t.cta} <span aria-hidden="true">↓</span></a>
+      <a class="btn btn--ink" href="#projects">{t.cta} <span aria-hidden="true">↓</span></a>
     </div>
   </div>
   <figure class="portrait">
@@ -72,7 +73,7 @@
   </figure>
 </section>
 
-<section class="projects" id="projets">
+<section class="projects" id="projects">
   <div class="container projects__inner">
     <div class="section-head">
       <h2>{t.projects}</h2>
