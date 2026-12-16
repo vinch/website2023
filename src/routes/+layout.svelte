@@ -4,6 +4,7 @@
   import { page } from "$app/state";
   import { afterNavigate, beforeNavigate } from "$app/navigation";
   import { onMount } from "svelte";
+  import { SITE_URL } from "#lib/format.ts";
   import { OG_LOCALES, unlocalize } from "#lib/i18n.ts";
   import { chooseLang, currentLang, syncLang } from "#lib/lang.svelte.ts";
 
@@ -83,6 +84,10 @@
 <svelte:head>
   <link rel="preload" href="/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
   <meta property="og:locale" content={OG_LOCALES[lang]} />
+  <!-- Une seule adresse par page, quelle que soit la langue servie. Les articles ont le leur, la 404 aucun. -->
+  {#if !page.error && !/\/(article|404)\b/.test(page.route.id ?? "")}
+    <link rel="canonical" href="{SITE_URL}{path}" />
+  {/if}
 </svelte:head>
 
 <header class="site-header">
