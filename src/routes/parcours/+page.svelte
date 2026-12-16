@@ -13,6 +13,17 @@
 
   // L'arc du vol, et un petit avion dessiné nez à droite, centré sur l'origine pour suivre l'arc.
   const ARC = "M14 54 Q120 -14 226 54";
+
+  // Faux billet : le siège reprend l'année (côté hublot), le code-barres est tiré de l'itinéraire.
+  const seat = (year: string) => `${year.slice(2)}A`;
+  function barcode(seed: string, count = 34) {
+    let h = 2166136261;
+    for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+    return Array.from({ length: count }, () => {
+      h ^= h << 13; h ^= h >>> 17; h ^= h << 5;
+      return (Math.abs(h) % 4) + 1;
+    });
+  }
   const PLANE =
     "M13 0c0-1.4-1.3-2.2-2.8-2.2H4.5L-2.5-12h-3.6l3.4 9.8H-8.6l-2.6-3.8h-2.6l1.7 5.4v1.2l-1.7 5.4h2.6l2.6-3.8h5.9l-3.4 9.8h3.6l7-9.8h5.7c1.5 0 2.8-.8 2.8-2.2z";
 </script>
@@ -147,11 +158,22 @@
                 </p>
               </div>
               <dl class="pass__facts">
+                <div><dt>Passager</dt><dd>V. Battaglia</dd></div>
+                <div><dt>Vol</dt><dd>VB{stop.flight.year}</dd></div>
+                <div><dt>Siège</dt><dd>{seat(stop.flight.year)}</dd></div>
                 <div><dt>Distance</dt><dd>{stop.flight.distance}</dd></div>
-                <div><dt>Décalage horaire</dt><dd>{stop.flight.jetlag}</dd></div>
+                <div><dt>Décalage</dt><dd>{stop.flight.jetlag}</dd></div>
               </dl>
             </div>
-            <span class="pass__stub" aria-hidden="true"><span class="pass__barcode"></span></span>
+            <!-- Le talon : faux billet, vrai code-barres (ou presque). -->
+            <div class="pass__stub" aria-hidden="true">
+              <span class="pass__stub-label">Embarquement</span>
+              <span class="pass__stub-route">{from.code} → {to.code}</span>
+              <span class="pass__barcode">
+                {#each barcode(stop.flight.year + from.code + to.code) as w, b (b)}<span style:flex-grow={w}></span>{/each}
+              </span>
+              <span class="pass__stub-label">Siège {seat(stop.flight.year)}</span>
+            </div>
           </div>
         </li>
       {/if}
