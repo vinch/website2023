@@ -49,8 +49,8 @@ export const projects: Project[] = [
     name: "Rehuman",
     tagline: { fr: "Learn to live again.", en: "Learn to live again." },
     description: {
-      fr: "Une masterclass de cinquante leçons, en français et en anglais, sur la façon de vivre à l'époque des machines intelligentes.",
-      en: "A fifty-lesson masterclass, in English and French, on how to live in the age of intelligent machines.",
+      fr: "Une masterclass de quarante leçons, en français et en anglais, sur la façon de vivre à l'époque des machines intelligentes.",
+      en: "A forty-lesson masterclass, in English and French, on how to live in the age of intelligent machines.",
     },
     url: "https://rehuman.now",
     image: {

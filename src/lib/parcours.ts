@@ -239,7 +239,7 @@ export const stops: Stop[] = [
   },
   {
     year: "2019",
-    place: BRUXELLES,
+    place: "Leuven",
     flight: {
       year: "2018",
       from: BCN,
