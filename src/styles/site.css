@@ -338,8 +338,8 @@ a.card__frame:hover img { transform: scale(1.03); }
 .route__dot { position: absolute; top: 0; left: 0; width: 18px; height: 18px; border-radius: 50%; border: 3px solid var(--ink); background: var(--paper); }
 .route__stop:first-child .route__dot, .route__stop:last-child .route__dot { background: var(--accent); border-color: var(--accent); }
 .route__place { font-family: var(--font-display); font-size: clamp(17px, 1.8vw, 24px); line-height: 1.15; letter-spacing: -0.01em; }
-.flag { display: inline-block; height: 0.6em; width: auto; margin-left: 0.35em; vertical-align: 0.05em; border-radius: 2px; box-shadow: 0 0 0 1px rgb(30 25 20 / 0.15); }
-.route__when { font-family: var(--font-ui); font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
+.flag { flex: none; height: 0.9em; width: auto; border-radius: 2px; box-shadow: 0 0 0 1px rgb(30 25 20 / 0.15); }
+.route__when { display: flex; align-items: center; gap: 0.6em; font-family: var(--font-ui); font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
 
 /* Le métier, en trois verbes */
 .metier { background: var(--paper-deep); border-block: 1px solid var(--line); }
@@ -409,7 +409,7 @@ a.card__frame:hover img { transform: scale(1.03); }
 
 @media (prefers-reduced-motion: reduce) { .dot { transition: none; } }
 
-/* Trop étroit pour cinq villes et leurs drapeaux sur une ligne : deux par rangée,
+/* Trop étroit pour cinq villes sur une ligne : deux par rangée,
    sans pointillés pour le retour à la ligne. */
 @media (max-width: 900px) {
   .route { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s-5); max-width: 32rem; }
