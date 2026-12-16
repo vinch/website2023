@@ -8,7 +8,8 @@ const VERCEL_CONFIG = ".vercel/output/config.json";
 
 // adapter-static, plus la page 404 sur Vercel : l'adaptateur y écrit un config.json
 // (Build Output API) qui s'arrête au système de fichiers, et Vercel répond alors par
-// sa propre 404 en texte brut. On ajoute une règle qui sert 404.html à la place.
+// sa propre 404 en texte brut. On ajoute en dernier, donc après les fichiers, une
+// règle qui sert 404.html avec un statut 404 (sauf pour les fichiers de /_app).
 function adapter(): Adapter {
   const base = staticAdapter();
   return {
@@ -17,7 +18,7 @@ function adapter(): Adapter {
       await base.adapt(builder);
       if (!process.env.VERCEL || !fs.existsSync(VERCEL_CONFIG)) return;
       const config = JSON.parse(fs.readFileSync(VERCEL_CONFIG, "utf8"));
-      config.routes.push({ handle: "error" }, { src: "^/(?!_app/).*", dest: "/404", status: 404 });
+      config.routes.push({ src: "^/(?!_app/).*", dest: "/404", status: 404 });
       fs.writeFileSync(VERCEL_CONFIG, JSON.stringify(config, null, 2));
     },
   };
