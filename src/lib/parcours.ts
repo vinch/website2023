@@ -160,7 +160,7 @@ export const stops: Stop[] = [
     place: "Paris",
     title: "Hexa",
     role: "CTO en résidence",
-    text: "Trois mois dans un venture builder pour explorer une idée de startup d'IA, de la page blanche jusqu'à un produit en production, testé avec de premiers clients.",
+    text: "Trois mois dans un venture builder pour construire TokenX, une plateforme qui aide les entreprises à comprendre, mesurer et améliorer l'usage de l'IA dans leurs équipes. De la page blanche jusqu'au produit en production, testé avec de premiers clients.",
     line: "code",
   },
   {
