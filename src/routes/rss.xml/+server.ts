@@ -21,7 +21,7 @@ export function GET() {
         : "";
       return `    <item>
       <title>${cdata(article.title)}</title>
-      <description>${cdata(renderArticle(article.content, { embeds: false }))}</description>
+      <description>${cdata(renderArticle(article, { embeds: false }))}</description>
       <link>${url}</link>
       <guid isPermaLink="false">${escape(article.txId || url)}</guid>
       <dc:creator>${cdata("Vincent Battaglia")}</dc:creator>

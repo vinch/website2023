@@ -92,12 +92,14 @@ const YOUTUBE_LINE =
   /\nhttps:\/\/www\.youtube\.com\/watch\?v=([a-zA-Z0-9_-]+)\n/g;
 
 // Le lecteur YouTube n'est chargé qu'au clic (voir la page article).
-const VIDEO_HTML =
-  '\n<div class="video" data-youtube-id="$1"><button class="video__play" type="button" aria-label="Lire la vidéo"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l12 7-12 7z"/></svg></button></div>\n';
+const PLAY_LABELS: Record<string, string> = { fr: "Lire la vidéo", en: "Play the video" };
+const videoHtml = (language: string) =>
+  `\n<div class="video" data-youtube-id="$1"><button class="video__play" type="button" aria-label="${PLAY_LABELS[language] ?? PLAY_LABELS.fr}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l12 7-12 7z"/></svg></button></div>\n`;
 
-/** HTML d'un article. Avec `embeds`, une ligne YouTube seule devient un lecteur intégré. */
-export function renderArticle(content: string, { embeds = true } = {}): string {
-  let source = resolveAsset(content);
-  if (embeds) source = source.replace(YOUTUBE_LINE, VIDEO_HTML);
+/** HTML d'un article. Avec `embeds`, une ligne YouTube seule devient un lecteur intégré,
+ *  dont le bouton est libellé dans la langue de l'article. */
+export function renderArticle(article: Article, { embeds = true } = {}): string {
+  let source = resolveAsset(article.content);
+  if (embeds) source = source.replace(YOUTUBE_LINE, videoHtml(article.language));
   return markdown.parse(source, { async: false });
 }

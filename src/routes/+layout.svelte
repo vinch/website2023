@@ -3,6 +3,8 @@
   import "../styles/site.css";
   import { page } from "$app/state";
   import { afterNavigate, beforeNavigate } from "$app/navigation";
+  import { SITE_URL } from "#lib/format.ts";
+  import { OG_LOCALES, langOf, localize, unlocalize } from "#lib/i18n.ts";
 
   let { children } = $props();
 
@@ -16,33 +18,112 @@
     document.documentElement.style.scrollBehavior = "";
   });
 
-  const links = [
-    { href: "/", label: "Projets" },
-    { href: "/parcours", label: "Parcours" },
-    { href: "/blog", label: "Blog" },
-  ];
+  const lang = $derived(langOf(page.url.pathname));
+  const other = $derived(lang === "fr" ? "en" : "fr");
+  /** L'adresse de la page, sans préfixe de langue. */
+  const path = $derived(unlocalize(page.url.pathname));
+
+  const T = {
+    fr: {
+      nav: "Navigation principale",
+      links: { "/": "Projets", "/parcours": "Parcours", "/blog": "Blog" },
+      prefs: "Langue et thème",
+      switchLang: "Read in English",
+      dark: "Mode sombre",
+      role: "Entrepreneur technique et créatif.",
+      social: "Réseaux",
+    },
+    en: {
+      nav: "Main navigation",
+      links: { "/": "Projects", "/parcours": "Journey", "/blog": "Blog" },
+      prefs: "Language and theme",
+      switchLang: "Lire en français",
+      dark: "Dark mode",
+      role: "Technical and creative entrepreneur.",
+      social: "Elsewhere",
+    },
+  };
+  const t = $derived(T[lang]);
 
   // Sur un article, c'est « Blog » qui est actif.
   const isCurrent = (href: string) => {
-    const path = page.url.pathname;
     if (href === "/") return path === "/";
     if (href === "/blog") return path.startsWith("/blog") || path.startsWith("/article/");
     return path.startsWith(href);
   };
+
+  // Les deux versions d'une page s'annoncent l'une l'autre. Pas pour les articles, qui ont
+  // une seule version de référence (voir la page article), ni pour les pages d'erreur.
+  const alternates = $derived(!page.error && !page.route.id?.includes("/article/"));
+
+  // <html lang> est posé au rendu serveur (hooks.server.ts) ; on le suit quand on change de langue sans recharger.
+  $effect(() => {
+    document.documentElement.lang = lang;
+  });
+
+  // Thème : <html data-theme> est posé par app.html avant le rendu, d'après le choix enregistré
+  // ou le système. On le suit ici pour l'état du bouton.
+  let dark = $state(false);
+  $effect(() => {
+    const root = document.documentElement;
+    const sync = () => (dark = root.dataset.theme === "dark");
+    sync();
+    const observer = new MutationObserver(sync);
+    observer.observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+    return () => observer.disconnect();
+  });
+
+  // Revenir au thème du système efface le choix : le site le suit de nouveau s'il change.
+  function toggleTheme() {
+    const next = dark ? "light" : "dark";
+    const system = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    try {
+      if (next === system) localStorage.removeItem("theme");
+      else localStorage.setItem("theme", next);
+    } catch {}
+    document.documentElement.dataset.theme = next;
+  }
 </script>
 
 <svelte:head>
   <link rel="preload" href="/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+  <meta property="og:locale" content={OG_LOCALES[lang]} />
+  {#if alternates}
+    <link rel="alternate" hreflang="fr" href="{SITE_URL}{localize(path, 'fr')}" />
+    <link rel="alternate" hreflang="en" href="{SITE_URL}{localize(path, 'en')}" />
+    <link rel="alternate" hreflang="x-default" href="{SITE_URL}{localize(path, 'fr')}" />
+  {/if}
 </svelte:head>
 
 <header class="site-header">
   <div class="container site-header__inner">
-    <a class="brand" href="/"><img src="/logo.svg" alt="" width="40" height="40" /><span>Vinch</span></a>
-    <nav class="nav" aria-label="Navigation principale">
-      {#each links as link (link.href)}
-        <a href={link.href} aria-current={isCurrent(link.href) ? "page" : undefined}>{link.label}</a>
-      {/each}
-    </nav>
+    <a class="brand" href={localize("/", lang)}><img src="/logo.svg" alt="" width="40" height="40" /><span>Vinch</span></a>
+    <div class="site-header__end">
+      <nav class="nav" aria-label={t.nav}>
+        {#each Object.entries(t.links) as [href, label] (href)}
+          <a href={localize(href, lang)} aria-current={isCurrent(href) ? "page" : undefined}>{label}</a>
+        {/each}
+      </nav>
+      <div class="prefs" role="group" aria-label={t.prefs}>
+        <a
+          class="pref"
+          href={localize(path, other)}
+          hreflang={other}
+          lang={other}
+          title={t.switchLang}
+          aria-label={t.switchLang}
+          data-sveltekit-noscroll>{other.toUpperCase()}</a
+        >
+        <button class="pref theme-toggle" type="button" aria-label={t.dark} title={t.dark} aria-pressed={dark} onclick={toggleTheme}>
+          <svg class="theme-toggle__moon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+            ><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" /></svg
+          >
+          <svg class="theme-toggle__sun" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            ><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" /></svg
+          >
+        </button>
+      </div>
+    </div>
   </div>
 </header>
 
@@ -50,16 +131,16 @@
   {@render children()}
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer scheme-dark">
   <div class="container site-footer__inner">
     <div class="signature">
       <img src="/logo.svg" alt="" width="48" height="48" />
       <div>
         <span class="signature__name">Vincent Battaglia</span>
-        <span class="signature__role">Entrepreneur technique et créatif.</span>
+        <span class="signature__role">{t.role}</span>
       </div>
     </div>
-    <nav class="social" aria-label="Réseaux">
+    <nav class="social" aria-label={t.social}>
       <a href="https://instagram.com/vinchbat" aria-label="Instagram" title="Instagram"
         ><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
           ><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" /></svg

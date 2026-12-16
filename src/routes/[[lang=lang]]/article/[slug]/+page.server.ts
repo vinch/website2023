@@ -12,21 +12,22 @@ function hasDropCap(html: string): boolean {
   return text.length >= DROP_CAP_MIN_CHARS;
 }
 
+// Chaque article existe dans les deux interfaces : /article/x et /en/article/x.
 export function entries() {
-  return listArticles().map(({ slug }) => ({ slug }));
+  return listArticles().flatMap(({ slug }) => [{ slug }, { slug, lang: "en" }]);
 }
 
 export function load({ params }) {
   const found = getArticle(params.slug);
   if (!found) error(404, "Article introuvable");
-  const { content, ...article } = found;
+  const { content: _content, ...article } = found;
 
   // Les articles sont triés du plus récent au plus ancien : le précédent est le suivant de la liste.
   const all = listArticles();
   const index = all.findIndex((a) => a.slug === article.slug);
   const older = all[index + 1];
 
-  const html = renderArticle(content);
+  const html = renderArticle(found);
 
   return {
     article,

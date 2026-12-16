@@ -1,3 +1,5 @@
+import type { Lang } from "#lib/i18n.ts";
+
 export const SITE_URL = "https://vinch.be";
 const ARWEAVE_GATEWAY_URL = "https://arweave.net";
 
@@ -11,26 +13,12 @@ export function plainTitle(title: string): string {
   return title.replace(/&nbsp;/g, " ");
 }
 
-const formatter = new Intl.DateTimeFormat("fr", {
-  year: "numeric",
-  month: "long",
-  day: "numeric",
-  timeZone: "UTC",
-});
+const toDate = (date: string) => new Date(`${date}T00:00:00Z`);
 
-export function formatDate(date: string): string {
-  return formatter.format(new Date(`${date}T00:00:00Z`));
-}
-
-const dayMonthFormatter = new Intl.DateTimeFormat("fr", {
-  month: "long",
-  day: "numeric",
-  timeZone: "UTC",
-});
+/** « 6 décembre 2026 », « December 6, 2026 ». */
+export const formatDate = (date: string, lang: Lang) =>
+  toDate(date).toLocaleDateString(lang, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 
 /** « 29 novembre », pour les listes groupées par année. */
-export function formatDayMonth(date: string): string {
-  return dayMonthFormatter.format(new Date(`${date}T00:00:00Z`));
-}
-
-export const LANGUAGE_NAMES: Record<string, string> = { fr: "Français", en: "English" };
+export const formatDayMonth = (date: string, lang: Lang) =>
+  toDate(date).toLocaleDateString(lang, { month: "long", day: "numeric", timeZone: "UTC" });
