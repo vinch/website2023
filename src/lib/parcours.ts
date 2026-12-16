@@ -86,7 +86,7 @@ export const stops: Stop[] = [
     year: "2013",
     place: "San Francisco",
     title: "Instaply",
-    role: "Deuxième employé, product engineer",
+    role: "Membre fondateur, product engineer",
     text: "Le service client par SMS, pour les commerces. Je passe côté produit : la roadmap, l'UX, Scrum, et toujours du code. En trois ans et demi, l'équipe passe de 3 à presque 30 personnes, et les utilisateurs de moins de 50 à des centaines de milliers.",
     clients: {
       label: "Clients",
