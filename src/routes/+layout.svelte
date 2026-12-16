@@ -2,8 +2,19 @@
   import "../styles/tokens.css";
   import "../styles/site.css";
   import { page } from "$app/state";
+  import { afterNavigate, beforeNavigate } from "$app/navigation";
 
   let { children } = $props();
+
+  // Le défilement doux (site.css) sert aux ancres internes. Entre deux pages,
+  // SvelteKit remet le scroll en haut : on coupe l'animation le temps du saut,
+  // sinon la nouvelle page s'affiche en bas puis remonte.
+  beforeNavigate(() => {
+    document.documentElement.style.scrollBehavior = "auto";
+  });
+  afterNavigate(() => {
+    document.documentElement.style.scrollBehavior = "";
+  });
 
   const links = [
     { href: "/", label: "Projets" },
