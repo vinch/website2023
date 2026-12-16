@@ -1,6 +1,6 @@
 <script lang="ts">
   import { SITE_URL } from "#lib/format.ts";
-  import { route, stops, type Country } from "#lib/parcours.ts";
+  import { principles, route, stops, type Country } from "#lib/parcours.ts";
 
   const TITLE = "Parcours · Vincent Battaglia";
   const DESCRIPTION =
@@ -90,8 +90,8 @@
         <span class="verbs__n">3</span>
         <h3>Faire grandir</h3>
         <p>
-          Recruter, organiser, transmettre. Et finir par se rendre inutile&nbsp;: c'est le signe que
-          l'équipe tient debout toute seule.
+          Au début, je code. Puis je passe à l'architecture, au recrutement et à l'organisation,
+          jusqu'à ce que l'équipe tienne debout sans moi.
         </p>
       </li>
     </ol>
@@ -102,7 +102,7 @@
   </div>
 </section>
 
-<section class="container trajet">
+<section class="container trajet" id="plan">
   <div class="section-head">
     <h2>Le plan des lignes</h2>
     <ul class="legend" aria-label="Légende">
@@ -142,6 +142,47 @@
   </ol>
 
   <p class="trajet__end">
-    Le CV complet, avec les dates exactes, est <a href="https://www.linkedin.com/in/vinch">sur LinkedIn</a>.
+    Le CV complet, avec tous les clients et les dates au mois près, est <a href="https://www.linkedin.com/in/vinch">sur LinkedIn</a>.
   </p>
+</section>
+
+<section class="facon" id="travailler">
+  <div class="container facon__inner">
+    <div class="facon__doc">
+      <!-- La feuille reprend la une du PDF ; le bouton dessous porte le même lien pour le clavier. -->
+      <a class="sheet" href="/work-with-me.pdf" download tabindex="-1" aria-hidden="true">
+        <span class="sheet__title">Work With Me</span>
+        <span class="sheet__by">Vincent Battaglia — CTO</span>
+        <span class="sheet__lines"><span></span><span></span><span></span><span></span></span>
+        <span class="sheet__h">What I optimize for</span>
+        <span class="sheet__lines"><span></span><span></span><span></span></span>
+        <span class="sheet__h">My role in the company</span>
+        <span class="sheet__lines"><span></span><span></span><span></span><span></span></span>
+        <span class="sheet__h">When to involve me</span>
+        <span class="sheet__lines"><span></span><span></span><span></span></span>
+      </a>
+      <a class="btn btn--ink" href="/work-with-me.pdf" download>
+        Télécharger le guide <span aria-hidden="true">↓</span>
+      </a>
+      <p class="facon__meta">PDF en anglais, 8 pages</p>
+    </div>
+    <div class="facon__body">
+      <h2>Travailler avec moi</h2>
+      <p class="facon__lead">
+        J'ai écrit un guide pour les équipes avec qui je travaille, techniques ou non&nbsp;: ce qui
+        compte pour moi, comment je décide, quand m'impliquer. En voici l'essentiel.
+      </p>
+      <ol class="principles">
+        {#each principles as principle, i (i)}
+          <li>
+            <span class="principles__n">{i + 1}</span>
+            <div>
+              <h3>{principle.title}</h3>
+              <p>{principle.text}</p>
+            </div>
+          </li>
+        {/each}
+      </ol>
+    </div>
+  </div>
 </section>
