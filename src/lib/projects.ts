@@ -13,7 +13,7 @@ export type Project = {
   /** `overlay` : calque transparent aux mêmes dimensions, posé au-dessus de l'image sans le fondu. */
   image: { src: string; alt: string; width: number; height: number; overlay?: string };
   /** Cadre de la carte (`card__frame--<frame>` dans site.css). Absent pour le projet à la une. */
-  frame?: "rehuman" | "encore" | "mezzaterra" | "chaos";
+  frame?: "rehuman" | "encore" | "mezzaterra" | "brusfo" | "chaos";
 };
 
 /** Le premier projet est mis à la une, les suivants sont en cartes. */
@@ -73,6 +73,21 @@ export const projects: Project[] = [
       height: 1000,
     },
     frame: "mezzaterra",
+  },
+  {
+    id: "brusfo",
+    name: "BRUSFO",
+    tagline: "Le vol direct qui manque.",
+    description:
+      "Une campagne pour obtenir un vol sans escale entre Bruxelles et San Francisco, avec l'objectif de réunir 10 000 signatures.",
+    url: "https://brusfo.com",
+    image: {
+      src: "/projects/brusfo.svg",
+      alt: "Logo de BRUSFO, une route en pointillés entre deux points",
+      width: 280,
+      height: 80,
+    },
+    frame: "brusfo",
   },
   {
     id: "chaoswarriors",

@@ -43,7 +43,7 @@
   <div class="container projects__inner">
     <div class="section-head">
       <h2>Les projets</h2>
-      <p>Cinq projets, du livre au club de moto.</p>
+      <p>Six projets, du livre au club de moto.</p>
     </div>
 
     <article class="feature">
