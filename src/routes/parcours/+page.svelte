@@ -1,6 +1,6 @@
 <script lang="ts">
   import { SITE_URL } from "#lib/format.ts";
-  import { route, stops } from "#lib/parcours.ts";
+  import { route, stops, type Country } from "#lib/parcours.ts";
 
   const TITLE = "Parcours · Vincent Battaglia";
   const DESCRIPTION =
@@ -24,6 +24,21 @@
   <meta name="twitter:creator" content="@vinchbat" />
 </svelte:head>
 
+<!-- Petits drapeaux dessinés en SVG : les emojis drapeaux ne s'affichent pas sous Windows. -->
+{#snippet flag(country: Country)}
+  <svg class="flag" aria-hidden="true" viewBox={country === "be" ? "0 0 15 13" : country === "us" ? "0 0 190 100" : "0 0 3 2"}>
+    {#if country === "be"}
+      <rect width="5" height="13" fill="#000" /><rect x="5" width="5" height="13" fill="#fae042" /><rect x="10" width="5" height="13" fill="#ed2939" />
+    {:else if country === "us"}
+      <rect width="190" height="100" fill="#b22234" />
+      {#each [1, 3, 5, 7, 9, 11] as i (i)}<rect y={(i * 100) / 13} width="190" height={100 / 13} fill="#fff" />{/each}
+      <rect width="76" height={(7 * 100) / 13} fill="#3c3b6e" />
+    {:else}
+      <rect width="3" height="2" fill="#aa151b" /><rect y="0.5" width="3" height="1" fill="#f1bf00" />
+    {/if}
+  </svg>
+{/snippet}
+
 <section class="container parcours-hero">
   <p class="label label--soft">Parcours</p>
   <h1>Vingt-cinq ans à transformer des idées <em>en logiciels qui marchent.</em></h1>
@@ -37,7 +52,7 @@
     {#each route as stop, i (i)}
       <li class="route__stop">
         <span class="route__dot" aria-hidden="true"></span>
-        <span class="route__place">{stop.place}</span>
+        <span class="route__place">{stop.place}{@render flag(stop.country)}</span>
         <span class="route__when">{stop.when}</span>
       </li>
     {/each}
