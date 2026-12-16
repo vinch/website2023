@@ -11,7 +11,7 @@ export type Stop = {
   /** HTML court (liens autorisés), rendu tel quel. */
   text: string;
   line: Line;
-  /** Clients ou utilisateurs connus, affichés en liste sous le texte. */
+  /** Clients ou utilisateurs connus (dix au plus), affichés en liste sous le texte. */
   clients?: { label: string; names: string[] };
   /** Article du blog écrit à l'époque, ou autre page du site. */
   link?: { href: string; label: string };
@@ -45,7 +45,7 @@ export const stops: Stop[] = [
     text: "La première agence web du pays. Le responsable des développeurs lisait mon blog : pas d'entretien technique, mes articles faisaient office de CV.",
     clients: {
       label: "Clients",
-      names: ["Audi", "BASE", "Brussels Airlines", "Dexia", "Electrabel Suez", "Fortis", "GlaxoSmithKline", "Keytrade", "Knauf Insulation", "Pfizer", "Seat", "Swift", "Teleroute", "Total", "Vacature", "Volkswagen", "Wrangler"],
+      names: ["Audi", "Volkswagen", "Seat", "Pfizer", "GlaxoSmithKline", "Total", "Brussels Airlines", "Fortis", "Swift", "Wrangler"],
     },
     line: "code",
   },
@@ -57,7 +57,7 @@ export const stops: Stop[] = [
     text: "Avec trois collègues d'Emakina, on monte notre propre agence, 1MD. Des sites et des applications web, de la technique au lancement : j'en suis responsable de bout en bout.",
     clients: {
       label: "Clients",
-      names: ["Activision", "Axa", "Borderlinx", "Capri-Sun", "Cherry", "Ciné Télé Revue", "Coca-Cola", "Fiat", "Greenpeace", "Groupolitan", "Immovlan", "Kia", "Love Condoms", "Malibu", "Nutella", "Škoda", "smart", "Sony Music", "TED", "Volkswagen", "Walibi", "YouRecycle"],
+      names: ["Coca-Cola", "Nutella", "TED", "Greenpeace", "Sony Music", "Activision", "Volkswagen", "Fiat", "Axa", "Capri-Sun"],
     },
     line: "code",
   },
@@ -77,7 +77,7 @@ export const stops: Stop[] = [
     text: "Xavier Damman, le cofondateur belge, m'appelle. Trois mois plus tard, je vis en Californie. Je code l'interface et le serveur, et je tiens la roadmap d'un outil qui permet de raconter l'actualité à partir des réseaux sociaux. Storify sera rachetée par Livefyre, puis par Adobe.",
     clients: {
       label: "Utilisé par",
-      names: ["The Washington Post", "The New York Times", "Los Angeles Times", "San Francisco Chronicle", "The Wall Street Journal", "USA Today", "The Guardian", "TIME", "Reuters", "BBC", "CNN", "ABC", "NBC", "ESPN", "Al Jazeera", "The Weather Channel", "TechCrunch", "Wired", "Mashable", "Gizmodo", "Fast Company", "Yahoo!", "MSN", "AOL", "Maison Blanche", "Nations unies", "Amnesty International", "Dell", "Samsung", "Levi's", "Arsenal", "FC Barcelone"],
+      names: ["The New York Times", "The Washington Post", "The Wall Street Journal", "The Guardian", "BBC", "CNN", "Reuters", "Maison Blanche", "Nations unies", "FC Barcelone"],
     },
     line: "code",
     link: { href: "/article/new-job-new-life", label: "Lire « New job. New life. »" },
