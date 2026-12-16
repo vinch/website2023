@@ -49,7 +49,7 @@
 
   <!-- Un polaroid raté, dans la veine du portrait de la home. -->
   <figure class="portrait error__polaroid" aria-hidden="true">
-    <div class="error__photo"><span>{status}</span></div>
+    <div class="error__photo"></div>
     <figcaption>{notFound ? "Rien à voir ici." : "Photo ratée."}</figcaption>
   </figure>
 </section>

@@ -313,28 +313,17 @@ a.card__frame:hover img { transform: scale(1.03); }
 
 /* ---------- Pages d'erreur (404 et autres) ----------
    Même gabarit que le hero de la home ; à la place du portrait, un polaroid raté
-   qui se développe au chargement : le numéro sort lentement d'un blanc surexposé. */
+   resté vide : il se développe au chargement, mais rien n'apparaît sur la photo. */
 .error { min-height: min(72vh, 760px); }
 .error__label { color: var(--accent); }
 .error__polaroid { position: relative; max-width: 380px; transform: rotate(-3deg); }
 .error__polaroid:hover { transform: rotate(0deg) translateY(-4px); }
 .error__photo {
   aspect-ratio: 4 / 5;
-  display: flex; align-items: center; justify-content: center;
-  overflow: hidden;
   background:
     radial-gradient(120% 90% at 30% 25%, #fffdf8 0%, transparent 60%),
     linear-gradient(160deg, var(--paper-deep), #d9ccb6);
   animation: develop-photo 3.2s ease-out both;
-}
-.error__photo span {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-weight: 300;
-  font-size: clamp(96px, 11vw, 150px);
-  letter-spacing: -0.05em;
-  color: var(--accent);
-  animation: develop-number 3.2s ease-out both;
 }
 .error__polaroid figcaption {
   position: absolute; inset: auto 16px 0; height: 64px;
@@ -345,12 +334,8 @@ a.card__frame:hover img { transform: scale(1.03); }
   from { filter: brightness(1.6) saturate(0); }
   to { filter: none; }
 }
-@keyframes develop-number {
-  0%, 15% { opacity: 0; filter: blur(10px); }
-  to { opacity: 1; filter: none; }
-}
 @media (prefers-reduced-motion: reduce) {
-  .error__photo, .error__photo span { animation: none; }
+  .error__photo { animation: none; }
 }
 .error__suggestion {
   align-self: flex-start;
@@ -393,7 +378,6 @@ button.btn { border: 0; cursor: pointer; }
 
   .error { min-height: 0; }
   .error__polaroid { max-width: 168px; padding: 8px 8px 34px; transform: rotate(-3deg); }
-  .error__photo span { font-size: 64px; }
   .error__polaroid figcaption { inset: auto 8px 0; height: 34px; font-size: 14px; }
 
   .blog-head { margin-bottom: 40px; }
