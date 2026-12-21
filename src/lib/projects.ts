@@ -15,7 +15,7 @@ export type Project = {
   /** `overlay` : calque transparent aux mêmes dimensions, posé au-dessus de l'image sans le fondu. */
   image: { src: string; alt: Text; width: number; height: number; overlay?: string };
   /** Cadre de la carte (`card__frame--<frame>` dans site.css). Absent pour le projet à la une. */
-  frame?: "rehuman" | "encore" | "mezzaterra" | "brusfo" | "chaos";
+  frame?: "ludus" | "rehuman" | "encore" | "mezzaterra" | "brusfo" | "chaos";
 };
 
 /** Le premier projet est mis à la une, les suivants sont en cartes. */
@@ -43,6 +43,21 @@ export const projects: Project[] = [
       height: 630,
       overlay: "/projects/mangeurperdu-questions.webp",
     },
+  },
+  {
+    id: "ludus",
+    name: "Ludus",
+    tagline: {
+      fr: "Comme si Figma et Google Slides avaient eu un bébé.",
+      en: "As if Figma and Google Slides had a baby.",
+    },
+    description: {
+      fr: "Un outil de présentation pour les créatifs, que j'ai cofondé en 2017. Une version de bureau open source est en préparation.",
+      en: "A presentation tool for creative people, which I cofounded in 2017. An open-source desktop version is in the works.",
+    },
+    url: "https://ludus.one",
+    image: { src: "/projects/ludus.svg", alt: { fr: "Logo de Ludus", en: "Ludus logo" }, width: 38, height: 58 },
+    frame: "ludus",
   },
   {
     id: "rehuman",

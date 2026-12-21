@@ -217,8 +217,10 @@ a:hover { color: var(--accent-hover); }
 .feature .btn--ink { color: var(--mp); font-weight: 600; }
 .tag { font-family: var(--font-ui); font-size: 14px; font-weight: 500; padding: 6px 12px; border: 1.5px solid var(--ink); border-radius: var(--radius-pill); }
 
-/* Project cards N°2–N°5: identical frame, brand-coloured ground */
+/* Project cards N°2–N°7: identical frame, brand-coloured ground */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: var(--s-7) var(--s-5); }
+/* Six cards: two rows of three on wide screens rather than five plus an orphan. */
+@media (min-width: 721px) { .cards { grid-template-columns: repeat(3, 1fr); } }
 .card { display: flex; flex-direction: column; gap: var(--s-4); }
 .card__frame { aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center; overflow: hidden; }
 .card__frame img { width: 100%; transition: transform 0.4s ease; }
@@ -230,6 +232,8 @@ a.card__frame:hover img { transform: scale(1.03); }
 .card__status { margin: 0; font-family: var(--font-ui); font-size: 14px; font-weight: 500; color: var(--ink-soft); }
 
 /* Per-project visual treatments */
+.card__frame--ludus { background: var(--ld-blue); }
+.card__frame--ludus img { width: 30%; }
 .card__frame--rehuman { background: var(--rh-cream); }
 .card__frame--rehuman img { height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.08); mix-blend-mode: multiply; }
 .card__frame--encore { background: var(--en-night); }
@@ -697,6 +701,7 @@ button.btn { border: 0; cursor: pointer; }
   .feature .btn { width: 100%; justify-content: center; }
   .feature .tag { display: none; }
   .card__frame { aspect-ratio: 4 / 3; }
+  .card__frame--ludus img { width: 22%; }
   .card__frame--encore img { width: 36%; }
   .card__frame--mezzaterra img { width: 86%; }
   .card__frame--brusfo img { width: 48%; }

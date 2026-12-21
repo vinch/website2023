@@ -231,8 +231,8 @@ export const stops: Stop[] = [
     title: "Ludus",
     role: { fr: "Cofondateur et CTO", en: "Cofounder and CTO" },
     text: {
-      fr: "Un outil de présentation pour les créatifs, comme si Sketch et Keynote avaient eu un bébé dans le cloud. Une toute petite équipe, entièrement à distance, en tête de Product Hunt quatre mois après les débuts. L'aventure dure presque sept ans.",
-      en: "A presentation tool for creative people, as if Sketch and Keynote had a baby in the cloud. A tiny, fully remote team, at the top of Product Hunt four months in. The adventure lasts almost seven years.",
+      fr: "Un outil de présentation pour les créatifs, comme si Sketch et Keynote avaient eu un bébé dans le cloud. Une toute petite équipe, entièrement à distance, en tête de Product Hunt quatre mois après les débuts. L'aventure continue aujourd'hui.",
+      en: "A presentation tool for creative people, as if Sketch and Keynote had a baby in the cloud. A tiny, fully remote team, at the top of Product Hunt four months in. The adventure still goes on today.",
     },
     line: "code",
     link: { href: "/article/heroku", label: { fr: "Lire « Why we built Ludus on Heroku »", en: "Read “Why we built Ludus on Heroku”" } },
@@ -307,8 +307,8 @@ export const stops: Stop[] = [
     title: { fr: "Mes propres projets", en: "My own projects" },
     role: { fr: "Terminus, pour l'instant", en: "End of the line, for now" },
     text: {
-      fr: "Je me consacre aux projets qui me tiennent à cœur : un livre en mars 2027, une masterclass, une salle de jeux en ligne, des vins des Abruzzes et quelques autres. Je les imagine, et je les construis.",
-      en: "I focus on the projects closest to my heart: a book in March 2027, a masterclass, an online arcade, wines from Abruzzo and a few others. I dream them up, and I build them.",
+      fr: "Je me consacre aux projets qui me tiennent à cœur : Ludus, un livre en mars 2027, une masterclass, une salle de jeux en ligne, des vins des Abruzzes et quelques autres. Je les imagine, et je les construis.",
+      en: "I focus on the projects closest to my heart: Ludus, a book in March 2027, a masterclass, an online arcade, wines from Abruzzo and a few others. I dream them up, and I build them.",
     },
     line: "both",
     link: { href: "/#projects", label: { fr: "Voir les projets", en: "See the projects" } },
