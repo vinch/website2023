@@ -48,8 +48,8 @@ export const projects: Project[] = [
     id: "ludus",
     name: "Ludus",
     tagline: {
-      fr: "Sketch et Keynote ont eu un bébé dans le cloud.",
-      en: "Sketch and Keynote had a baby in the cloud.",
+      fr: "Comme si Figma et Google Slides avaient eu un bébé.",
+      en: "As if Figma and Google Slides had a baby.",
     },
     description: {
       fr: "Un outil de présentation pour les créatifs, que j'ai cofondé en 2017. Une version de bureau open source est en préparation.",
