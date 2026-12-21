@@ -445,14 +445,25 @@ a.card__frame:hover img { transform: scale(1.03); }
 
 .pass {
   --pass-bg: var(--card);
+  --notch: 11px; /* rayon des deux encoches, percées à la jonction billet / talon */
   position: relative; grid-area: body; align-self: start;
   display: grid; grid-template-columns: minmax(0, 1fr) 10.5rem;
   max-width: 46rem; margin-bottom: var(--s-8);
-  background: var(--pass-bg); border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
-  box-shadow: 0 1px 0 color-mix(in srgb, var(--shadow) 4%, transparent), 0 14px 30px -18px color-mix(in srgb, var(--shadow) 35%, transparent);
+  border-radius: 14px; overflow: hidden;
+  /* Les encoches sont de vrais trous (masques sur les deux moitiés) : le contour et l'ombre
+     sont donc des drop-shadow, qui suivent la forme découpée, et non border / box-shadow. */
+  filter:
+    drop-shadow(1px 0 0 var(--line)) drop-shadow(-1px 0 0 var(--line))
+    drop-shadow(0 1px 0 var(--line)) drop-shadow(0 -1px 0 var(--line))
+    drop-shadow(0 10px 12px color-mix(in srgb, var(--shadow) 14%, transparent));
   view-timeline-name: --flight;
 }
-.pass__main { display: flex; flex-direction: column; gap: var(--s-3); padding: var(--s-5) var(--s-6); }
+.pass__main {
+  display: flex; flex-direction: column; gap: var(--s-3); padding: var(--s-5) var(--s-6); background: var(--pass-bg);
+  mask:
+    radial-gradient(circle var(--notch) at 100% 0, #0000 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--notch) at 100% 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
+}
 .pass__ticket { color: var(--accent); }
 .pass__route { display: flex; align-items: center; gap: var(--s-3); }
 .pass__airport { margin: 0; display: flex; flex-direction: column; gap: 6px; }
@@ -473,13 +484,10 @@ a.card__frame:hover img { transform: scale(1.03); }
   position: relative; display: flex; flex-direction: column; gap: var(--s-2);
   padding: var(--s-5) var(--s-4); background: var(--accent); color: var(--paper);
   border-left: 2px dashed color-mix(in srgb, var(--paper) 50%, transparent);
+  mask:
+    radial-gradient(circle var(--notch) at 0 0, #0000 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--notch) at 0 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
 }
-.pass__stub::before, .pass__stub::after {
-  content: ""; position: absolute; left: -12px; width: 22px; height: 22px; border-radius: 50%;
-  background: var(--paper); border: 1px solid var(--line);
-}
-.pass__stub::before { top: -12px; }
-.pass__stub::after { bottom: -12px; }
 .pass__stub-label { font-family: var(--font-ui); font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.85; }
 .pass__stub-route { font-family: var(--font-display); font-size: 22px; line-height: 1.1; white-space: nowrap; }
 .pass__barcode { flex: 1; min-height: 56px; display: flex; gap: 1.5px; margin-block: var(--s-2); }
@@ -545,8 +553,16 @@ a.card__frame:hover img { transform: scale(1.03); }
   .pass { grid-template-columns: minmax(0, 1fr); margin: var(--s-4) 0 var(--s-7); }
   /* Le talon passe sous le billet : la découpe devient horizontale */
   .pass__stub { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px var(--s-4); padding: var(--s-4); border-left: 0; border-top: 2px dashed color-mix(in srgb, var(--paper) 50%, transparent); }
-  .pass__stub::before { top: -12px; left: -12px; }
-  .pass__stub::after { top: -12px; bottom: auto; left: auto; right: -12px; }
+  .pass__stub {
+    mask:
+      radial-gradient(circle var(--notch) at 0 0, #0000 98%, #000) left / 51% 100% no-repeat,
+      radial-gradient(circle var(--notch) at 100% 0, #0000 98%, #000) right / 51% 100% no-repeat;
+  }
+  .pass__main {
+    mask:
+      radial-gradient(circle var(--notch) at 0 100%, #0000 98%, #000) left / 51% 100% no-repeat,
+      radial-gradient(circle var(--notch) at 100% 100%, #0000 98%, #000) right / 51% 100% no-repeat;
+  }
   .pass__stub-route { grid-row: 2; }
   .pass__barcode { grid-column: 2; grid-row: 1 / 4; width: 110px; min-height: 48px; margin: 0; }
   .pass__main { padding: var(--s-4); }
