@@ -14,8 +14,10 @@ export type Project = {
   tag?: Text;
   /** `overlay` : calque transparent aux mêmes dimensions, posé au-dessus de l'image sans le fondu. */
   image: { src: string; alt: Text; width: number; height: number; overlay?: string };
+  /** Carte double, pour une image en paysage. */
+  wide?: boolean;
   /** Cadre de la carte (`card__frame--<frame>` dans site.css). Absent pour le projet à la une. */
-  frame?: "ludus" | "rehuman" | "encore" | "mezzaterra" | "brusfo" | "chaos";
+  frame?: "ludus" | "rehuman" | "livingblc" | "encore" | "mezzaterra" | "brusfo" | "chaos";
 };
 
 /** Le premier projet est mis à la une, les suivants sont en cartes. */
@@ -78,6 +80,27 @@ export const projects: Project[] = [
       height: 1400,
     },
     frame: "rehuman",
+  },
+  {
+    id: "livingblc",
+    name: "Living BLC",
+    tagline: { fr: "Braine-le-Comte en 3D, maison par maison.", en: "Braine-le-Comte in 3D, house by house." },
+    description: {
+      fr: "Ma commune à survoler dans le navigateur : plus de 21 000 bâtiments et le relief, tirés de données publiques, avec les trains et les bus à l'horaire officiel.",
+      en: "My Belgian hometown, to fly over in the browser: more than 21,000 buildings and the terrain, drawn from public data, with trains and buses running on the official timetable.",
+    },
+    url: "https://livingblc.be",
+    image: {
+      src: "/projects/livingblc.webp",
+      alt: {
+        fr: "Vue 3D du centre de Braine-le-Comte autour de l'église Saint-Géry",
+        en: "3D view of central Braine-le-Comte around Saint-Géry church",
+      },
+      width: 1200,
+      height: 750,
+    },
+    frame: "livingblc",
+    wide: true,
   },
   {
     id: "encore",
