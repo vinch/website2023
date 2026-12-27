@@ -1,4 +1,4 @@
-import { SITE_URL, resolveAsset } from "#lib/format.ts";
+import { SITE_URL, absoluteAsset } from "#lib/format.ts";
 import { getArticle, listArticles, renderArticle } from "#lib/server/articles.ts";
 
 const ITEMS_NUMBER = 20;
@@ -9,6 +9,9 @@ const cdata = (text: string) => `<![CDATA[${text.replaceAll("]]>", "]]]]><![CDAT
 const escape = (text: string) =>
   text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll('"', "&quot;");
 
+/** Les images et les liens du site (`/articles/…`) en adresses complètes : le flux est lu ailleurs. */
+const absoluteUrls = (html: string) => html.replace(/ (src|href)="\/(?!\/)/g, ` $1="${SITE_URL}/`);
+
 export function GET() {
   const items = listArticles()
     .slice(0, ITEMS_NUMBER)
@@ -17,11 +20,11 @@ export function GET() {
       const url = `${SITE_URL}/article/${article.slug}`;
       const pubDate = new Date(`${article.date}T00:00:00Z`).toUTCString();
       const image = article.image
-        ? `\n      <media:content url="${escape(resolveAsset(article.image))}" medium="image"/>`
+        ? `\n      <media:content url="${escape(absoluteAsset(article.image))}" medium="image"/>`
         : "";
       return `    <item>
       <title>${cdata(article.title)}</title>
-      <description>${cdata(renderArticle(article, { embeds: false }))}</description>
+      <description>${cdata(absoluteUrls(renderArticle(article, { embeds: false })))}</description>
       <link>${url}</link>
       <guid isPermaLink="false">${escape(article.txId || url)}</guid>
       <dc:creator>${cdata("Vincent Battaglia")}</dc:creator>

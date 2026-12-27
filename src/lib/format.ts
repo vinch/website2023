@@ -8,6 +8,13 @@ export function resolveAsset(url: string): string {
   return url.replaceAll("ar://", `${ARWEAVE_GATEWAY_URL}/`);
 }
 
+/** L'adresse complète d'une image, pour les partages et le flux RSS : celles du site (`/articles/…`)
+ *  y sont lues hors de vinch.be. */
+export function absoluteAsset(url: string): string {
+  const resolved = resolveAsset(url);
+  return resolved.startsWith("/") ? `${SITE_URL}${resolved}` : resolved;
+}
+
 /** Titre sans entités HTML, pour <title> et les métadonnées. */
 export function plainTitle(title: string): string {
   return title.replace(/&nbsp;/g, " ");
