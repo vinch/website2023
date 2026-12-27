@@ -77,6 +77,7 @@ const FRENCH_WORDS: Rule[] = [
 const ENGLISH: Rule[] = [
   [/(?<=\S)[ \u00a0]+(?=[:;!?](?:\s|$))/gm, ""],
   [THOUSANDS, "$1,$2"],
+  [/\b([Cc])o-[Ff]ound/g, "$1ofound"],
 ];
 
 // Comme sur le site, un article sans langue est en français.

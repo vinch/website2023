@@ -7,7 +7,7 @@ language: "en"
 txId: "u0HwRyd9pazhRmFZlK9-WYH2P47Xnffyqbvz8CXCLrI"
 ---
 
-I’m the Co-Founder and CTO of [Ludus](https://ludus.one), which means I’m in charge of all things technical, but more generally, I’m responsible for the technical vision of the company. That’s not an easy job. How can you predict what kind of technologies you’ll use in 10 years when you see a new “revolutionary” JavaScript framework popping up almost every week? (OK, I may be exaggerating a little, but you get the point.)
+I’m the Cofounder and CTO of [Ludus](https://ludus.one), which means I’m in charge of all things technical, but more generally, I’m responsible for the technical vision of the company. That’s not an easy job. How can you predict what kind of technologies you’ll use in 10 years when you see a new “revolutionary” JavaScript framework popping up almost every week? (OK, I may be exaggerating a little, but you get the point.)
 
 Nevertheless, when people ask me to define myself, I don’t really talk about that CTO thing but I tell them I’m a “Product Engineer”. I don’t do technology for the sake of technology. I do technology because it helps me build great products. Why is it important that I tell you that? Because it’s exactly the reason why we decided to build Ludus on top of [Heroku](https://www.heroku.com).
 

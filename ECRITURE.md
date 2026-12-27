@@ -51,7 +51,7 @@ Dans le titre, l'espace insécable s'écrit `&nbsp;`. Ailleurs, taper une espace
 | email ⚙ | e-mail |
 | le Web, un site Web ⚙ | le web |
 | Internet | internet |
-| cofonder, cofondateur ⚙ | co-fonder |
+| cofonder, cofondateur ⚙ (en anglais : cofounder ⚙) | co-fonder, co-founder |
 | Wi-Fi ⚙ | WiFi |
 | connaître, coûter, goûter (orthographe classique) | connaitre, couter, gouter |
 | quoi qu’il en soit ⚙ | quoiqu’il en soit |
