@@ -1,7 +1,7 @@
 ---
 title: "La loi des 80/20 à toutes les sauces&nbsp;!"
 date: "2006-11-09"
-excerpt: ""
+excerpt: "80 % de ceci, 20 % de cela : petit florilège de ce qu’on fait dire à Pareto."
 image: "/articles/pareto/cover.webp"
 language: "fr"
 txId: "WeDRdO8Y7oTRVAUcIajxQ9Uj3haF-sxR2M5cOOUhUsM"

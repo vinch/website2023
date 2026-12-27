@@ -1,7 +1,7 @@
 ---
 title: "Je ne dois pas choisir ma langue&nbsp;!"
 date: "2009-11-15"
-excerpt: ""
+excerpt: "Les pages d’accueil qui demandent de choisir sa langue ne servent à rien, et quelques lignes de PHP suffisent à les éviter."
 image: "/articles/langue/cover.webp"
 language: "fr"
 txId: "eRkkOqpZ2WXSF4HR57XswtcznNv6n0KD57EK8h64E6g"

@@ -1,7 +1,7 @@
 ---
 title: "Books you should read if you give a fuck about your health"
 date: "2015-01-24"
-excerpt: ""
+excerpt: "Wheat, sugar, fat: the books that changed the way I eat."
 image: "/articles/books-health/cover.webp"
 language: "en"
 txId: "ED5hAYYGOsH3n3KF15WSC7MlMedpYAnotHpTybfS354"

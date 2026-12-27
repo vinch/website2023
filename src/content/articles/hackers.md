@@ -1,7 +1,7 @@
 ---
 title: "2011, l’année des hackers&nbsp;(?)"
 date: "2011-01-13"
-excerpt: ""
+excerpt: "Le hacker n’est pas un pirate, c’est un bidouilleur. Et je pense que son heure est venue."
 image: "/articles/hackers/cover.jpg"
 language: "fr"
 txId: "YY8G_0qG6-KRF9chqtnVkXWfRpOTntJUyz-1mqRCLNg"

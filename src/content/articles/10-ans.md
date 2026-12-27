@@ -1,7 +1,7 @@
 ---
 title: "10 ans&nbsp;!"
 date: "2016-02-12"
-excerpt: ""
+excerpt: "775 articles, près de 6 000 commentaires et quelques portes ouvertes : ce que ce blog a changé dans ma vie."
 image: "/articles/10-ans/cover.webp"
 language: "fr"
 txId: "B9wMt7UEaUcUzAqmwsn8dFf4OCf-0gBbyGB4oWBBrk8"

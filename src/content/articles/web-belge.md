@@ -1,7 +1,7 @@
 ---
 title: "L’état du Web belge – acte 3"
 date: "2012-02-02"
-excerpt: ""
+excerpt: "Du talent et des idées, la Belgique en a. Ce qui lui manque, c’est un bon environnement pour les faire grandir."
 image: "/articles/web-belge/cover.webp"
 language: "fr"
 txId: "aN85wxMEacOKr4xhbSkbFV20yLSoKdnezM-ji4A7D0g"

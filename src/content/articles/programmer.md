@@ -1,7 +1,7 @@
 ---
 title: "Apprendre à conduire et apprendre à programmer…"
 date: "2008-11-19"
-excerpt: ""
+excerpt: "Pourquoi il y a autant de langages de programmation sur mon CV."
 image: "/articles/programmer/cover.webp"
 language: "fr"
 txId: "QkSC24bd0Y4kM5gtMn8Z4NXq_ZsBFSbWavFDr33bWw8"

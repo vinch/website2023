@@ -1,7 +1,7 @@
 ---
 title: "J’avais vu juste…"
 date: "2007-12-29"
-excerpt: ""
+excerpt: "Fin 2007, je reprends une par une mes prédictions du début de l’année."
 image: "/articles/juste/cover.webp"
 language: "fr"
 txId: "SE_dxedj_i73Aac84Gr1sEOLNpz7rK7kQq-f60ZEKSY"

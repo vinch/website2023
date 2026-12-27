@@ -1,7 +1,7 @@
 ---
 title: "Chez moi c’est partout"
 date: "2015-07-19"
-excerpt: ""
+excerpt: "Belge par ma mère, italien par mon père, et expatrié : où est-ce, la maison ?"
 image: "/articles/partout/cover.webp"
 language: "fr"
 txId: "IsOgdQ_vhOtrlA15TcXmIyp-RN-whCykAw7N7caAQDk"

@@ -1,7 +1,7 @@
 ---
 title: "Combien ça coûte un site&nbsp;?"
 date: "2009-02-24"
-excerpt: ""
+excerpt: "La question que tous ceux qui font des sites ont déjà entendue, et ma réponse toute faite."
 image: "/articles/combien/cover.webp"
 language: "fr"
 txId: "JFIYqZRgW8MOHkScw3dp7GuL95VH9ZVwScBzUWog1WQ"

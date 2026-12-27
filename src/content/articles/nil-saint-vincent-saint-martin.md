@@ -1,7 +1,7 @@
 ---
 title: "Nil-Saint-Vincent-Saint-Martin"
 date: "2008-02-17"
-excerpt: ""
+excerpt: "Comment calcule-t-on le centre d’un pays aussi biscornu que la Belgique ?"
 image: "/articles/nil-saint-vincent-saint-martin/cover.webp"
 language: "fr"
 txId: "INXGMIH9nbuz8qlLhaedmj6J0cQwBSd47amTAQv9mIY"

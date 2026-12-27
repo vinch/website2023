@@ -1,7 +1,7 @@
 ---
 title: "Update"
 date: "2012-11-28"
-excerpt: ""
+excerpt: "Ce que m’a appris plus d’un an chez Storify, et une nouvelle à vous annoncer."
 image: "/articles/update/cover.webp"
 language: "fr"
 txId: "lHZyUIUY-lpVknkKLnAnGnuNCjCFXJZi5tG858eLMw8"

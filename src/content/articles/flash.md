@@ -1,7 +1,7 @@
 ---
 title: "Flash, c’est de la merde&nbsp;!"
 date: "2009-07-21"
-excerpt: ""
+excerpt: "Propriétaire, imparfaite, pénible à développer : je n’en suis pas fan non plus, mais cette technologie a encore sa raison d’exister."
 image: "/articles/flash/cover.webp"
 language: "fr"
 txId: "r8M6QKTijILHjOJrNCvdWDQs_Cnp07y3VkURVOobCgU"

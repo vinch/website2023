@@ -1,7 +1,7 @@
 ---
 title: "More books you should read if you give a fuck about your health"
 date: "2015-06-23"
-excerpt: ""
+excerpt: "Five more books about food, from a drinking man’s diet of 1964 to the case for butter."
 image: "/articles/more-books-health/cover.webp"
 language: "en"
 txId: "1GxUomd9bCdXFJZ9pt2B43zvdhGpahcbGCn7CE3M7T4"

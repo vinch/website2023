@@ -1,7 +1,7 @@
 ---
 title: "SFO ✈️ BCN"
 date: "2015-10-10"
-excerpt: ""
+excerpt: "California gave me a lot, including a daughter. But it never felt like a permanent decision."
 image: "/articles/sfo-bcn/cover.webp"
 language: "en"
 txId: "D7_XiPOZgW7ttjrAed5jqd7jGKerK4pHKseXxg3vFZ8"

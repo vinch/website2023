@@ -1,7 +1,7 @@
 ---
 title: "L’utopie de la vie privée sur Internet"
 date: "2010-11-26"
-excerpt: ""
+excerpt: "Tout ce qu’on fait sur le Web est public. Autant le savoir avant de reprocher quoi que ce soit à Facebook."
 image: "/articles/privacy/cover.webp"
 language: "fr"
 txId: "h15cOla488gx4MPvzf-MdHrjOrk1zkA0w9Gd5UfRcCw"

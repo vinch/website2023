@@ -1,7 +1,7 @@
 ---
 title: "Copy Paste"
 date: "2012-03-09"
-excerpt: ""
+excerpt: "Copier une startup qui marche et la lancer ailleurs : malin ou lamentable ?"
 image: "/articles/copy-paste/cover.webp"
 language: "fr"
 txId: "fKOIZdbTX--bE-t7v2_asIc2MlaTXOZOn_FkQFzPYV8"

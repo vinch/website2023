@@ -1,7 +1,7 @@
 ---
 title: "L’autre vie"
 date: "2013-11-24"
-excerpt: ""
+excerpt: "Une journée ordinaire, celle de mes 30 ans."
 image: "/articles/autre-vie/cover.webp"
 language: "fr"
 txId: "KzP20SgM27VZ3Eod_o-FmpNn_d_7pEeZHUgU2l0k6V0"

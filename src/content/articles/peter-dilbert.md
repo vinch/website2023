@@ -1,7 +1,7 @@
 ---
 title: "Le principe de Peter et le principe de Dilbert"
 date: "2010-08-02"
-excerpt: ""
+excerpt: "Comment devient-on chef quand on n’est pas compétent ? Deux réponses, aussi drôles que déprimantes."
 image: "/articles/peter-dilbert/cover.webp"
 language: "fr"
 txId: "6x_RBzzhAPzv6zVe3Knhko_ZIjJjrT4vWXG_sAUt1_I"

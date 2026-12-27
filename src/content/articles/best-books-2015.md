@@ -1,7 +1,7 @@
 ---
 title: "The 10 best books I read in 2015"
 date: "2016-01-05"
-excerpt: ""
+excerpt: "About 50 books in a year, from Dale Carnegie to The Martian. These are the ones I’d recommend first."
 image: "/articles/best-books-2015/cover.webp"
 language: "en"
 txId: "1g43-2xd0fDKrQbxayxEeZClFxxuFerkimagU-cE4sE"

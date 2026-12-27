@@ -1,7 +1,7 @@
 ---
 title: "50 jours à San Francisco"
 date: "2011-12-14"
-excerpt: ""
+excerpt: "La bouffe, le climat, le boulot : premier bilan de ma vie en Californie."
 image: "/articles/50-jours-sf/cover.webp"
 language: "fr"
 txId: "O_o2JpdG8mV74Jeme2WdVdcrpj08uYD32W9rcsayquM"

@@ -1,7 +1,7 @@
 ---
 title: "Startup belge"
 date: "2013-09-10"
-excerpt: ""
+excerpt: "Storify vient d’être racheté et la presse en parle comme d’une startup belge. Elle ne l’est pas."
 image: "/articles/startup-belge/cover.jpg"
 language: "fr"
 txId: "2qya1iFkKrtyA_XTzW-Op6YdUjGb7b7oJg0X6RB_m2c"

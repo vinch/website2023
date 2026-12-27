@@ -1,7 +1,7 @@
 ---
 title: "Est-ce que la Silicon Valley est le meilleur endroit pour démarrer sa startup&nbsp;?"
 date: "2016-01-26"
-excerpt: ""
+excerpt: "C’est cher, la concurrence est rude, et c’est pourtant toujours là que ça se passe."
 image: "/articles/silicon-valley/cover.webp"
 language: "fr"
 txId: "p-qV0zK3z-8BMQ6FznZR6II2yVIyBuI-YODLDMGzxa8"

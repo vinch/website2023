@@ -1,7 +1,7 @@
 ---
 title: "Mes prédictions pour 2007"
 date: "2007-01-03"
-excerpt: ""
+excerpt: "Dix prévisions pour le Web, sans prendre beaucoup de risques."
 image: "/articles/predictions-2007/cover.webp"
 language: "fr"
 txId: "iXIafALTF3QF7UKD0HneuZhEny-qI1eV9TlM-AoKSZM"

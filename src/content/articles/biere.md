@@ -1,7 +1,7 @@
 ---
 title: "La bière"
 date: "2013-11-16"
-excerpt: ""
+excerpt: "De l’orge à la bouteille, ce qu’il faut savoir avant de se mettre à brasser."
 image: "/articles/biere/cover.webp"
 language: "fr"
 txId: "OFKkBS5z2haElL_7sFLwNQO5OHTDffIp1euBPDDLVGo"

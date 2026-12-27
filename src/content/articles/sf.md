@@ -1,7 +1,7 @@
 ---
 title: "San Francisco"
 date: "2011-10-16"
-excerpt: ""
+excerpt: "Des Espagnols aux startups, un petit tour de la ville où je vais bientôt vivre."
 image: "/articles/sf/cover.webp"
 language: "fr"
 txId: "klN-2E8_oF9Jmus37Spy8P25fIQq9rVDiPCgwZafMiw"

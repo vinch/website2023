@@ -1,7 +1,7 @@
 ---
 title: "Comparaison"
 date: "2014-06-02"
-excerpt: ""
+excerpt: "Politique, météo, bouffe, banque, crottes de chien : ce qui change vraiment entre la Belgique et la Californie."
 image: "/articles/comparaison/cover.webp"
 language: "fr"
 txId: "2ZpfYC-qdDM879BOJaoUGxotKzdOcW-_Zz74jwONqfM"

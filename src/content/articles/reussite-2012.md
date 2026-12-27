@@ -1,7 +1,7 @@
 ---
 title: "Le secret de ma réussite en 2012"
 date: "2011-12-31"
-excerpt: ""
+excerpt: "Chaque 31 décembre, depuis neuf ans, je fais la même chose juste avant minuit."
 image: "/articles/reussite-2012/cover.jpg"
 language: "fr"
 txId: "8_r2tMtStm3XmInWHS8fjJPFS-5fyQbuWdQLFHU8Ec0"

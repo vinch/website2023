@@ -1,7 +1,7 @@
 ---
 title: "Savez-vous compter en hexatridécimal&nbsp;?"
 date: "2011-02-03"
-excerpt: ""
+excerpt: "Compter en base 36 permet de faire des URL très courtes. Explications, avec un peu de PHP."
 image: "/articles/hexatridecimal/cover.webp"
 language: "fr"
 txId: "olzS5XicFwddcxGJf6WfkWweZzt7cAXSpnF11aLlSFA"

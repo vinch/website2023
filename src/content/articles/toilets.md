@@ -1,7 +1,7 @@
 ---
 title: "💩⚡️💰"
 date: "2016-01-28"
-excerpt: ""
+excerpt: "An idea from the book I’m reading: toilets that need no pipes and produce electricity."
 image: "/articles/toilets/cover.webp"
 language: "en"
 txId: "FHU9o5nK2LpFHD0M5dnUp6vUVvX09r8EMUsnM6BCyyc"

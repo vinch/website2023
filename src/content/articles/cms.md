@@ -1,7 +1,7 @@
 ---
 title: "CMS 99% bad"
 date: "2009-01-08"
-excerpt: ""
+excerpt: "Un nouveau CMS m’emballe toujours au début. C’est après que ça se gâte."
 image: "/articles/cms/cover.webp"
 language: "fr"
 txId: "1HxCjN6L8GbwRaoA1Be6httx_ZKJPvyNcfKRV8R1vaA"

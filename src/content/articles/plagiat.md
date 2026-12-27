@@ -1,7 +1,7 @@
 ---
 title: "Éviter (un peu) le plagiat…"
 date: "2010-11-29"
-excerpt: ""
+excerpt: "Quelques lignes de JavaScript pour accueillir ceux qui copient votre site sans réfléchir."
 image: "/articles/plagiat/cover.webp"
 language: "fr"
 txId: "sVVsyOPyKG9LP2Gdr0akwaz-DDn50Q8svhNEExtiuRE"

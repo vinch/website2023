@@ -1,7 +1,7 @@
 ---
 title: "Je brasse ma propre bière"
 date: "2013-11-04"
-excerpt: ""
+excerpt: "Un voyage dans l’Oregon, une révélation, et me voilà avec un kit de brassage à la maison."
 image: "/articles/brassage/cover.webp"
 language: "fr"
 txId: "xCQ_IPlGZaZtojixObU8aMNWjUp9UCCUXzA2Y9R4O9A"

@@ -1,7 +1,7 @@
 ---
 title: "Eduard Pandele Forever"
 date: "2006-02-12"
-excerpt: ""
+excerpt: "Un vieux livre sur le HTML, du temps de Netscape Navigator 3.0, et des passages devenus cultes."
 image: "/articles/pandele/cover.webp"
 language: "fr"
 txId: "hy4ubOQVGRHGhohJvda8ZqbAuBApT9gFe8CahEciLOI"

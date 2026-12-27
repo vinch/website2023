@@ -1,7 +1,7 @@
 ---
 title: "Retour à l’écriture"
 date: "2015-12-31"
-excerpt: ""
+excerpt: "50 livres lus en 2015, et une résolution pour 2016 : au moins un article par semaine."
 image: "/articles/ecriture/cover.webp"
 language: "fr"
 txId: "0kzrt3eitTBC80vx9fwqg3-8V8lXS8MLWktKaxwagIs"

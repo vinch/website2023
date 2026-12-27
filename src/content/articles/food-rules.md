@@ -1,7 +1,7 @@
 ---
 title: "My review of “Food Rules” by Michael Pollan"
 date: "2015-04-13"
-excerpt: ""
+excerpt: "Simple rules for eating better, beautifully illustrated. I agree with most of them, not all."
 image: "/articles/food-rules/cover.webp"
 language: "en"
 txId: "MqJWWgmkRKM8Gv_zM8J2wpFVZV4nBajDeZY0-TX22Hc"

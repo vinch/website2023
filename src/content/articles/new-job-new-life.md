@@ -1,7 +1,7 @@
 ---
 title: "New job. New life."
 date: "2011-09-26"
-excerpt: ""
+excerpt: "Je quitte 1MD, la boîte que j’ai cofondée, pour rejoindre Storify à San Francisco."
 image: "/articles/new-job-new-life/cover.webp"
 language: "fr"
 txId: "Y0s0l_Fr4vj07H_Pjgx6PG2Q7xgMOCkwtLj2T7fi2Rw"

@@ -1,7 +1,7 @@
 ---
 title: "Mon nouveau défi"
 date: "2013-07-01"
-excerpt: ""
+excerpt: "Envoyer un message à un commerce plutôt que de lui téléphoner : c’est l’idée d’Instaply, que nous venons de lancer."
 image: "/articles/nouveau-defi/cover.webp"
 language: "fr"
 txId: "8Zgt8V9s8kGJRBNMuIXxDMyiLeCd-O7J-U58TOhDkkA"
