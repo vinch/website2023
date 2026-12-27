@@ -2,7 +2,7 @@
 title: "La bonne façon de manger (ou comment j’ai enfin compris mon corps)"
 date: "2014-07-16"
 excerpt: "Everything we’ve been told about food and exercise for the past 30 years is dead wrong."
-image: "ar://PBaRk6UOJhpdMBUphtVZoLAN9Kdoobe5lr5A7M8iAGo"
+image: "/articles/bonne-facon-de-manger/cover.webp"
 language: "fr"
 txId: "C2DxBjcFvK-y9JSmmObeTXRJaTBUBvUSQqMwNo7zEFs"
 ---
@@ -15,7 +15,7 @@ Cela fait maintenant une dizaine d’années que je suis **un peu plus gros que 
 
 J’ai décidé de prendre les choses en main et de faire une prise de sang pour voir ce qui ne tournait pas rond chez moi. Le verdict fut sans appel. **J’étais malade**. Et si je continuais sur cette voie, je risquais de devenir diabétique dans un futur plus ou moins proche. [Mon médecin, qui est un expert en nutrition](https://sanfranciscomedicalgroup.org/cm/content/pedro.asp), m’a alors conseillé un régime assez inhabituel, et qui a changé pour toujours ma relation avec la nourriture.
 
-![Vraie bouffe ?](ar://z1ToPvdg2wQOEn_lEWNfBzcTcvsvqzLvHOMC2g1t64I)
+![Vraie bouffe ?](/articles/bonne-facon-de-manger/vraie-bouffe.jpg)
 *Vraie bouffe ?*
 
 Ce régime, qu’on nomme **LCHF** (pour “low carb, high good fats”), consiste simplement à supprimer tous les sucres de son alimentation et à manger de la vraie nourriture (“real food”), sans devoir se soucier du gras et des calories et sans devoir peser tout ce qu’on mange. Il est très proche des régimes [Paleo](http://en.wikipedia.org/wiki/Paleolithic_diet), [Dukan](http://en.wikipedia.org/wiki/Dukan_Diet) ou [Atkins](http://en.wikipedia.org/wiki/Atkins_diet), mais je préfère ne pas lui coller d’étiquette. Même si je le désigne avec le terme “régime” par facilité d’écriture, c’est beaucoup plus qu’un régime, c’est un changement permanent des habitudes alimentaires. C’est devenu pour moi **LA** bonne façon de manger.
@@ -47,7 +47,7 @@ Voilà, ce n’est pas plus compliqué que ça. J’avoue avoir été très scep
 
 Après quelques jours sans sucre, j’ai commencé à me sentir vraiment mieux, à avoir beaucoup plus d’énergie, et plein d’autres problèmes que j’avais avec mon corps se sont résolus comme par magie. Comme conséquence heureuse, j’ai aussi perdu du poids. Et très vite. 5 kg durant les deux premières semaines. 10 autres sur les semaines/mois qui ont suivi. Mes analyses sanguines sont désormais **parfaitement dans les normes**, je pèse **83 kg** et j’ai un **[indice de masse corporel](http://fr.wikipedia.org/wiki/Indice_de_masse_corporelle) normal** (mais attention, l’IMC est à prendre avec des pincettes car il considère le jeune homme ci-dessous comme étant obèse).
 
-![Il a l’air con mais il n’est certainement pas obèse.](ar://QoIoYNNMz4vLNxzWxxP0RLnUzOkLM5npnAcCuw0aKzs)
+![Il a l’air con mais il n’est certainement pas obèse.](/articles/bonne-facon-de-manger/il-a-lair-con-mais-il-nest-certainement.webp)
 *Il a l’air con mais il n’est certainement pas obèse.*
 
 Cela semble tellement logique de penser que manger gras nous rend gras mais en réalité, **c’est manger trop sucré qui nous rend gras**.
@@ -102,7 +102,7 @@ S’il ne fallait retenir que **5 trucs** de ce que je viens de raconter, ce ser
 *   Faire de l’exercice ne fait pas perdre de poids.
 *   Le cholestérol ne provoque pas de maladies cardiaques et le sel probablement pas non plus.
 
-![La couverture du TIME en 1984 (qui met en garde contre le gras et le cholestérol) comparée à la couverture du TIME en 2014 (qui admet son erreur passée et encourage à manger du bon gras).](ar://xWho2GVZGGGz8C_UR9TD0TtiWWlP4Js7pHwGPTFqP8o)
+![La couverture du TIME en 1984 (qui met en garde contre le gras et le cholestérol) comparée à la couverture du TIME en 2014 (qui admet son erreur passée et encourage à manger du bon gras).](/articles/bonne-facon-de-manger/la-couverture-du-time-en-1984-qui-met-en.webp)
 *La couverture du TIME en 1984 (qui met en garde contre le gras et le cholestérol) comparée à la couverture du TIME en 2014 (qui admet son erreur passée et encourage à manger du bon gras).*
 
 Conclusion

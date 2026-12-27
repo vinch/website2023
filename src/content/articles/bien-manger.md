@@ -2,14 +2,14 @@
 title: "Petit guide du Bon Mangeur"
 date: "2016-08-09"
 excerpt: "Un autre livre de nutrition ? Oui."
-image: "ar://QIW7PrpQU7bZDkq17wTpXeIEZOIOSdiP3EG3uCbZZqA"
+image: "/articles/bien-manger/cover.webp"
 language: "fr"
 txId: "X_7ZaRZETmDw92EoMNKejixSf6GM-NkgAU7nemaBWXo"
 ---
 
 Si me connaissez personnellement ou [si vous suivez ce blog depuis suffisamment longtemps](https://vinch.be/article/bonne-facon-de-manger), vous savez que je me passionne depuis toujours pour la gastronomie et depuis quelques années pour la nutrition. J’ai commencé à écrire un bouquin à ce propos il y a plusieurs mois et [il est désormais disponible à la lecture sur Leanpub](https://leanpub.com/bienmanger). Il est encore loin d’être terminé mais vous pouvez déjà lire la première partie qui dresse un historique de nos habitudes alimentaires à travers les âges.
 
-![](ar://LrBIcXS-L0eviSr0CjPC4VAQiD0Efg4P9AaApyb8tDs)
+![](/articles/bien-manger/1.webp)
 
 Après de longues réflexions, j’ai décidé de nommer le livre “[Petit guide du Bon Mangeur](https://leanpub.com/bienmanger)“. “Bon mangeur” et par extension “bien manger” sont des expressions plutôt ambiguës. Cela peut vouloir dire qu’on mange de façon satisfaisante ou qu’on mange de façon saine. Nous avons aujourd’hui une conception de la nourriture qui est de se dire que si c’est savoureux, c’est probablement mauvais pour la santé, et inversement. On nous dit qu’on doit manger moins gras, moins sucré, moins salé, mais si on enlève toutes ces choses de notre nourriture, où est le plaisir ?
 

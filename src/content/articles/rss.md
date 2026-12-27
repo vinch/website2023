@@ -2,14 +2,14 @@
 title: "Le RSS est mort"
 date: "2013-03-13"
 excerpt: "En tout cas, il est mort pour moi. Un titre un poil tapageur ne pouvait pas faire de mal."
-image: "ar://EwVUMV6Sa5bBcn-sCN5hB0tnA6N0U19yi6Uc44hc3xc"
+image: "/articles/rss/cover.jpg"
 language: "fr"
 txId: "1W5SL16y97zkJ07EK2_7KQdtzbOvlmr5W-DWiM5BwR4"
 ---
 
 Plus tôt cette semaine, quand [Google a annoncé qu’ils comptaient tuer plusieurs de leurs services](http://googleblog.blogspot.com/2013/03/a-second-spring-of-cleaning.html), dont Google Reader, j’avoue avoir été moyennement étonné. Je n’utilise plus le service depuis un bon bout de temps maintenant et en lisant les raisons exprimées par Google, j’avais l’impression de ne pas être le seul. J’ai donc été très surpris par la gronde sur les réseaux sociaux qui a suivi l’annonce. Suis-je donc le seul à trouver que RSS est une technologie du passé ?
 
-![Google Reader](ar://EwVUMV6Sa5bBcn-sCN5hB0tnA6N0U19yi6Uc44hc3xc)
+![Google Reader](/articles/rss/cover.jpg)
 *Google Reader est mort, vive Google Reader !*
 
 J’ai arrêté de lire des flux RSS il y a environ quatre ans. Aussi étonnant que ça puisse paraître, Google Reader était un gros facteur de **stress** pour moi. J’étais vite débordé par les éléments non lus et les savoir s’empiler chaque minute dans mon agrégateur était assez angoissant. Dans le même temps, **Twitter** a pris de l’ampleur, j’ai commencé à suivre des gens de plus en plus intéressants et j’y ai vite trouvé mon compte pour rester informé. A partir d’un moment, je n’avais évidemment plus la possibilité de lire tous les tweets, mais je me disais que si une info était vraiment importante, elle serait tweetée plusieurs fois. Ça s’est vérifié.

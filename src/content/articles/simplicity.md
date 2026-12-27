@@ -2,7 +2,7 @@
 title: "Les principes de simplicité appliqués au design et au développement Web"
 date: "2008-08-03"
 excerpt: ""
-image: "ar://56FjRsEzK2qrSAeGTquZdW8TWSA010U2VDx9ZSvyNcU"
+image: "/articles/simplicity/cover.webp"
 language: "fr"
 txId: "20bUJxmEuoxQRwS7-jvySOBAG7HiMGP4XGYObv2mBac"
 ---

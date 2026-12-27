@@ -2,7 +2,7 @@
 title: "The case for NFT usernames"
 date: "2022-02-08"
 excerpt: "NFTs is a highly criticized topic at the moment. And it's understandable, most NFT projects these days are crappy profile pictures (PFP) projects. But I believe that we’ve only scratched the surface of what’s possible with NFTs, and there are other really interesting applications of this technology. Among them, one has particularly caught my attention: usernames."
-image: "ar://CN5Q-Fn1Dlfu16en2MbbnLK7pmsqgQOLxR64RxTYIYo"
+image: "/articles/nft-usernames/cover.webp"
 language: "en"
 txId: "1WeyJQ07xlymuZYrawdKj-lDcthIFFho70j_o5auqj8"
 ---

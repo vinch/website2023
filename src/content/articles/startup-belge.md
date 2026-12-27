@@ -2,7 +2,7 @@
 title: "Startup belge"
 date: "2013-09-10"
 excerpt: ""
-image: "ar://xGOYQvmhDKSzjN0Q_ZIk7DvPeP-VgIu6TgVcOUDu9b0"
+image: "/articles/startup-belge/cover.jpg"
 language: "fr"
 txId: "2qya1iFkKrtyA_XTzW-Op6YdUjGb7b7oJg0X6RB_m2c"
 ---

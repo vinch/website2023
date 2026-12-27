@@ -2,7 +2,7 @@
 title: "Retour à l’écriture"
 date: "2015-12-31"
 excerpt: ""
-image: "ar://nouqbxdwR8qeckk00yp1-WtaU5wZKcMCZzqJNJJ6pAw"
+image: "/articles/ecriture/cover.webp"
 language: "fr"
 txId: "0kzrt3eitTBC80vx9fwqg3-8V8lXS8MLWktKaxwagIs"
 ---
@@ -13,7 +13,7 @@ Ce blog aura **10 ans** en 2016. À l’occasion de cet anniversaire symbolique,
 
 J’aime écrire, c’est quelque chose qui me permet de m’évader, de me relaxer et aussi d’apprendre énormément, tant je me documente de manière détaillée pour éviter à tout prix de raconter des conneries. Dans plusieurs années, quand j’en aurai marre de tout ce petit monde des startups et de la technologie, je deviendrai sans doute auteur. Je ne sais pas encore à propos de quoi, mais j’aimerais écrire des bouquins.
 
-![Writer](ar://nouqbxdwR8qeckk00yp1-WtaU5wZKcMCZzqJNJJ6pAw)
+![Writer](/articles/ecriture/cover.webp)
 
 En tout cas, ce défi ne sera pas simple à tenir. Je devrai me dégager pas mal de temps pour le réaliser mais je pense avoir trouvé le bon moyen pour arriver à mes fins : **passer moins de temps sur Facebook**. Je ne sais pas si c’est moi qui devient vieux ou si ça a vraiment changé, mais je prends de moins en moins de plaisir à aller m’y promener.
 

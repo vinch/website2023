@@ -2,7 +2,7 @@
 title: "Why we decided to build Ludus on top of Heroku"
 date: "2017-10-02"
 excerpt: "And how it dramatically helped us to go from nothing to the top of Product Hunt in 4 months."
-image: "ar://WeEK6mgCZAp_TUnHByUYXLN27jSrPdJwwmFMz-Jywh4"
+image: "/articles/heroku/cover.webp"
 language: "en"
 txId: "u0HwRyd9pazhRmFZlK9-WYH2P47Xnffyqbvz8CXCLrI"
 ---
@@ -17,7 +17,7 @@ At my previous startup, before we even started to really work on the product, we
 
 When I started working on Ludus, I didn’t want to repeat that bad experience. As I was alone to work on the MVP on a very tight budget and timing, I didn’t have a choice anyway. I had to go for a [PaaS](https://en.wikipedia.org/wiki/Platform_as_a_service), and Heroku was my first choice because I liked its power and simplicity, having already used it for side-projects in the past. In only a week, we had a solid infrastructure, the best that I ever witnessed in my entire career. And there is an obvious reason for that: 200+ people are working on it.
 
-![Relax. Everything is taken care of.](ar://SCTtNiUrcT8P8yulJ1pvHDlN6HYYFQ1VqhZ3IBvt3Lk)
+![Relax. Everything is taken care of.](/articles/heroku/relax-everything-is-taken-care-of.webp)
 *Relax. Everything is taken care of.*
 
 We currently have 4 microservices and we use GitHub for version control. We have one repository for each microservice and we use [Heroku Pipelines](https://devcenter.heroku.com/articles/pipelines) to deploy. A push to the _development_ branch will deploy to our staging environment and a push to the _master_ branch will deploy to our production environment. We also do code reviews (with [GitHub pull requests](https://help.github.com/articles/about-pull-requests/)) and use [Heroku Review Apps](https://devcenter.heroku.com/articles/github-integration-review-apps) to check that the suggested changes can be pushed to production. We also do continuous integration and use [Heroku CI](https://devcenter.heroku.com/articles/heroku-ci) to make sure all automated tests pass before deploying to production.

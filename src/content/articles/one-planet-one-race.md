@@ -2,7 +2,7 @@
 title: "One planet, one race"
 date: "2017-03-04"
 excerpt: "There is only one human race. Deal with it."
-image: "ar://UB9-4oJXUqHZFRwfjVyZOlh0DCwsO4TI5OqIuer1_0o"
+image: "/articles/one-planet-one-race/cover.webp"
 language: "en"
 txId: "KhtQyFTn2SDAcM8pe7AcTvRuGu0jSZNVxsVvhUgQU7s"
 ---

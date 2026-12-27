@@ -2,7 +2,7 @@
 title: "Eduard Pandele Forever"
 date: "2006-02-12"
 excerpt: ""
-image: "ar://dN2n2hIayrOkb_JeE7OSzec9yO8nyrK6TOMUZaa7jkY"
+image: "/articles/pandele/cover.webp"
 language: "fr"
 txId: "hy4ubOQVGRHGhohJvda8ZqbAuBApT9gFe8CahEciLOI"
 ---

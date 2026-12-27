@@ -2,7 +2,7 @@
 title: "Copy Paste"
 date: "2012-03-09"
 excerpt: ""
-image: "ar://UNPOh8W6Sh3KOkB0CjQMavWQQ8HHBfS-AcfBjiodWqE"
+image: "/articles/copy-paste/cover.webp"
 language: "fr"
 txId: "fKOIZdbTX--bE-t7v2_asIc2MlaTXOZOn_FkQFzPYV8"
 ---
@@ -15,7 +15,7 @@ Vous connaissez peut-être les frères Samwers, trois entrepreneurs allemands, c
 
 Et ça marche ! [Plinga](https://techcrunch.com/2009/11/16/youve-heard-of-zynga-now-meet-plinga-the-lastest-clone-from-the-samwers/) a été rachetée par Zynga et [MyCityDeal](http://en.wikipedia.org/wiki/Groupon_MyCityDeal) par Groupon ! Je suis très curieux de voir ce qu’il va advenir de Pinspire…
 
-![Les frères Samwers](ar://UNPOh8W6Sh3KOkB0CjQMavWQQ8HHBfS-AcfBjiodWqE)
+![Les frères Samwers](/articles/copy-paste/cover.webp)
 *Les frères Samwers*
 
 Certains diront que c’est **malin**, d’autres que c’est **lamentable**. C’est un business model comme un autre mais personnellement, je devrais faire un choix entre ça et pouvoir encore me regarder dans le miroir le matin…

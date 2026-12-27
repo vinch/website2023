@@ -2,7 +2,7 @@
 title: "💩⚡️💰"
 date: "2016-01-28"
 excerpt: ""
-image: "ar://NyqQvVlbisoXU0_4YdbFKT7P_qpyP1qhJXgN-j8QFKs"
+image: "/articles/toilets/cover.webp"
 language: "en"
 txId: "FHU9o5nK2LpFHD0M5dnUp6vUVvX09r8EMUsnM6BCyyc"
 ---

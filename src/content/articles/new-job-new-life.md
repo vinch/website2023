@@ -2,7 +2,7 @@
 title: "New job. New life."
 date: "2011-09-26"
 excerpt: ""
-image: "ar://sCzaJix31kmcaOTIiR5mYD7H0gbx6FOQMJLgjqJdgd8"
+image: "/articles/new-job-new-life/cover.webp"
 language: "fr"
 txId: "Y0s0l_Fr4vj07H_Pjgx6PG2Q7xgMOCkwtLj2T7fi2Rw"
 ---

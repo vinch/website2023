@@ -2,7 +2,7 @@
 title: "On Writing Again"
 date: "2021-05-18"
 excerpt: "4 years. It’s been 4 years since I wrote anything on my personal blog. It’s not that I had nothing to say. I will always have something to say, even if it’s the dumbest thing you’ll ever read."
-image: "ar://1BrWGjEJSEBlIie9DRKi1Nms3vMGHlJV36gtZSfF5Fg"
+image: "/articles/on-writing-again/cover.webp"
 language: "en"
 txId: "rZvrUzu2OM76S9YBubxJrjieT76c1Vb7rf9HKVkPzJc"
 ---

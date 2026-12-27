@@ -2,7 +2,7 @@
 title: "What's under the hood?"
 date: "2021-05-28"
 excerpt: "As promised, here’s a (quite long) article on how this website was built."
-image: "ar://iXGBPxE6VPrNPSdUipfd8AQ0K5JIBmLl7gtz8YSlRyo"
+image: "/articles/under-the-hood/cover.webp"
 language: "en"
 txId: "rIsmdaXnt3ypclKxxWnifQDvh_NZgrP0hg-NBGJyROQ"
 ---
@@ -21,7 +21,7 @@ But Gatsby is a little more than just a static site generator. As explained in [
 
 The result is incredible and I had a hard time believing it the first time I tested it on PageSpeed Insights:
 
-![This is what you get with Gatsby out of the box!](ar://YYeIGML7b5CFjZcFqa5zTPq7kWZKFcOiJ2ToyPqzXRs)
+![This is what you get with Gatsby out of the box!](/articles/under-the-hood/this-is-what-you-get-with-gatsby-out-of.webp)
 *This is what you get with Gatsby out of the box!*
 
 I decided to go with Gastby instead of similar technologies like [Next.js](https://nextjs.org), [Hugo](https://gohugo.io), [Jekyll](https://jekyllrb.com), or [Nuxt](https://nuxtjs.org) (full list [here](https://jamstack.org/generators/)) because it's something we (but not me directly) use for the websites of [Ludus](https://ludus.one) and [madewithlove](https://madewithlove.com), and I want to be able to knowingly dive into those if it ever becomes necessary.
@@ -44,10 +44,10 @@ I could have gone with [Contentful](https://www.contentful.com), [Ghost](https:/
 
 In a few words, Strapi allows you to create your models (via what they call the Content-Types Builder), create relationships between them, and set up permissions (who can read, who can write, etc.). After doing that, you can create entries for all these entities from the admin (with a WYSIWYG interface) or use the automatically generated REST or GraphQL APIs.
 
-![This is how you create a model with Strapi.](ar://UxKJv9-xpkOOWb8v1qDj_4oW2iqBTRmKVNFVjtdW9XE)
+![This is how you create a model with Strapi.](/articles/under-the-hood/this-is-how-you-create-a-model-with.webp)
 *This is how you create a model with Strapi.*
 
-![And this is how you create an entry.](ar://iE9Ll6bqEGTrEGfZ6Zw0sjcIzG0fuq3-PNtWuAcNNZY)
+![And this is how you create an entry.](/articles/under-the-hood/and-this-is-how-you-create-an-entry.webp)
 *And this is how you create an entry.*
 
 I won’t lie, I didn’t come with all these things all by myself, because I pretty much followed [this tutorial from the Strapi blog](https://strapi.io/blog/building-a-static-website-using-gatsby-and-strapi), customizing it a bit here and there to make it look and behave the way I wanted.

@@ -2,7 +2,7 @@
 title: "Nil-Saint-Vincent-Saint-Martin"
 date: "2008-02-17"
 excerpt: ""
-image: "ar://YVLDm8UMNCOGqcFwHjaqveD00DONQmdjSynw215cox4"
+image: "/articles/nil-saint-vincent-saint-martin/cover.webp"
 language: "fr"
 txId: "INXGMIH9nbuz8qlLhaedmj6J0cQwBSd47amTAQv9mIY"
 ---
@@ -11,7 +11,7 @@ txId: "INXGMIH9nbuz8qlLhaedmj6J0cQwBSd47amTAQv9mIY"
 
 Vous êtes sans doute en train de vous demander comment on peut calculer le centre d’une forme aussi complexe que la Belgique, alors que c’est déjà galère de calculer le centre d’un polygone irrégulier à sept côtés ! En tout cas, le géographe qui a calculé le centre de la Belgique a sûrement eu plus de boulot que le mec qui a calculé le centre du Wyoming…
 
-![Wyoming](ar://uMHlyeBzEnto2RCqi74V8KFEyBuCQGjwK0GcBMKCwhU)
+![Wyoming](/articles/nil-saint-vincent-saint-martin/wyoming.jpg)
 
 Ce géographe, c’est Jean-Georges Affholder, chargé d’études à la direction technique de l’Institut Géographique National (IGN). Il a également calculé des choses diverses comme le centre géographique de l’Europe (qui change assez régulièrement avec les nouvelles adhésions). De 1995 à 2004, le centre de l’Europe des 15 se trouvait d’ailleurs en Belgique, à Oignies-en-Thiérache, dans la commune de [Viroinval](http://fr.wikipedia.org/wiki/Viroinval) (province de Namur).
 

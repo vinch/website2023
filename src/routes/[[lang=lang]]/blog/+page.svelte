@@ -6,7 +6,7 @@
 
   let { data } = $props();
 
-  const OG_IMAGE = "https://arweave.net/EjnAIpt6EUtJfhSavQLOjAQiv0ZCdYSfsEB-c7qHIDM";
+  const OG_IMAGE = `${SITE_URL}/blog.webp`;
 
   const lang = $derived(currentLang());
 

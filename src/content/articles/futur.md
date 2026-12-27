@@ -2,7 +2,7 @@
 title: "C’est quand le futur&nbsp;?"
 date: "2016-08-29"
 excerpt: "Quand je pense au futur, je ne vois pas la troisième guerre mondiale ou l’apocalypse mais de belles choses qui me donnent presque envie que le temps s’écoule plus rapidement afin de pouvoir en profiter au plus vite."
-image: "ar://DM9AVhIKhDE2Fm-0xlvOrA9oQYcyCnIufGDCd1ctItU"
+image: "/articles/futur/cover.webp"
 language: "fr"
 txId: "Jl5cwR3lHMcNpq7_GLLdBZ6L-83Qbg4jut1z85qIR3o"
 ---

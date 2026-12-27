@@ -2,14 +2,14 @@
 title: "10 ans !"
 date: "2016-02-12"
 excerpt: ""
-image: "ar://89SCuIGUKLTMhMvuPbCy9MOZIZ8tn7YOnCXcj4cdHEk"
+image: "/articles/10-ans/cover.webp"
 language: "fr"
 txId: "B9wMt7UEaUcUzAqmwsn8dFf4OCf-0gBbyGB4oWBBrk8"
 ---
 
 Je n’arrive pas à croire que **cela fait maintenant 10 ans que ce blog existe** ! [Mon premier article](https://vinch.be/article/pandele) a été publié le 12 février 2006 et je vous invite vraiment à aller le lire car il me fait toujours autant rire après toutes ces années !
 
-![HBD](ar://89SCuIGUKLTMhMvuPbCy9MOZIZ8tn7YOnCXcj4cdHEk)
+![HBD](/articles/10-ans/cover.webp)
 *Joyeux anniversaire blog !*
 
 Je le dis souvent aux gens que je connais bien, mais **ce blog a vraiment changé ma vie** et m’a permis d’être là où je suis aujourd’hui. Quand je l’ai démarré, j’étais indépendant et je réalisais des sites Web pour des petits commerçants de la région de Braine-le-Comte (dans la province du Hainaut). A l’origine, les sujets que je traitais sur mon blog étaient principalement les standards du Web (HTML, CSS et JavaScript), les navigateurs (Firefox venait de sortir dans un marché dominé à plus de 90% par Internet Explorer 6), le PHP (le langage de programmation web qui était de très loin le plus populaire à l’époque) et le SEO (mon but était d’arriver premier sur Google quand on recherchait “Vinch”). J’étais très actif dans ces communautés et cela m’a permis de rapidement discuter avec des gens que je respecte énormément comme [Monique Brunel](https://twitter.com/webatou), [Elie Sloïm](http://blog.temesis.com/), [Raphaël Goetter](http://www.goetter.fr/), [Denis Boudreau](https://twitter.com/dboudreau) ou encore [Tristan Nitot](https://twitter.com/nitot). Ce dernier fut d’ailleurs celui qui m’inspira à lancer un blog car j’étais (et je suis toujours) un lecteur assidu de son [Standblog](https://standblog.org/blog/).

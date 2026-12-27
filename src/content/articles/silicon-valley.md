@@ -2,7 +2,7 @@
 title: "Est-ce que la Silicon Valley est le meilleur endroit pour démarrer sa startup&nbsp;?"
 date: "2016-01-26"
 excerpt: ""
-image: "ar://ABHRrRWmfSIrIcW_LLanG5sm3pPfDbHjFerr6W2hmW4"
+image: "/articles/silicon-valley/cover.webp"
 language: "fr"
 txId: "p-qV0zK3z-8BMQ6FznZR6II2yVIyBuI-YODLDMGzxa8"
 ---
@@ -15,7 +15,7 @@ Le coût de la vie est probablement **une des raisons principales** qui m’ont 
 
 Cette démesure dans les prix est tout à fait acceptable pour un employé de Google gagnant aux alentours de $200K par an mais elle me semble difficilement compatible avec une startup qui est en train de développer un [minimum viable product](https://en.wikipedia.org/wiki/Minimum_viable_product) (MVP), qui cherche encore son marché et pour laquelle chaque centime compte.
 
-![Silicon Valley](ar://ABHRrRWmfSIrIcW_LLanG5sm3pPfDbHjFerr6W2hmW4)
+![Silicon Valley](/articles/silicon-valley/cover.webp)
 *Au bon endroit ?*
 
 Il semblerait qu’il y ait de meilleures options aux États-Unis, comme l’explique [cette étude réalisée par NerdWallet en novembre 2014](http://www.nerdwallet.com/blog/small-business/best-cities-for-young-entrepreneurs/). Celle-ci établit un classement des meilleures villes Américaines selon des critères comme l’accès aux fonds, le networking, l’économie locale et le coût de la vie. De façon étonnante, le top 3 est constitué d’Arlington (Virginie), Madison (Wisconsin) et Lincoln (Nebraska). San Francisco se situe à une peu glorieuse 23ème place. [Un autre article datant du mois d’août 2015](http://www.entrepreneur.com/slideshow/248148) place Salt Lake City (Utah), Baltimore (Maryland) et Nashville (Tennessee) en tête des villes Américaines les plus “hot” pour les startups.

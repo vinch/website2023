@@ -1,5 +1,4 @@
 import { Marked } from "marked";
-import { resolveAsset } from "#lib/format.ts";
 
 export type ArticleMeta = {
   slug: string;
@@ -99,7 +98,8 @@ const videoHtml = (language: string) =>
 /** HTML d'un article. Avec `embeds`, une ligne YouTube seule devient un lecteur intégré,
  *  dont le bouton est libellé dans la langue de l'article. */
 export function renderArticle(article: Article, { embeds = true } = {}): string {
-  let source = resolveAsset(article.content);
-  if (embeds) source = source.replace(YOUTUBE_LINE, videoHtml(article.language));
+  const source = embeds
+    ? article.content.replace(YOUTUBE_LINE, videoHtml(article.language))
+    : article.content;
   return markdown.parse(source, { async: false });
 }

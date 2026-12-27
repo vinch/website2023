@@ -28,7 +28,7 @@ Un fichier Markdown par article dans `src/content/articles/<slug>.md`, avec un f
 title: "Titre"
 date: "2026-12-06"
 excerpt: "Une phrase de résumé."
-image: "ar://…"
+image: "/articles/<slug>/cover.webp"
 language: "fr"
 txId: ""
 ---
@@ -36,6 +36,6 @@ txId: ""
 Le texte en Markdown.
 ```
 
-Les liens `ar://` pointent vers [Arweave](https://arweave.net), où sont stockées les images des anciens articles.
+Les images sont dans `static/articles/<slug>/` et s'appellent par `/articles/<slug>/….webp`, dans le texte comme dans `image`. L'adresse est complétée en `https://vinch.be/…` pour les partages et le flux RSS. `image` ne sert qu'aux partages : pour la montrer dans la page, la remettre dans le texte.
 
-Les images des nouveaux articles sont sur le site, dans `static/articles/<slug>/`, et s'appellent par `/articles/<slug>/….webp`, dans le texte comme dans `image`. L'adresse est complétée en `https://vinch.be/…` pour les partages et le flux RSS. `image` ne sert qu'aux partages : pour la montrer dans la page, la remettre dans le texte.
+Les images des anciens articles viennent d'[Arweave](https://arweave.net), où leurs originaux restent. `txId` est l'identifiant de ces articles là-bas ; il sert d'identifiant dans le flux RSS, donc on ne le change pas. Il reste vide pour les nouveaux.

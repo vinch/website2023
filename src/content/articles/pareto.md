@@ -2,7 +2,7 @@
 title: "La loi des 80/20 à toutes les sauces&nbsp;!"
 date: "2006-11-09"
 excerpt: ""
-image: "ar://st7zA77360cmr01JL6npgwSZVOGjqPtfmDQv-adXJyM"
+image: "/articles/pareto/cover.webp"
 language: "fr"
 txId: "WeDRdO8Y7oTRVAUcIajxQ9Uj3haF-sxR2M5cOOUhUsM"
 ---

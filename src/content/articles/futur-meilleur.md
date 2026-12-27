@@ -2,7 +2,7 @@
 title: "Le futur est meilleur que nous ne le pensons&nbsp;!"
 date: "2016-02-03"
 excerpt: "Vous allez avoir du mal à y croire mais nous vivons à la meilleure époque que la terre ait connu..."
-image: "ar://LTmb3v49EhcOB96cMC_4JbC3HxpEexUbKWPX1xrdMfg"
+image: "/articles/futur-meilleur/cover.webp"
 language: "fr"
 txId: "vO7xAqytw1QslVtK5uf4_6eGmdclFszddahPvhelR6w"
 ---
@@ -17,7 +17,7 @@ D’une part, si nous n’allons pas chercher l’info mais que nous attendons q
 
 D’autre part, nous souffrons d’un [biais cognitif](https://en.wikipedia.org/wiki/Cognitive_bias) de négativité. **Nous faisons plus attention aux mauvaises nouvelles qu’aux bonnes**. Lorsqu’on nous propose un choix, nous percevons les choses négatives comme plus importantes ou significatives que les positives. Nous avons aussi tendance à accorder plus de crédibilité aux mauvaises nouvelles, car nous sommes suspicieux de ce qui est positif. Vous êtes un peu suspicieux par rapport à cet article, n’est-ce pas ? CQFD.
 
-![](ar://qvfn2YEOrqNq9q2tSqThaK7-ZMG8bJwYO2LzqXDVXQM)
+![](/articles/futur-meilleur/1.webp)
 
 Pourquoi je vous parle de tout ça ? Tout simplement car je viens de terminer le livre [Abundance](http://www.abundancethebook.com/) et que ça m’a tellement inspiré que je souhaitais partager mon enthousiasme avec vous. Dans cette ouvrage, les auteurs Steven Kotler et Peter Diamandis expliquent que malgré ce que nous pensons, nous vivons dans une époque formidable et qu’**il est fort probable qu’on trouve des solutions à tous les problèmes du monde**, dans les domaines de l’énergie, de la santé, de l’éducation, et bien d’autres. Dans les 50 années qui arrivent, nous ne sommes pas destinés à mourir de faim, à mourir noyés à cause de la fonte des glaces ou à mourir étouffés à cause d’un air devenu irrespirable. Ouf !
 

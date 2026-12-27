@@ -1,18 +1,9 @@
 import type { Lang } from "#lib/i18n.ts";
 
 export const SITE_URL = "https://vinch.be";
-const ARWEAVE_GATEWAY_URL = "https://arweave.net";
 
-/** Remplace les liens `ar://` par l'adresse publique Arweave. */
-export function resolveAsset(url: string): string {
-  return url.replaceAll("ar://", `${ARWEAVE_GATEWAY_URL}/`);
-}
-
-/** Adresse complète d'une image, pour les partages et le flux RSS. */
-export function absoluteAsset(url: string): string {
-  const resolved = resolveAsset(url);
-  return resolved.startsWith("/") ? `${SITE_URL}${resolved}` : resolved;
-}
+/** Adresse complète d'une image du site (`/articles/…`), pour les partages et le flux RSS. */
+export const absoluteAsset = (path: string) => `${SITE_URL}${path}`;
 
 /** Titre sans entités HTML, pour <title> et les métadonnées. */
 export function plainTitle(title: string): string {

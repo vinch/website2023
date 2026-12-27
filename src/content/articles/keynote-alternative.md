@@ -2,7 +2,7 @@
 title: "Une vraie alternative à Keynote&nbsp;?"
 date: "2016-05-13"
 excerpt: "Est-il temps pour quelque chose de mieux ?"
-image: "ar://Kp2Hnh3LcMnTadSvSpd30gPsbrU8VH91Mfjv0SXN8VA"
+image: "/articles/keynote-alternative/cover.webp"
 language: "fr"
 txId: "FAE1jACxuSJnG0OKJXuLN8kWD0QGHQSEAzRqY4_XeYM"
 ---
@@ -11,7 +11,7 @@ Cela fait maintenant environ cinq ans que [Keynote](http://www.apple.com/mac/key
 
 Keynote est plutôt bon pour l’aspect présentation en lui-même mais est pour moi **très mauvais pour tout ce qui concerne le partage et la collaboration**. Je trouve qu’il est grand temps qu’il existe une vraie alternative, surtout qu’il n’est pas dit que Keynote existera encore dans un an, vu qu’Apple a une fâcheuse tendance à abandonner les projets qui ne rapportent pas assez (comme Aperture, iLife, Shake, Logic Studio, FCP, OS X Server, et j’en oublie sans doute).
 
-![Keynote Trash](ar://Kp2Hnh3LcMnTadSvSpd30gPsbrU8VH91Mfjv0SXN8VA)
+![Keynote Trash](/articles/keynote-alternative/cover.webp)
 
 J’ai eu l’occasion de tester plusieurs alternatives comme [Slides](https://slides.com/), [Canva](https://www.canva.com/) ou encore [Prezi](https://prezi.com/), mais aucune n’a réussi à me convaincre. Toutes ces applications ont l’air d’être orientées vers le grand public, ce qui les rend assez simples à prendre en main, mais elles manquent cruellement de fonctionnalités plus avancées (par exemple les raccourcis clavier ou la gestion des polices). Elles sont globalement lourdes et il est difficile de prendre plaisir à les utiliser.
 

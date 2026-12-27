@@ -2,7 +2,7 @@
 title: "Chez moi c’est partout"
 date: "2015-07-19"
 excerpt: ""
-image: "ar://9-4sACq-OJwVf6fi4d6A43QHucLryIt486lb4NunC4U"
+image: "/articles/partout/cover.webp"
 language: "fr"
 txId: "IsOgdQ_vhOtrlA15TcXmIyp-RN-whCykAw7N7caAQDk"
 ---
@@ -13,7 +13,7 @@ C’est une question qu’on me pose souvent. Par “maison”, entendez “Belg
 
 Cette question m’amène toujours à me demander si ce concept de mère patrie a encore du sens. Je suis Belge car je suis né en Belgique d’une mère Belge. Je suis également Italien via mon père. Si j’étais né au même endroit il y a 400 ans, je serais Espagnol. Si j’étais né au même endroit il y a 300 ans, je serais Autrichien. Si j’étais né au même endroit il y a 200 ans, je serais Français. Il n’est pas très risqué d’affirmer que je ne serais certainement pas Belge si je naissais au même endroit dans 100 ans. Le fait d’être Belge, Italien, Espagnol, Autrichien ou Français, ce n’est pas vraiment quelque chose que j’ai pu choisir. Il s’agit juste d’une conséquence de décisions prises par des chefs de guerre et des politiciens à un moment plus ou moins lointain dans le passé.
 
-![Earth flag](ar://9-4sACq-OJwVf6fi4d6A43QHucLryIt486lb4NunC4U)
+![Earth flag](/articles/partout/cover.webp)
 *Le drapeau de la terre, le seul drapeau auquel j’arrive un peu à m’identifier.*
 
 Je refuse de laisser des décisions politiques du passé avoir une influence trop importante sur mon futur et la vie que je veux mener. En Belgique, on m’a toujours dit que pour réussir, il faut pouvoir parler le néerlandais. Je suis tout à fait d’accord, mais c’est uniquement vrai si on a une vision belge de sa vie. A l’école, j’ai toujours préféré l’anglais au néerlandais, non pas parce que la langue est plus belle (c’est subjectif), mais probablement parce qu’inconsciemment, je savais que ça m’ouvrirait plus de portes. J’apprendrai peut-être le néerlandais un jour, si je suis amené à vivre dans un pays néerlandophone. Par contre, si je garde une vision globale de ma vie, apprendre l’espagnol, le chinois, l’hindi, le russe ou encore l’arabe me semblent des options plus prioritaires.

@@ -2,7 +2,7 @@
 title: "Eviter (un peu) le plagiat…"
 date: "2010-11-29"
 excerpt: ""
-image: "ar://kGH9F5Myy43bDSHfArj1_qnQbqThZWDcSy7YU85aFpQ"
+image: "/articles/plagiat/cover.webp"
 language: "fr"
 txId: "sVVsyOPyKG9LP2Gdr0akwaz-DDn50Q8svhNEExtiuRE"
 ---

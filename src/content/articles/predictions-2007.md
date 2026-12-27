@@ -2,7 +2,7 @@
 title: "Mes prédictions pour 2007"
 date: "2007-01-03"
 excerpt: ""
-image: "ar://w78th_5x4ac4d5UPdzUvofTCjEODkyj51ZYLGIDrRrU"
+image: "/articles/predictions-2007/cover.webp"
 language: "fr"
 txId: "iXIafALTF3QF7UKD0HneuZhEny-qI1eV9TlM-AoKSZM"
 ---

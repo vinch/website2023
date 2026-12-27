@@ -2,7 +2,7 @@
 title: "Smile and be nice"
 date: "2016-04-04"
 excerpt: "On a tendance à penser qu’on n’apprend que de ceux qui sont plus vieux ou ont plus d’expérience que nous. Je ne suis pas du tout d’accord avec cela."
-image: "ar://CB3pNhfQdjQluug23xS6TL7WoJ5CaR5jVt7WYEovQwI"
+image: "/articles/smile/cover.webp"
 language: "fr"
 txId: "BJOY3AJx3t_UvJ2rI3f89esDx7yAjYPJYxnT13jM8GI"
 ---
@@ -11,7 +11,7 @@ Ma fille Ines n’a même pas encore deux ans et elle m’a déjà appris de nom
 
 En outre, sourire aux autres et avoir une pose décontractée vous donnera un côté accessible et sera vu comme une invitation à entamer une conversation, comme l’explique Keith Ferrazzi, un maître du networking, dans son livre “[Never Eat Alone](http://www.amazon.com/Never-Eat-Alone-Relationship-Portfolio-ebook/dp/B00IICN1FS/)”. Essayez d’obtenir le même résultat en étant plongé dans votre smartphone avec un air sévère…
 
-![](ar://YFEOA4vtuH0En3S9M4B1-FNNXAhZH4SW--tu2cKwh_8)
+![](/articles/smile/1.jpg)
 
 On a aussi tendance à penser que pour réussir, il faut être dur et ne pas faire de sentiments, quitte à piétiner les autres pour arriver au sommet. Les gens trop gentils auraient tendance à se faire écraser et n’arriveraient à rien dans leur vie. À nouveau, cette affirmation est sans doute fort éloignée de la réalité. Ma fille possède un livre que je trouve très important. Il s’agit d’une version illustrée de la fable “[Le Lion et le Rat](https://fr.wikipedia.org/wiki/Le_Lion_et_le_Rat)” de Jean de La Fontaine. Si vous l’avez oubliée depuis l’école primaire, la revoici en intégralité :
 

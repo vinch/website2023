@@ -2,7 +2,7 @@
 title: "A statistical case for not listening to advice"
 date: "2021-05-20"
 excerpt: "Should you really try to replicate success?"
-image: "ar://SRROZ47IT2z_UwF6g8aYJ2M6KdoQura_TFs_5tRBzdI"
+image: "/articles/no-advice/cover.jpg"
 language: "en"
 txId: "bbkLLnVedwpsxl7KTH9YVgSo6rABVoRxgxEO1isc3CM"
 ---

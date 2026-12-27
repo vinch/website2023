@@ -2,7 +2,7 @@
 title: "We are all racists"
 date: "2021-08-30"
 excerpt: "It's time to admit it."
-image: "ar://j6kQn1E6NFhLDyGHqaQpaAXI4q4w175EFDet56MUYZ4"
+image: "/articles/racist/cover.webp"
 language: "en"
 txId: "1Ab1eBIxMvEhu2CCWbyYbSVEI-L0q_r9wHrMDX4wg7Q"
 ---

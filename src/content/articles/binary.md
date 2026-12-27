@@ -2,7 +2,7 @@
 title: "Why binary thinking is ruining the world"
 date: "2021-08-06"
 excerpt: "I’m generally an optimistic person but obviously, there are still many things that are bothering me in this world. Among them, the way we will always reduce everything to a binary state, with two—and only two—sides (of which you absolutely have to choose one) is one of those things that bother me the most."
-image: "ar://H-B19ppuuJKuxUq2nqzmX66KgHYjkhU6Tl4sZGLUQQs"
+image: "/articles/binary/cover.webp"
 language: "en"
 txId: "6scRflqG3zU22zJRVeCBn5RkgorAmBpPoQSJlo58z4w"
 ---
@@ -19,7 +19,7 @@ There are actually [three different types of binary thinking](https://www.cleare
 
 Is it very sad to see that because we see everything as binary, with a black side and a white side, we actually disagree with people who hold the same opinions as we do, but with not the same level of engagement. In other words, in our binary ways of thinking, someone who thinks “black” will see someone who thinks “dark grey” as someone who thinks “white”, where both actually think (mostly) “black”, with one being more extreme and the other more measured. Every day, people are being called “communists” for criticizing capitalism, “Luddites” for criticizing technological progress, or “climate deniers” for criticizing the actions of a group like Extinction Rebellion. This is the sad state of things.
 
-![Think in shades of grey instead of black and white](ar://77Yxb6x2Ge7H2Ol1pi5jZDJxmwGtqfneRUzYz_gJTPs)
+![Think in shades of grey instead of black and white](/articles/binary/think-in-shades-of-grey-instead-of-black.webp)
 *Think in shades of grey instead of black and white*
 
 The Internet was supposed to make things better because we now have access to all the information of the world. Being ignorant 30 years ago was understandable, but now, with all that knowledge available to all of us, it should be considered a crime, right? Well, the Internet actually made things worse, and it will be difficult (if not impossible) to counter that phenomenon. Why? Simply because the Internet makes it easy to find resources that go in the way of your initial beliefs, without having to look at what's going on elsewhere. If you think Earth is 6,000 years old or 4.5 billion years old, you’ll easily find articles or videos confirming your belief, making you think—with the greatest certainty—that you’re right. It’s called the [confirmation bias](https://en.m.wikipedia.org/wiki/Confirmation_bias), one of the worst things our brains are doing to us. But even if we would have the courage to look for different points of view, and that’s the most depressing thing there is, [facts don’t change our minds](https://www.newyorker.com/magazine/2017/02/27/why-facts-dont-change-our-minds). We’ll likely continue believing what we initially believed, even when presented with strong facts showing us that our belief is wrong, or at least not totally right.

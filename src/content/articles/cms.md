@@ -2,7 +2,7 @@
 title: "CMS 99% bad"
 date: "2009-01-08"
 excerpt: ""
-image: "ar://p992sA2caVlPDc_vPXm45OxRKWUxHBtsDNFD_7MEV9k"
+image: "/articles/cms/cover.webp"
 language: "fr"
 txId: "1HxCjN6L8GbwRaoA1Be6httx_ZKJPvyNcfKRV8R1vaA"
 ---
