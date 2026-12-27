@@ -47,41 +47,6 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "ludus",
-    name: "Ludus",
-    tagline: {
-      fr: "Comme si Figma et Google Slides avaient eu un bébé.",
-      en: "As if Figma and Google Slides had a baby.",
-    },
-    description: {
-      fr: "Un outil de présentation pour les créatifs, que j'ai cofondé en 2017. Une version de bureau open source est en préparation.",
-      en: "A presentation tool for creative people, which I cofounded in 2017. An open-source desktop version is in the works.",
-    },
-    url: "https://ludus.one",
-    image: { src: "/projects/ludus.svg", alt: { fr: "Logo de Ludus", en: "Ludus logo" }, width: 38, height: 58 },
-    frame: "ludus",
-  },
-  {
-    id: "rehuman",
-    name: "Rehuman",
-    tagline: { fr: "Learn to live again.", en: "Learn to live again." },
-    description: {
-      fr: "Une masterclass de quarante leçons, en français et en anglais, sur la façon de vivre à l'époque des machines intelligentes.",
-      en: "A forty-lesson masterclass, in English and French, on how to live in the age of intelligent machines.",
-    },
-    url: "https://rehuman.now",
-    image: {
-      src: "/projects/rehuman.webp",
-      alt: {
-        fr: "Le Voyageur contemplant une mer de nuages, Caspar David Friedrich",
-        en: "Wanderer above the Sea of Fog, Caspar David Friedrich",
-      },
-      width: 1091,
-      height: 1400,
-    },
-    frame: "rehuman",
-  },
-  {
     id: "livingblc",
     name: "Living BLC",
     tagline: { fr: "Braine-le-Comte en 3D, maison par maison.", en: "Braine-le-Comte in 3D, house by house." },
@@ -113,6 +78,41 @@ export const projects: Project[] = [
     url: "https://encore.vg",
     image: { src: "/projects/encore.svg", alt: { fr: "Logo d'Encore", en: "Encore logo" }, width: 32, height: 32 },
     frame: "encore",
+  },
+  {
+    id: "rehuman",
+    name: "Rehuman",
+    tagline: { fr: "Learn to live again.", en: "Learn to live again." },
+    description: {
+      fr: "Une masterclass de quarante leçons, en français et en anglais, sur la façon de vivre à l'époque des machines intelligentes.",
+      en: "A forty-lesson masterclass, in English and French, on how to live in the age of intelligent machines.",
+    },
+    url: "https://rehuman.now",
+    image: {
+      src: "/projects/rehuman.webp",
+      alt: {
+        fr: "Le Voyageur contemplant une mer de nuages, Caspar David Friedrich",
+        en: "Wanderer above the Sea of Fog, Caspar David Friedrich",
+      },
+      width: 1091,
+      height: 1400,
+    },
+    frame: "rehuman",
+  },
+  {
+    id: "ludus",
+    name: "Ludus",
+    tagline: {
+      fr: "Comme si Figma et Google Slides avaient eu un bébé.",
+      en: "As if Figma and Google Slides had a baby.",
+    },
+    description: {
+      fr: "Un outil de présentation pour les créatifs, que j'ai cofondé en 2017. Une version de bureau open source est en préparation.",
+      en: "A presentation tool for creative people, which I cofounded in 2017. An open-source desktop version is in the works.",
+    },
+    url: "https://ludus.one",
+    image: { src: "/projects/ludus.svg", alt: { fr: "Logo de Ludus", en: "Ludus logo" }, width: 38, height: 58 },
+    frame: "ludus",
   },
   {
     id: "mezzaterra",
