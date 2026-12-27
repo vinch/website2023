@@ -76,11 +76,11 @@ export const projects: Project[] = [
     image: {
       src: "/projects/salle3d.webp",
       alt: {
-        fr: "Vue 3D du village de Salle, avec la Majella enneigée derrière",
-        en: "3D view of the village of Salle, with the snowy Majella behind",
+        fr: "Vue 3D du pont de Morandi au-dessus des gorges, avec le village de Salle et la Majella enneigée derrière",
+        en: "3D view of the Morandi bridge over the gorge, with the village of Salle and the snowy Majella behind",
       },
       width: 1200,
-      height: 900,
+      height: 1200,
     },
     frame: "salle3d",
   },

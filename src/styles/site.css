@@ -238,9 +238,9 @@ a.card__frame:hover img { transform: scale(1.03); }
 .card__frame--ludus img { width: 30%; }
 .card__frame--rehuman { background: var(--rh-cream); }
 .card__frame--rehuman img { filter: grayscale(1) contrast(1.08); mix-blend-mode: multiply; }
-/* Recadrages des images en paysage : l'église de Braine-le-Comte, la Majella au-dessus de Salle. */
+/* Recadrages : l'église de Braine-le-Comte, le pont de Salle et la Majella. */
 .card__frame--livingblc img { object-position: 63% 50%; }
-.card__frame--salle3d img { object-position: 25% 50%; }
+.card__frame--salle3d img { object-position: 50% 30%; }
 .card__frame--encore { background: var(--en-night); }
 .card__frame--encore img { width: 46%; }
 .card__frame--mezzaterra { background: var(--mz-paper); }
