@@ -1,6 +1,6 @@
 <script lang="ts">
   import { page } from "$app/state";
-  import { SITE_URL, absoluteAsset, formatDate, plainTitle } from "#lib/format.ts";
+  import { SITE_URL, formatDate, plainTitle } from "#lib/format.ts";
   import { LANGUAGE_NAMES } from "#lib/i18n.ts";
   import { currentLang } from "#lib/lang.svelte.ts";
 
@@ -33,7 +33,7 @@
 
   const article = $derived(data.article);
   const title = $derived(plainTitle(article.title));
-  const image = $derived(absoluteAsset(article.image));
+  const image = $derived(`${SITE_URL}${article.image}`);
   const canonical = $derived(`${SITE_URL}/article/${article.slug}`);
 
   let body: HTMLElement | undefined = $state();
