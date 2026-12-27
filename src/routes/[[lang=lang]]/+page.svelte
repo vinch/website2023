@@ -11,21 +11,21 @@
     fr: {
       title: "Vinch, Vincent Battaglia",
       description:
-        "Vincent Battaglia, dit Vinch : entrepreneur technique et créatif. Mangeur Perdu, Living BLC, Encore, Rehuman, Ludus, Mezzaterra, Chaos Warriors.",
+        "Vincent Battaglia, dit Vinch : entrepreneur technique et créatif. Mangeur Perdu, Living BLC, Salle 3D, Encore, Rehuman, Ludus, Mezzaterra, Chaos Warriors.",
       portrait: "Vincent Battaglia",
       cta: "Voir les projets",
       projects: "Les projets",
-      projectsIntro: "Huit projets, du livre au club de moto.",
+      projectsIntro: "Neuf projets, du livre au club de moto.",
       featured: "À la une",
     },
     en: {
       title: "Vinch, Vincent Battaglia",
       description:
-        "Vincent Battaglia, aka Vinch: technical and creative entrepreneur. Mangeur Perdu, Living BLC, Encore, Rehuman, Ludus, Mezzaterra, Chaos Warriors.",
+        "Vincent Battaglia, aka Vinch: technical and creative entrepreneur. Mangeur Perdu, Living BLC, Salle 3D, Encore, Rehuman, Ludus, Mezzaterra, Chaos Warriors.",
       portrait: "Vincent Battaglia",
       cta: "See the projects",
       projects: "Projects",
-      projectsIntro: "Eight projects, from a book to a motorcycle club.",
+      projectsIntro: "Nine projects, from a book to a motorcycle club.",
       featured: "Featured",
     },
   };
@@ -124,7 +124,7 @@
 
     <div class="cards">
       {#each others as project, i (project.id)}
-        <article class="card" class:card--wide={project.wide}>
+        <article class="card">
           {#snippet visual()}
             <img
               src={project.image.src}
