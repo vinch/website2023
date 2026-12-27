@@ -44,7 +44,7 @@ In hindsight, we should actually have waited a little longer before submitting t
 
 Apart from that mistake that we could have easily avoided, everything was super smooth, with emails received at each step of the process, friendly discussions with the Stripe staff, and documents that we could seamlessly sign electronically with [DocuSign](https://www.docusign.com) or [HelloSign](https://www.hellosign.com).
 
-_Yes, we are in 2020, no need to print/sign/scan anymore._
+_Yes, we are in 2017, no need to print/sign/scan anymore._
 
 After that, we were introduced to a lawyer on [UpCounsel](https://www.upcounsel.com) and had to pay an extra $250 for a Stripe Atlas post-incorporation package. We had to decide how many total shares our company would have, how many each founder would have, how much time we would vest, what would be the vesting cliff date and how our vesting would accelerate in case of a triggering event (like the acquisition of our company).
 
