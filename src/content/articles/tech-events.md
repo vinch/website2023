@@ -2,7 +2,7 @@
 title: "Tech events you should attend with your startup in 2018"
 date: "2017-12-20"
 excerpt: "You don’t want to miss any of those…"
-image: "ar://nO0A5c7bZFlHyf6mXVCB0aWJGlxGfwtjkDBFa1SkPKg"
+image: "/articles/tech-events/cover.webp"
 language: "en"
 txId: "RQLRHRpayE6jeR7W-nOrqsKa4urWFnpcyCBnrc5Lou4"
 ---

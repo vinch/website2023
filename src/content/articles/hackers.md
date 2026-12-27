@@ -2,7 +2,7 @@
 title: "2011, l’année des hackers&nbsp;(?)"
 date: "2011-01-13"
 excerpt: ""
-image: "ar://-PJMuZgodCFa-48R8rpnnS_teXYFbY9yZbgbccOkbL4"
+image: "/articles/hackers/cover.jpg"
 language: "fr"
 txId: "YY8G_0qG6-KRF9chqtnVkXWfRpOTntJUyz-1mqRCLNg"
 ---

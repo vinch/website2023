@@ -2,7 +2,7 @@
 title: "Le secret de ma réussite en 2012"
 date: "2011-12-31"
 excerpt: ""
-image: "ar://RjO68kyw5Uboq8deCDzwKNvZnkL0dd7-JMQpSr3jlKA"
+image: "/articles/reussite-2012/cover.jpg"
 language: "fr"
 txId: "8_r2tMtStm3XmInWHS8fjJPFS-5fyQbuWdQLFHU8Ec0"
 ---
@@ -19,7 +19,7 @@ Elle consiste à manger un raisin pour chaque coup de minuit, ceux-ci étant esp
 
 Depuis lors, la tradition s’est étendue à toute l’Espagne et chaque ville ibère a un lieu spécial pour fêter la nouvelle année. Le plus connu et le plus important est celui de la [Puerta del Sol](http://fr.wikipedia.org/wiki/Puerta_del_Sol) à Madrid, où se réunissent des milliers de personnes, face à une horloge centenaire. Oui, c’est aussi là que se sont indignés les indignés plus tôt cette année…
 
-![Puerta del Sol](ar://RjO68kyw5Uboq8deCDzwKNvZnkL0dd7-JMQpSr3jlKA)
+![Puerta del Sol](/articles/reussite-2012/cover.jpg)
 *Festivités de nouvel an à la Puerta del Sol (Madrid)*
 
 La réussite de cette tâche (largement faisable) vous assure une année prospère et heureuse. Je n’ai pour l’instant encore jamais failli.

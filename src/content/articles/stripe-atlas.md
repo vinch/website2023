@@ -2,7 +2,7 @@
 title: "Our experience with Stripe Atlas"
 date: "2017-03-11"
 excerpt: "Now that we are fully incorporated and started to receive some money on our bank account, it’s time to debrief and review the experience we had incorporating our company with Stripe Atlas."
-image: "ar://MaX2kSNB_knOfjM23u0Jnh8OJEcT81wJTbdSW2ywvnI"
+image: "/articles/stripe-atlas/cover.webp"
 language: "en"
 txId: "bfmSprOgSidWvUO9SesTs8QNI-7sQVPtrB7jK0ogXB0"
 ---
@@ -11,7 +11,7 @@ txId: "bfmSprOgSidWvUO9SesTs8QNI-7sQVPtrB7jK0ogXB0"
 
 As a reminder, Stripe Atlas is [a service that helps you start a global business from absolutely anywhere on the planet](https://stripe.com/atlas). For only $500, and in a timely fashion, they incorporate your company in the USA (Delaware, [for obvious reasons](https://www.bendlawoffice.com/2011/08/01/reasons-to-incorporate-in-delaware/)), they help you open a [Silicon Valley Bank](https://www.svb.com) account and the Stripe account linked to it. Other perks include $15,000 of AWS Promotional Credits (via [AWS Activate](https://aws.amazon.com/activate/)) and free (but limited) advising from [Orrick](https://www.orrick.com) and [PwC](https://www.pwc.com).
 
-![](ar://t7gG6xgYeXBpd-8rhWNEDXRSgvylt6P4ARD7KTdAMi8)
+![](/articles/stripe-atlas/1.webp)
 
 When some people (mainly friends and family) became interested in what we were building and wanted to invest some money to help us, we had the obligation to start a legal entity to be able to accept these funds.
 
@@ -34,7 +34,7 @@ _Can someone please explain to me why this profession still exists and why it’
 
 Now compare all this to the $500 required by Stripe Atlas, with no questions asked, and you understand why we jumped in the Stripe Atlas train as soon as we got accepted.
 
-![Our company is based in Delaware but we might never go there for our entire life.](ar://1LwfqA0wAAd54gF4MqIBszByyF9tsz3oszjjGcr66yg)
+![Our company is based in Delaware but we might never go there for our entire life.](/articles/stripe-atlas/our-company-is-based-in-delaware-but-we.jpg)
 *Our company is based in Delaware but we might never go there for our entire life.*
 
 What happens once you’re on the Stripe Atlas train?

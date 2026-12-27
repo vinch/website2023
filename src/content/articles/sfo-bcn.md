@@ -2,7 +2,7 @@
 title: "SFO ✈️ BCN"
 date: "2015-10-10"
 excerpt: ""
-image: "ar://mZzSlw8fMTLvwyT4Oy4dw6KFngHwC7vg-K_IvuFPWpg"
+image: "/articles/sfo-bcn/cover.webp"
 language: "en"
 txId: "D7_XiPOZgW7ttjrAed5jqd7jGKerK4pHKseXxg3vFZ8"
 ---
@@ -11,7 +11,7 @@ It’s been almost 4 years that I’m in San Francisco, and it’s time for new 
 
 [Instaply](http://instaply.com) is opening a new subsidiary in the capital of Catalonia and it’s a great opportunity for me to take part in our growth efforts in Europe.
 
-![Barcelona](ar://mZzSlw8fMTLvwyT4Oy4dw6KFngHwC7vg-K_IvuFPWpg)
+![Barcelona](/articles/sfo-bcn/cover.webp)
 *Not the ugliest place on earth.*
 
 Moving to San Francisco was a huge step forward in my career and in my life. I’ll never regret having made that choice. I learned lots of things, opened my mind to new ideas and changed for the better. I also met the greatest and the smartest people, some of them will be my friends for the rest of my life.

@@ -2,7 +2,7 @@
 title: "My take on the no-code movement"
 date: "2021-07-16"
 excerpt: "Every once in a while, I give my unsolicited opinion on a random topic. Hot take or cold take? You are the judge. Today, I’m gonna talk about the no-code movement."
-image: "ar://YaIW4hDDGLKnRvrW8vek43wUwfNftVY18M0PtY2rjNw"
+image: "/articles/no-code/cover.webp"
 language: "en"
 txId: "qBhZuRiaA_tfgoTORuIOay1HipYGKhGhB5lOERWE2IM"
 ---

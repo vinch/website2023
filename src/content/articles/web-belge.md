@@ -2,7 +2,7 @@
 title: "L’état du Web belge – acte 3"
 date: "2012-02-02"
 excerpt: ""
-image: "ar://7IFdNXeH9cdwdHJAM6YbwOWhbLwz2ByEs_5HzN8eCoA"
+image: "/articles/web-belge/cover.webp"
 language: "fr"
 txId: "aN85wxMEacOKr4xhbSkbFV20yLSoKdnezM-ji4A7D0g"
 ---
@@ -13,7 +13,7 @@ La Belgique est **une mine de talents**, nous sommes tous d’accord là-dessus.
 
 Donnez une Fiat Panda à Sébastian Vettel et je ne suis pas sûr qu’il gagnera encore une course de F1. Donnez une poêle à frire au lieu d’une raquette à Novak Djokovic et je ne suis pas sûr qu’il remportera encore un tournoi du Grand Chelem dans sa carrière.
 
-![Fiat Panda](ar://7IFdNXeH9cdwdHJAM6YbwOWhbLwz2ByEs_5HzN8eCoA)
+![Fiat Panda](/articles/web-belge/cover.webp)
 *Essaye de gagner le Grand Prix de Spa-Francorchamps avec ça…*
 
 Être un entrepreneur, vouloir innover en Belgique est très frustrant. On se sent vite isolé. Peu considéré. Peu aidé. Et même si Alexandre semble délaisser un poil l’aspect financier, ça reste le (putain de) nerf de la guerre. Si vous voulez développer votre business, engager des gens, vivre de votre passion, vous avez besoin d’argent. Et en Belgique, on ne vous donne pas d’argent. Sauf si vous gagnez déjà de l’argent. En Belgique, on donne donc de l’argent à ceux qui n’en ont pas besoin vu qu’ils en gagnent déjà.
@@ -40,7 +40,7 @@ De source sûre, je sais que [Davy Kestens](http://twitter.com/davykestens), le 
 
 Des designers talentueux comme [Tim Van Damme](http://twitter.com/maxvoltar) ou [Veerle Pieters](http://twitter.com/vpieters) ont connu leur plus grande renommée dès qu’ils ont décidé de s’envoler de l’autre côté de l’Atlantique et travailler pour des startups et des clients américains.
 
-![Veerle Pieters](ar://TjFbZZ-MGgNQMCK1iu6NDoyn_TZ_zjhvlZ1Zfvgw5lQ)
+![Veerle Pieters](/articles/web-belge/veerle-pieters.webp)
 *Le talent n’est pas et n’a jamais été le problème.*
 
 **Qui a parlé de fuite des cerveaux ?**

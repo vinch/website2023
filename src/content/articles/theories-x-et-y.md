@@ -2,7 +2,7 @@
 title: "Théories X et Y"
 date: "2016-04-10"
 excerpt: "Vous aussi vous trouvez que vos travailleurs sont fainéants et ont besoin d'être surveillés ?"
-image: "ar://n3wz0v6ZB9qFnSV9jDFjfzpnw1GfE3lSjnx4p5Bi0mk"
+image: "/articles/theories-x-et-y/cover.webp"
 language: "fr"
 txId: "bcRWFvqRXYWZWR0BYXMZRbKIkviNRCScOiXcpXPJ3B0"
 ---
@@ -11,7 +11,7 @@ Avez-vous déjà entendu parler des **théories X et Y** ? Il s’agit de théor
 
 Ces théories partent du principe que les managers ont en général deux types de croyance par rapport aux travailleurs. Certains pensent que ceux-ci sont paresseux de nature et vont utiliser tous les stratagèmes pour en faire le moins possible (théorie X), d’autres pensent qu’ils sont ambitieux, motivés et tout à fait capables de s’autogérer (théorie Y).
 
-![Douglas McGregor](ar://HPYrfbd2uZIoO3ETVKo9aqEj_9rrZGVqc6s502OKc3U)
+![Douglas McGregor](/articles/theories-x-et-y/douglas-mcgregor.webp)
 *Douglas McGregor*
 
 Laquelle de ces deux affirmations est vraie ? D’après McGregor, **elles le sont toutes les deux**. En effet, si vous mettez en place énormément de règles, de contrôles et de punitions, les travailleurs auront tendance à essayer de tricher, et votre croyance initiale (théorie X) aura été validée. Au contraire, si vous avez une confiance totale en vos employés et leur donnez les plein pouvoirs, ils feront un travail remarquable qui dépassera toutes vos espérances. À nouveau, votre hypothèse (théorie Y) aura été confirmée.

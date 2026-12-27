@@ -2,7 +2,7 @@
 title: "Pourquoi j’aime le foot"
 date: "2016-05-07"
 excerpt: "On s’étonne souvent de mon intérêt prononcé pour le football..."
-image: "ar://yYaaKMeCWfPAinCNu0KsuoxTUDrBn3FxH_t-Ia_Q5Kw"
+image: "/articles/football/cover.webp"
 language: "fr"
 txId: "gGVQnax_7rOXQKxKfRfrn_5EoBbXWtYKW8-uehjftxs"
 ---

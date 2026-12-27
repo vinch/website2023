@@ -1,4 +1,4 @@
-import { SITE_URL, absoluteAsset } from "#lib/format.ts";
+import { SITE_URL } from "#lib/format.ts";
 import { getArticle, listArticles, renderArticle } from "#lib/server/articles.ts";
 
 const ITEMS_NUMBER = 20;
@@ -20,7 +20,7 @@ export function GET() {
       const url = `${SITE_URL}/article/${article.slug}`;
       const pubDate = new Date(`${article.date}T00:00:00Z`).toUTCString();
       const image = article.image
-        ? `\n      <media:content url="${escape(absoluteAsset(article.image))}" medium="image"/>`
+        ? `\n      <media:content url="${escape(`${SITE_URL}${article.image}`)}" medium="image"/>`
         : "";
       return `    <item>
       <title>${cdata(article.title)}</title>

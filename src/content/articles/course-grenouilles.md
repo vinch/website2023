@@ -2,7 +2,7 @@
 title: "La course des grenouilles"
 date: "2016-03-06"
 excerpt: "Ou comment rester sourd à la critique vous fera accomplir de grandes choses."
-image: "ar://dkjJo0decFmdXRXAzQKS0VhPRfnsa0pZZc22wIoqLW4"
+image: "/articles/course-grenouilles/cover.webp"
 language: "fr"
 txId: "I3h6p9juMYpy96-URirNY1ypFLoTEd2S4Cs5n9DyxjU"
 ---

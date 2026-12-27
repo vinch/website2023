@@ -2,7 +2,7 @@
 title: "Apprendre à conduire et apprendre à programmer…"
 date: "2008-11-19"
 excerpt: ""
-image: "ar://Iy1yYOtTx5Ek-JkAFLUVCTksM18bHF99qVtY9vzfsAU"
+image: "/articles/programmer/cover.webp"
 language: "fr"
 txId: "QkSC24bd0Y4kM5gtMn8Z4NXq_ZsBFSbWavFDr33bWw8"
 ---

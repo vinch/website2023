@@ -2,7 +2,7 @@
 title: "L’utopie de la vie privée sur Internet"
 date: "2010-11-26"
 excerpt: ""
-image: "ar://B_1_A6QbmYDuyN0bSlhdY2hpxY1u5yJewjGLGDcFbH8"
+image: "/articles/privacy/cover.webp"
 language: "fr"
 txId: "h15cOla488gx4MPvzf-MdHrjOrk1zkA0w9Gd5UfRcCw"
 ---
@@ -11,7 +11,7 @@ Un titre un brin provocateur, comme j’en ai parfois l’habitude, j’avoue. E
 
 Ca fait longtemps que le sujet de la vie privée sur Internet me turlupine. Les inquiétudes ont du démarrer au moment où Google a lancé [les publicités contextuelles dans son client mail](http://www.numerama.com/magazine/17411-google-accuse-de-scanner-le-contenu-des-emails.html). Il est devenu brûlant avec les succès de [Facebook](http://www.facebook.com) (surtout) ou [Foursquare](http://foursquare.com) (dans une moindre mesure).
 
-![Privacy](ar://4LdOXQpc_j0e8b8lUra1ibHiVRdXjdlUwdwmt7jkgaE)
+![Privacy](/articles/privacy/privacy.webp)
 
 Pour moi, dès que nous branchons notre cable avec connecteur RJ45 ou nous connectons au WiFi sur notre ordinateur, il faut pouvoir être conscient du postulat suivant :
 
@@ -41,7 +41,7 @@ Reste le problème de l’ami qui poste une photo on a une sale tronche ou du ri
 
 Toujours est-il qu’on met toujours en avant, dans la presse, les cas où les choses ont dérapé, comme cet employé qui s’est fait licencier après avoir participé à une fête alors qu’il était censé être souffrant. On ne parle de cet adolescent qui s’est fait enlever mais qui a pu être retrouvé très vite grâce à son dernier check-in Foursquare. On ne parle pas non plus de ce mec qui s’est fait engager parce qu’il raconte beaucoup de choses sur son blog et que sa personnalité a plu à son futur employeur (en fait, j’aime rappeler que c’est comme ça que je me suis fait engager chez Emakina à l’époque).
 
-![Privacy](ar://UZS7q0oLMlhpONPHOkMzZlHVPagcaUvQFnljsfy-KfA)
+![Privacy](/articles/privacy/privacy-2.webp)
 
 Pour conclure, ce qu’il faut retenir de ce que j’ai brièvement essayé de démontrer, c’est qu’il faut faire gaffe à ce qu’on fait sur le Web et ne s’en prendre qu’à soi-même à partir du moment où des parties délicates de notre vie privée sont étalées. Sous leur apparence sécurisante, les comptes Facebook ultra protégés ou Twitter privés **restent publics** et il ne faut sans doute pas y poster n’importe quoi, sans non plus tomber dans une **paranoïa excessive** (je ne pense pas qu’on risque grand chose finalement). Reprocher à des sociétés comme Google ou Facebook d’enregistrer et exploiter nos données est un peu **ingrat**, par rapport aux services qu’elles nous rendent chaque jour gratuitement, **sans nous réclamer le moindre euro**. Ils ne nous obligés à rien, ce qu’ils ont, nous leur avons fourni.
 

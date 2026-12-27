@@ -2,7 +2,7 @@
 title: "Update"
 date: "2012-11-28"
 excerpt: ""
-image: "ar://bUIJDjr-jT-HODvLiEOL2Lw1Y_m2BdPKdWBi025DVg8"
+image: "/articles/update/cover.webp"
 language: "fr"
 txId: "lHZyUIUY-lpVknkKLnAnGnuNCjCFXJZi5tG858eLMw8"
 ---

@@ -2,7 +2,7 @@
 title: "La bière"
 date: "2013-11-16"
 excerpt: ""
-image: "ar://4JWpXAuf3LI4IlaubYLL5LV-Mi6iFgrfhxKS3ovOHWE"
+image: "/articles/biere/cover.webp"
 language: "fr"
 txId: "OFKkBS5z2haElL_7sFLwNQO5OHTDffIp1euBPDDLVGo"
 ---
@@ -13,7 +13,7 @@ Voici donc **la base des bases**, les trucs essentiels à savoir pour toute pers
 
 On estime la découverte/invention de la bière à **6000 avant Jésus-Christ**. A cette époque lointaine, on l’appelait “pain liquide” du fait de la similitude avec les ingrédients destinés à la fabrication du pain. Durant de nombreux siècles, la bière a été préférée à l’eau qui était très souvent contaminée. Ce n’est qu’à partir du Moyen-Âge qu’on a commencé à utiliser systématiquement **le houblon** comme ingrédient de base et à officiellement l’appeler “bière”.
 
-![Houblon](ar://4JWpXAuf3LI4IlaubYLL5LV-Mi6iFgrfhxKS3ovOHWE)
+![Houblon](/articles/biere/cover.webp)
 *Le houblon, ingrédient essentiel de la bière.*
 
 Une bière doit être composée au minimum de quatre ingrédients : **l’eau**, **le malt**, **le houblon** et **la levure**. Il est évidemment possible d’être créatif et d’y ajouter plein d’autres choses mais tout ça est optionnel.
@@ -44,7 +44,7 @@ Les lagers ont en général une apparence **plus claire** et une **plus haute te
 
 Il existe un troisième type de fermentation qu’on appelle **fermentation spontanée**. Contrairement aux fermentations haute et basse, la fermentation spontanée ne nécessite pas d’ajout de levure dans le moût. Exposé à l’air libre, il est ensemencé par des levures sauvages. Aujourd’hui, cette technique est utilisée quasi exclusivement **en Belgique** pour la production de bières de type **Lambic**, spécifiquement dans la vallée de la Senne et le Pajottenland où l’on trouve les levures _Brettanomyces bruxellensis_ et _Brettanomyces lambicus_ à l’état naturel. Cela donne une bière assez acide et sans aucun pétillant. [La brasserie Cantillon](http://fr.wikipedia.org/wiki/Cantillon_(brasserie)) à Bruxelles est une des dernières brasseries à fabriquer les bières de type Lambic de façon 100% traditionnelle.
 
-![Cantillon](ar://mXxkW89jfbecwTnint_TYB1vwX0Akom5wZr3odB7OTo)
+![Cantillon](/articles/biere/cantillon.webp)
 *Bassins de fermentation à l’air libre dans la brasserie Cantillon, à Bruxelles.*
 
 En plus de ces trois types de fermentation, il existe également **des techniques de fermentation hybrides**. Par exemple, la bière de type **Steam** (ou California Common) utilise de la levure à fermentation basse à des temperatures relativement hautes. La seule brasserie à produire ce type de bières de façon industrielle est la [Anchor Brewing Company](http://en.wikipedia.org/wiki/Anchor_Brewing_Company) à San Francisco (la boucle est bouclée).

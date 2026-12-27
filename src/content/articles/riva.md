@@ -2,7 +2,7 @@
 title: "Pourquoi Riva ?"
 date: "2023-11-29"
 excerpt: "Pourquoi je participe à ce nouveau projet dans le domaine de la santé."
-image: "ar://eyf1jAGaIL0Yi6YusYrgL5IS8Hzjzxm005J9FBdcwS4"
+image: "/articles/riva/cover.webp"
 language: "fr"
 txId: "c4JH9296186qGUbDzzoMYtcywKSjF5NKLf7gemtkJIA"
 ---

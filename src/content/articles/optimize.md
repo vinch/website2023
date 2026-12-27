@@ -2,7 +2,7 @@
 title: "What do you optimize for?"
 date: "2021-09-28"
 excerpt: "The quest to find your north star begins here."
-image: "ar://MIFD9IKaZe8VssMjf66bM6uwhc_UZFdVsCH3b3xFU3c"
+image: "/articles/optimize/cover.webp"
 language: "en"
 txId: "XgmzY1YrMh7SnolM5U4nay6Pw_LiF0sie405Oo7IBpM"
 ---

@@ -2,14 +2,14 @@
 title: "My review of “Food Rules” by Michael Pollan"
 date: "2015-04-13"
 excerpt: ""
-image: "ar://zFgLW4ijcHYQE8Co51HT0hBEqHnJcAjnQVnr1B8O0J0"
+image: "/articles/food-rules/cover.webp"
 language: "en"
 txId: "MqJWWgmkRKM8Gv_zM8J2wpFVZV4nBajDeZY0-TX22Hc"
 ---
 
 I just finished reading “[Food Rules: An Eater’s Manual](http://www.amazon.com/Food-Rules-An-Eaters-Manual/dp/1594203083)” by [Michael Pollan](http://michaelpollan.com/). This book is a list of easy-to-remember rules to eat better. The original version (2009) had 64 rules but I got the new version illustrated by [Maira Kalman](http://www.mairakalman.com/) (2011) which has 19 additional rules. It could be the only book you read about nutrition, and it could really help anyone find the way back to health, while maintaining the pleasure of eating delicious food.
 
-![Food Rules: An Eater's Manual](ar://zFgLW4ijcHYQE8Co51HT0hBEqHnJcAjnQVnr1B8O0J0)
+![Food Rules: An Eater's Manual](/articles/food-rules/cover.webp)
 *The cover, beautifully illustrated by Maira Kalman.*
 
 The book is divided into 3 different sections:

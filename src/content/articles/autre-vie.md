@@ -2,7 +2,7 @@
 title: "L’autre vie"
 date: "2013-11-24"
 excerpt: ""
-image: "ar://BbZRokdvyMFSlU6B3s_OfFLRsuMdFXj7d4Sjjcwqlso"
+image: "/articles/autre-vie/cover.webp"
 language: "fr"
 txId: "KzP20SgM27VZ3Eod_o-FmpNn_d_7pEeZHUgU2l0k6V0"
 ---
@@ -11,7 +11,7 @@ Il est 5h30. Le réveil sonne. **J’ai 30 ans aujourd’hui**. Quel dommage que
 
 **Je travaille chez [Belfius](https://www.belfius.be)**, une banque belge qui s’appelait autrefois Crédit Communal et ensuite Dexia. Ça a été mon premier et unique job jusqu’à présent. Cela fait 8 ans que j’y travaille. Je ne sais pas si j’y resterai toute ma vie mais je m’y plais assez bien et plus important que tout, j’ai la **sécurité de l’emploi** ! C’est crucial dans ces temps de crise. On ne sait jamais ce qu’il peut se passer, surtout dans le secteur bancaire. J’ai un salaire correct, une Audi A3 de société, des chèques repas et quelques autres avantages.
 
-![Belfius](ar://BbZRokdvyMFSlU6B3s_OfFLRsuMdFXj7d4Sjjcwqlso)
+![Belfius](/articles/autre-vie/cover.webp)
 *Mon bureau.*
 
 Je ne suis pas banquier. J’ai étudié l’informatique à l’université de Mons-Hainaut entre 2001 à 2005. J’ai reçu le diplôme de licencié en informatique avec grande distinction. Mon poste chez Belfius est donc dans ce domaine. **Je suis analyste programmeur** et responsable de la sécurité sur Belfius Direct Net, notre portail d’online banking. Toutefois, mon titre est quelque peu mensonger. Cela fait de nombreuses années que je ne programme plus vraiment. Dans ce genre de grandes structures, les licenciés ne mettent pas vraiment les mains dans le cambouis. On laisse ça aux gradués. De toute façon, je ne pense pas que la programmation me manque vraiment. Ce n’était pas trop mon fort à l’université.
@@ -22,7 +22,7 @@ Jusqu’à présent, **c’est une journée comme les autres**. Rien d’excitan
 
 **Il est 15h et ma journée se termine tout doucement**. Direction Tubize. Dès que je suis sorti des études, ma femme et moi avons acheté un terrain dans cette petite bourgade du Brabant Wallon située à 30 km de Bruxelles. Nous y avons fait construire très peu de temps après. Les taux étaient très intéressants à l’époque. Nous nous y plaisons, c’est notre chez nous. C’est aussi très pratique car c’est à environ 10 minutes en voiture d’Hennuyères, le village où mes parents vivent et où j’ai passé mon enfance. La maison est relativement grande, avec un beau jardin mais j’aimerais bien l’étendre et construire une veranda. Cette augmentation que je demande depuis des années me permettrait de réaliser ce projet plus vite que prévu mais d’après ce qu’ils me disent, j’aurais atteint un seuil et si je veux gagner plus, il faudrait que je prenne la place de mon chef. Malheureusement, mon chef est bien vissé à sa place. Je pourrais éventuellement la lui prendre quand il part à la retraite, mais ça n’arrivera pas avant une bonne dizaine d’années.
 
-![Maison Blavier](ar://oxg63hRSOLIgv3glkT6sDRwGM3Q2dIUXqg4C1dVlRns)
+![Maison Blavier](/articles/autre-vie/maison-blavier.jpg)
 *Notre maison.*
 
 Ce week-end, j’ai lu un article dans le Télé Moustique à propos de Mark Zuckerberg (le PDG de Facebook) et tous les milliardaires de la Silicon Valley. Parfois, je me prends à rêver et à me dire que je pourrais également me lancer, **créer ma propre société** et que l’argent ne soit plus un problème. Mais je suis vite freiné par **l’idée de l’échec**. Je n’ai aucune connaissance en gestion et j’ai l’impression que j’aurais beaucoup plus de chances d’échouer que de réussir. De plus, après m’être un peu renseigné, on m’a dit que les indépendants étaient fortement taxés, surtout durant les premières années. Je pourrais également dire au revoir à tous ces beaux avantages que j’ai chez Belfius. Qui nourrira mes enfants et payera le prêt de la maison si jamais mon projet ne fonctionne pas ? Je n’ai pas envie de tous ces soucis. Je suis bien où je suis. Je ne peux pas mettre ma situation en danger, **c’est inconcevable** !

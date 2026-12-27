@@ -2,7 +2,7 @@
 title: "Mon interview dans le premier livre en français sur l’alimentation cétogène"
 date: "2016-04-06"
 excerpt: "Le début de la célébrité ?"
-image: "ar://CrFzgden4F6FIXVJiLhN17ZoXvYVUZ7rOe3vfg3mRKY"
+image: "/articles/interview-cetogene/cover.webp"
 language: "fr"
 txId: "iNC6U1VNQLJRLdU9NTtVq74u9bT6wClqWzE__prT_ys"
 ---

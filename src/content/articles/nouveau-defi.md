@@ -2,7 +2,7 @@
 title: "Mon nouveau défi"
 date: "2013-07-01"
 excerpt: ""
-image: "ar://SuoV5vYVYJ9pTWPyKNDrJJ_juCGM1Iat-V_kLG2T664"
+image: "/articles/nouveau-defi/cover.webp"
 language: "fr"
 txId: "8Zgt8V9s8kGJRBNMuIXxDMyiLeCd-O7J-U58TOhDkkA"
 ---

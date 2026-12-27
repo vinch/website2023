@@ -2,7 +2,7 @@
 title: "Je ne dois pas choisir ma langue&nbsp;!"
 date: "2009-11-15"
 excerpt: ""
-image: "ar://LGje2CQeC11ajwDXrpN3hgol-9hNOoY9M557c_YhOCU"
+image: "/articles/langue/cover.webp"
 language: "fr"
 txId: "eRkkOqpZ2WXSF4HR57XswtcznNv6n0KD57EK8h64E6g"
 ---

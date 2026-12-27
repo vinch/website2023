@@ -2,7 +2,7 @@
 title: "J’avais vu juste…"
 date: "2007-12-29"
 excerpt: ""
-image: "ar://w78th_5x4ac4d5UPdzUvofTCjEODkyj51ZYLGIDrRrU"
+image: "/articles/juste/cover.webp"
 language: "fr"
 txId: "SE_dxedj_i73Aac84Gr1sEOLNpz7rK7kQq-f60ZEKSY"
 ---

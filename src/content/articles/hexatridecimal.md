@@ -2,7 +2,7 @@
 title: "Savez-vous compter en hexatridécimal&nbsp;?"
 date: "2011-02-03"
 excerpt: ""
-image: "ar://i38VjG116bH9flXnGObXuyyOzD8i4lcaRBHLNTEkD2E"
+image: "/articles/hexatridecimal/cover.webp"
 language: "fr"
 txId: "olzS5XicFwddcxGJf6WfkWweZzt7cAXSpnF11aLlSFA"
 ---
@@ -11,7 +11,7 @@ Le [**système hexatridécimal**](http://en.wikipedia.org/wiki/Base_36) est un s
 
 Le système hexatridécimal (parfois également nommé **alphadécimal**, **hexatrigésimal** ou encore **sexatrigésimal**) est moins connu et moins répandu. Pourtant, il a trouvé récemment une utilisation tout à fait pratique depuis l’apparition des raccourcisseurs d’URL (_URL shorteners_) qu’on trouve partout sur le Web aujourd’hui, grâce notamment à l’explosion de [Twitter](http://twitter.com) (qui a d’ailleurs [son propre raccourcisseur d’URL](https://help.twitter.com/en/using-twitter/url-shortener)).
 
-![36](ar://i38VjG116bH9flXnGObXuyyOzD8i4lcaRBHLNTEkD2E)
+![36](/articles/hexatridecimal/cover.webp)
 
 En 2009, [nous](http://1md.be) avions lancé un raccourcisseur d’URL pour **smart**, la célèbre marque de voitures compactes. Vous pouviez à l'époque le trouver sur [oym.be](http://oym.be). Pour créer une URL courte, une chaîne de caractère de 6 caractères (qu’on appelle _hash_ et qui est composé de chiffres et de lettres) était générée et ensuite concaténée au domaine pour obtenir une URL finale de ce genre [oym.be/7zrgiq](http://oym.be/7zrgiq) (20 caractères au total en comptant “http://”). Le fait d’utiliser 6 caractères permettait de générer plus de deux milliards d’URL (36^6). Néanmoins, s’il fallait le refaire, il serait sans doute plus pertinent d’utiliser un système d’URL basé sur les nombres exprimés en base 36.
 

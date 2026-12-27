@@ -2,7 +2,7 @@
 title: "Next chapter"
 date: "2016-05-18"
 excerpt: "It's time for a new challenge."
-image: "ar://HHXcA11pgu8fAlwVKutm0bjHlIv---yiFl9eV8bwz8s"
+image: "/articles/next-chapter/cover.webp"
 language: "en"
 txId: "0I0HHeZnElz9N7FsGCb4DPybmr0abbAxp01sHZnTJDo"
 ---

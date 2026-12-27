@@ -2,7 +2,7 @@
 title: "Comparaison"
 date: "2014-06-02"
 excerpt: ""
-image: "ar://ppu4p1nqqVJkjnzfbdDSiPf37wGajdvWkPziRZJfKgk"
+image: "/articles/comparaison/cover.webp"
 language: "fr"
 txId: "2ZpfYC-qdDM879BOJaoUGxotKzdOcW-_Zz74jwONqfM"
 ---
@@ -30,7 +30,7 @@ Pour ma part, je me reconnais beaucoup plus dans un système libéral (voire [li
 
 Le truc pour lequel il n’y a vraiment pas photo. Peu de pluie à San Francisco, jamais de neige **depuis 1976**, des températures qui vont rarement en dessous des 10 degrés mais aussi rarement au dessus des 25 degrés. On dit que **c’est le printemps tout l’année à San Francisco**, sauf durant les deux mois d’été, où c’est l’hiver, à cause du [brouillard](http://instagram.com/p/gVzDQHAMEA/).
 
-![La neige à San Francisco](ar://VPwqS3mW3Q_aC2vpFEkI8GYWNfXTT82-Ke3rXe4JcZI)
+![La neige à San Francisco](/articles/comparaison/la-neige-a-san-francisco.jpg)
 *La dernière fois qu’il a neigé à San Francisco, les gens avaient beaucoup de cheveux.*
 
 ## Les loisirs et les sorties
@@ -39,7 +39,7 @@ Les employés ont droit à assez peu de congés aux États-Unis mais comme j’a
 
 Au niveau sorties, on trouve de nombreux restaurants et de nombreux bars, d’origines et de styles vraiment différents afin que chacun y trouve son compte. Par contre, dès qu’un resto devient un peu “**hype**” ([ou s’il a + de 4 étoiles dans Yelp](http://www.yelp.ca/c/sf/restaurants)), vous devrez faire la file, parfois pendant plus d’une heure, pour y avoir une table. Je ne m’y ferai jamais.
 
-![Zazie](ar://a2k2i_K5cE584ebZPmCPF9bZTD3bt8jBRZfmZVtb1kk)
+![Zazie](/articles/comparaison/zazie.jpg)
 *La file pour avoir droit à un brunch chez Zazie, dans le quartier de Cole Valley.*
 
 Mais ce qui choque le plus l’Européen qui débarque aux États-Unis, c’est que **tous les bars ferment à 2 heures du matin**. En conséquence, on commence à faire la fête beaucoup plus tôt. Pour ma part, je n’ai jamais été un gros fêtard donc ça ne me dérange pas et je trouve même ça mieux. Je n’ai jamais compris pourquoi il fallait attendre qu’il soit presque minuit pour qu’il commence à y avoir de l’ambiance dans les bars en Belgique.
@@ -50,7 +50,7 @@ Non, le hamburger accompagné d’une Bud Light n’est pas le seul plat qu’on
 
 Aussi incroyable que cela puisse paraître, j’ai l’impression de **mieux manger** depuis que je me suis expatrié. Je mange plus de légumes et moins de féculents. Par contre, je suis évidemment toujours partisan d’une bonne crasse de temps en temps (en particulier, je suis un grand fan des [food trucks](http://offthegridsf.com/) qui sont très répandus aux États-Unis).
 
-![Whole Foods](ar://x82-j_YDejPh6htiLGGI7dRK78WjzC6P1W4l_GHFURI)
+![Whole Foods](/articles/comparaison/whole-foods.jpg)
 *Le rayon légumes chez Whole Foods Market.*
 
 Tout ça n’est évidemment valable que pour la Californie. J’ai eu l’occasion de me promener dans des états un peu plus perdus comme l’Utah, l’Idaho et le Wyoming et c’est vraiment un défi de trouver un truc correct à manger là-bas.
@@ -71,7 +71,7 @@ L’autre revers de la médaille, c’est **le pourboire** (tip) qu’il faut aj
 
 Je voulais absolument en parler. En deux ans, je n’ai jamais vu une crotte de chien trainer sur un trottoir à San Francisco (ou si peu). Pourtant, nos amis canins sont omniprésents, c’est [une des villes américaines où il y a le plus de chiens par habitant](http://www.huffingtonpost.com/2013/09/19/best-places-for-dogs_n_3955645.html). Il y a aussi beaucoup de parcs aménagés pour les chiens, où on vous fournit le nécessaire pour ramasser les excréments de votre animal de compagnie. De nouveau, l’amende est lourde si vous laissez trainer un caca quelque part, et les forces de l’ordre sont là pour faire respecter les règles.
 
-![Les chiens](ar://ppu4p1nqqVJkjnzfbdDSiPf37wGajdvWkPziRZJfKgk)
+![Les chiens](/articles/comparaison/cover.webp)
 *Nos amis canins qui jouent à la baballe.*
 
 ## La route et les voitures
@@ -87,7 +87,7 @@ D’après moi, en Californie (et peut-être dans d’autres états — je n’a
 
 De plus, les routes sont en général plus larges et de meilleure qualité, ce qui doit aider aussi.
 
-![La route](ar://eb_2T26ItVNbu_URxory-oD1MoYMj3NpoUMmGF7_qf0)
+![La route](/articles/comparaison/la-route.webp)
 *Je ne m’énerve (presque) plus jamais au volant.*
 
 Autre chose, le concept de la voiture de société n’y existe pas et je trouve que c’est une bonne chose. Certaines boîtes vont même plus loin, et encouragent leurs employés à utiliser le vélo ou les transports en commun **en pénalisant les gens qui viennent en voiture** (en faisant payer le parking, par exemple). De toute façon, si vous vivez et travaillez à San Francisco, posséder une voiture **est inutile** vu que les transports en commun sont relativement efficaces et quasiment jamais en grève (même si parfois, je trouve que “[MUNI sucks](https://twitter.com/search?q=muni%20sucks&src=typd)“) et que des initiatives comme [Zipcar](http://www.zipcar.com/), [Uber](https://www.uber.com/) ou encore [Lyft](http://www.lyft.me/) sont très développées.
@@ -100,7 +100,7 @@ Un truc pour lequel on est vraiment **super fort** en Belgique, c’est la banqu
 
 En revanche, et sans doute à cause de ce retard au niveau bancaire, on peut voir la naissance de pas mal de startups américaines destinées à révolutionner (ou “disrupter” comme ils disent) le domaine, comme [Square](https://squareup.com/), [Stripe](https://stripe.com/), [Simple](https://www.simple.com/), [Venmo](https://venmo.com/) et beaucoup d’autres.
 
-![Starbucks](ar://KvgHjI2La41mPoCNpvRCFbP9UR8CqYi7u08-K10VcGw)
+![Starbucks](/articles/comparaison/starbucks.webp)
 *Vous pouvez payer avec votre smartphone chez Starbucks.*
 
 ## Les soins de santé
@@ -119,7 +119,7 @@ En contrepartie, on est vraiment **mieux payé** (et surtout **moins taxé**) qu
 
 Je trouve les gens assez “**cool**” en Californie, relativement ouverts mais parfois compliqués et un peu arrogants (surtout les petits jeunes qui pensent qu’ils sont les rois du monde car ils bossent dans une boîte technologique renommée). L’atmosphère générale reste **positive**, on sent que **les choses bougent** à toute vitesse, et se trouver entourés de gens super **intelligents** et super **créatifs** est très enrichissant.
 
-![Bay to Breakers](ar://tOf6uCC-IAUFipz-4yni7e2DfYxAkkRug4rD-aEPbd8)
+![Bay to Breakers](/articles/comparaison/bay-to-breakers.webp)
 *Normal à San Francisco.*
 
 Mais ce que je trouve le mieux quand je compare avec la Belgique, c’est que les gens qui entreprennent et qui réussissent **sont bien vus** et ne sont pas considérés comme des magouilleurs et des profiteurs. On ne se demande pas si c’est normal que X gagne autant d’argent. On se demande comment il a fait et on s’en inspire. L’argent n’est pas un tabou, [bien au contraire](http://open.bufferapp.com/introducing-open-salaries-at-buffer-including-our-transparent-formula-and-all-individual-salaries/).

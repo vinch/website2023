@@ -2,7 +2,7 @@
 title: "Le principe de Peter et le principe de Dilbert"
 date: "2010-08-02"
 excerpt: ""
-image: "ar://Z_GlWqUev4ARPJaKmoEgSdohN9-hNDiL4trqZKsUJ4k"
+image: "/articles/peter-dilbert/cover.webp"
 language: "fr"
 txId: "6x_RBzzhAPzv6zVe3Knhko_ZIjJjrT4vWXG_sAUt1_I"
 ---
@@ -21,7 +21,7 @@ Il est suivi de son corollaire :
 
 > Avec le temps, tout poste sera occupé par un incompétent incapable d’en assumer la responsabilité.
 
-![Incompetence](ar://Z_GlWqUev4ARPJaKmoEgSdohN9-hNDiL4trqZKsUJ4k)
+![Incompetence](/articles/peter-dilbert/cover.webp)
 
 L’explication en est simple. Si on part du principe de base qui dit qu’un employé compétent à un poste donné est promu à un niveau hiérarchique supérieur et qu’inversement, un incompétent à un poste donné ne sera jamais promu à un niveau supérieur, on peut supposer qu’un employé ne restera dans aucun des postes où il est compétent puisqu’il sera promu à des niveaux hiérarchiques supérieurs. Par suite des promotions, l’employé finira (possiblement) par atteindre un poste auquel il sera incompétent. De par son incompétence à ce poste, l’employé ne recevra plus de promotion, il restera donc indéfiniment à un poste pour lequel il est incompétent.
 
@@ -33,7 +33,7 @@ Le principe de Dilbert est une version aggravée du principe de Peter. Il tire s
 
 > Les gens les moins compétents sont systématiquement affectés aux postes où ils risquent de causer le moins de dégâts : l’encadrement.
 
-![Dilbert](ar://-X7-DYygrRDEnafsB13chnRsvRr61YCW74FNGNujBnA)
+![Dilbert](/articles/peter-dilbert/dilbert.webp)
 
 Si le principe de Peter garantissait qu’un dirigeant incompétent serait compétent s’il occupait le poste d’un de ses subordonnés, dans une entreprise “dilbertienne” au contraire, les dirigeants sont ceux qui étaient les plus nuls aux postes subordonnés. En particulier, ils ne comprennent rien à la technologie et manquent de bon sens dans les cas les plus graves.
 

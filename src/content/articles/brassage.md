@@ -2,7 +2,7 @@
 title: "Je brasse ma propre bière"
 date: "2013-11-04"
 excerpt: ""
-image: "ar://EOgnl-RTP9fAXgXtRboIvnCNy-L_ps4cMFiw30e4jI8"
+image: "/articles/brassage/cover.webp"
 language: "fr"
 txId: "xCQ_IPlGZaZtojixObU8aMNWjUp9UCCUXzA2Y9R4O9A"
 ---
@@ -11,7 +11,7 @@ Depuis mon voyage dans l’Oregon et Washington au début du mois de juillet, **
 
 Je savais que les Américains (ou du moins les Californiens) étaient très fort pour la fabrication du vin, mais j’ignorais qu’ils étaient également [très doués pour le brassage de la bière](http://thefullpint.com/beer-news/is-american-beer-any-good/). Durant cette semaine dans les splendides contrées du nord-ouest, j’ai pu visiter un grand nombre de [microbrasseries](https://www.mashed.com/830036/the-best-breweries-on-the-west-coast/) et y goûter des choses exceptionnelles. Une vraie **révélation** !
 
-![Beers of California](ar://EOgnl-RTP9fAXgXtRboIvnCNy-L_ps4cMFiw30e4jI8)
+![Beers of California](/articles/brassage/cover.webp)
 *Quelques IPAs californiennes*
 
 Depuis lors, je pense qu’on peut dire que je suis devenu **passionné** par le sujet. J’ai acheté des bouquins et je goûte régulièrement de nouvelles bières d’ici et d’ailleurs. San Francisco est d’ailleurs une ville idéale pour les amateurs de bière vu qu’[on peut y trouver pas mal de microbrasseries, bars et magasins spécialisés](http://beeradvocate.com/beerfly/city/17).

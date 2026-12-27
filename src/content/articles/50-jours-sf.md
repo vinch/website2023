@@ -2,14 +2,14 @@
 title: "50 jours à San Francisco"
 date: "2011-12-14"
 excerpt: ""
-image: "ar://AUjUPcLpwKpZjPJhsMO7k2SQqO5kp-xCF_FHDPeXG0I"
+image: "/articles/50-jours-sf/cover.webp"
 language: "fr"
 txId: "O_o2JpdG8mV74Jeme2WdVdcrpj08uYD32W9rcsayquM"
 ---
 
 Cela fait donc aujourd’hui 50 jours que je suis arrivé à San Francisco. Comme vous pouvez vous en douter, je n’ai pas eu beaucoup de temps à moi durant cette période et par conséquent, peu de temps pour bloguer. Beaucoup de paperasses, la recherche d’un appartement et un premier mois très intense au boulot ont tenu ce blog sous silence. Il est temps désormais de faire le point après presque deux mois de vie sur le sol californien.
 
-![San Francisco](ar://AUjUPcLpwKpZjPJhsMO7k2SQqO5kp-xCF_FHDPeXG0I)
+![San Francisco](/articles/50-jours-sf/cover.webp)
 
 Quand je discute avec diverses personnes (belges ou américaines), on me demande souvent si la Belgique me manque. En général, je réponds que ma famille et mes amis me manquent mais que le pays en lui-même, la Belgique, **pas du tout**. L’Espagne et l’Italie me manquent mais pas la Belgique. J’ai trop vu la Belgique, ses problèmes, son retard, ses incohérences et je pense que le fait d’en être loin pendant un temps me fait le plus grand bien. Je ne dirai peut-être pas la meme chose dans 6 mois ou 1 an mais voici le discours que je tiens après 50 jours ici.
 

@@ -2,7 +2,7 @@
 title: "6 startups for the new world"
 date: "2021-06-18"
 excerpt: "I’ve been interested in the future of work for a very long time now. I work fully remotely since the middle of 2016, way before it was cool. What was my present a few years ago was the future for most people. Now that this pandemic happened, it has become the new reality for much more folks. It has just accelerated the unavoidable: the 9-to-5-all-gathered-in-the-same-place way of working is dead."
-image: "ar://_m0tg2teklR4KBUBBBDlerIL7gFoEORkwMEGy4D7r9s"
+image: "/articles/6-startups-new-world/cover.webp"
 language: "en"
 txId: "CnHRtNpRgwhtqstS8LAia0rshPfe9GxKZrrB1RkFGQI"
 ---

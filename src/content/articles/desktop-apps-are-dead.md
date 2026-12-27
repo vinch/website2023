@@ -2,7 +2,7 @@
 title: "Are desktop apps dead?"
 date: "2017-10-31"
 excerpt: "I don’t know if you noticed, but a trend started to shape during the past few years, with incredible web-based products taking over their aging desktop counterparts."
-image: "ar://U9B4Z94sFJCFvAciN1GTCEVqVoE-rs8byWJc6Gb1oj0"
+image: "/articles/desktop-apps-are-dead/cover.webp"
 language: "en"
 txId: "qONMACxfsaJq3XbhDfBUZt_TsPTQit4plWb5XOjDM8I"
 ---
