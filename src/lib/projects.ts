@@ -14,10 +14,8 @@ export type Project = {
   tag?: Text;
   /** `overlay` : calque transparent aux mêmes dimensions, posé au-dessus de l'image sans le fondu. */
   image: { src: string; alt: Text; width: number; height: number; overlay?: string };
-  /** Carte double, pour une image en paysage. */
-  wide?: boolean;
   /** Cadre de la carte (`card__frame--<frame>` dans site.css). Absent pour le projet à la une. */
-  frame?: "ludus" | "rehuman" | "livingblc" | "encore" | "mezzaterra" | "brusfo" | "chaos";
+  frame?: "ludus" | "rehuman" | "livingblc" | "salle3d" | "encore" | "mezzaterra" | "brusfo" | "chaos";
 };
 
 /** Le premier projet est mis à la une, les suivants sont en cartes. */
@@ -65,7 +63,26 @@ export const projects: Project[] = [
       height: 750,
     },
     frame: "livingblc",
-    wide: true,
+  },
+  {
+    id: "salle3d",
+    name: "Salle 3D",
+    tagline: { fr: "Un village des Abruzzes, entre deux montagnes.", en: "A village in Abruzzo, between two mountains." },
+    description: {
+      fr: "Salle, en Italie, à survoler ou à parcourir à pied dans le navigateur : les maisons, le pont de Morandi, le château et les montagnes, reconstruits d'après des données publiques.",
+      en: "Salle, in Italy, to fly over or walk through in the browser: the houses, the Morandi bridge, the castle and the mountains, rebuilt from public data.",
+    },
+    url: "https://salle3d.it",
+    image: {
+      src: "/projects/salle3d.webp",
+      alt: {
+        fr: "Vue 3D du village de Salle, avec la Majella enneigée derrière",
+        en: "3D view of the village of Salle, with the snowy Majella behind",
+      },
+      width: 1200,
+      height: 900,
+    },
+    frame: "salle3d",
   },
   {
     id: "encore",
