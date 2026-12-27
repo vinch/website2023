@@ -15,14 +15,14 @@ De cet ouvrage, je retiens entre autres plusieurs métaphores racontées par Cla
 > 
 > Et la course commença…
 > 
-> Une fois la course engagée, les grenouilles ne croyaient pas possible que les concurrents atteignent la cime de la tour. Et toutes les phrases que l’on entendit furent :
+> Une fois la course engagée, les grenouilles ne croyaient pas possible que les concurrents atteignent la cime de la tour. Et toutes les phrases que l’on entendit furent :
 > 
-> “Impossible ! Elles n’y arriveront jamais !”, “Leur physionomie ne leur permet pas d’y arriver !” ou encore “Elles vont se dessécher avant d’y arriver !”
+> « Impossible ! Elles n’y arriveront jamais ! », « Leur physionomie ne leur permet pas d’y arriver ! » ou encore « Elles vont se dessécher avant d’y arriver ! »
 > 
-> Les grenouilles commencèrent à se décourager les unes après les autres. Toutes, sauf quelques unes qui continuèrent à grimper courageusement. Les spectateurs continuèrent quant à eux à crier :
+> Les grenouilles commencèrent à se décourager les unes après les autres. Toutes, sauf quelques-unes qui continuèrent à grimper courageusement. Les spectateurs continuèrent quant à eux à crier :
 > 
-> “Vraiment pas la peine ! Personne ne peut y arriver, regarde, elles ont presque toutes abandonné !”
+> « Vraiment pas la peine ! Personne ne peut y arriver, regarde, elles ont presque toutes abandonné ! »
 > 
-> Et les dernières grenouilles s’avouaient vaincues, sauf une qui continuait de grimper envers et contre tous. Seule et au prix d’un énorme effort, elle atteignit la cime de la tour. Les autres, stupéfaites, voulurent savoir comment elle y était arrivée. L’une d’elles s’approcha pour lui demander comment elle avait réussi l’épreuve et elle découvrit… qu’elle était sourde !
+> Et les dernières grenouilles s’avouaient vaincues, sauf une qui continuait de grimper envers et contre tous. Seule et au prix d’un énorme effort, elle atteignit la cime de la tour. Les autres, stupéfaites, voulurent savoir comment elle y était arrivée. L’une d’elles s’approcha pour lui demander comment elle avait réussi l’épreuve et elle découvrit… qu’elle était sourde !
 
-Nous sommes entourés de gens qui jugent nos défis et changements impossible. Ils sont sans doute négatifs de nature, se contentent de leur petite vie sans surprises et projettent leurs échecs sur la vôtre. **Soyez toujours sourds à ceux qui vous disent que vous ne pouvez pas réaliser vos rêves !**
+Nous sommes entourés de gens qui jugent nos défis et changements impossibles. Ils sont sans doute négatifs de nature, se contentent de leur petite vie sans surprises et projettent leurs échecs sur la vôtre. **Soyez toujours sourds à ceux qui vous disent que vous ne pouvez pas réaliser vos rêves !**

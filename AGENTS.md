@@ -12,6 +12,12 @@ Le fonctionnement (langues, thème, format des articles) est dans `README.md`.
 - À mettre à jour aussi dans `src/routes/[[lang=lang]]/+page.svelte` : le nombre de projets et la description pour Google, en français et en anglais.
 - La grille a quatre colonnes sur grand écran, deux sur tablette : regarder si la dernière rangée reste pleine.
 
+## Écrire ou corriger un article
+
+- Lire `ECRITURE.md` avant : le ton, la typographie et les choix de mots des articles.
+- `npm run articles -- --fix` corrige la typographie. Le reste de la charte se relit à la main, avec la liste « Avant de publier ».
+- Dans un texte écrit par Vincent, corriger les fautes sans réécrire ses phrases.
+
 ## Langues
 
 Interface en français et en anglais : chaque texte existe dans les deux. Commentaires, commits et PR en français.
@@ -19,7 +25,7 @@ Interface en français et en anglais : chaque texte existe dans les deux. Commen
 ## Commandes
 
 - npm, pas pnpm : le dépôt a un `package-lock.json`.
-- `npm run check` (types) et `take-turns npm run build` : à passer avant toute PR. Pas de tests.
+- `npm run check` (types et typographie des articles) et `take-turns npm run build` : à passer avant toute PR. Pas de tests.
 - `npm run dev -- --port $CONDUCTOR_PORT`
 
 ## En ligne

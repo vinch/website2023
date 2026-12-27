@@ -15,14 +15,14 @@ It’s a concept that I find very interesting because I’m convinced that the p
 
 But what makes a lifelong learner? Thanks to a book I’m currently reading, I discovered that the European Parliament and Council wrote a recommendation in 2006 ([here](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32006H0962)) defining eight key points of competence. I’m very surprised to find that kind of thing written by a European institution. No, they don’t always spend their time trying to [create rules for things they don’t truly understand](https://www.cookielaw.org/the-cookie-law/). Sometimes, they can also do very inspiring stuff. Here’s the complete list of skills:
 
-*   Communication in the mother tongue;
-*   Communication in foreign languages;
-*   Mathematical competence and basic competencies in science and technology;
-*   Digital competence;
-*   Learning to learn;
-*   Social and civic competencies;
-*   Sense of initiative and entrepreneurship; and
-*   Cultural awareness and expression.
+- Communication in the mother tongue;
+- Communication in foreign languages;
+- Mathematical competence and basic competencies in science and technology;
+- Digital competence;
+- Learning to learn;
+- Social and civic competencies;
+- Sense of initiative and entrepreneurship; and
+- Cultural awareness and expression.
 
 The key competencies are all considered **equally important** because each of them can contribute to a successful life in a knowledge society. Many of the competencies overlap and interlock: aspects essential to one domain will support competence in another. Competence in the fundamental basic skills of language, literacy, numeracy, and information and communication technologies (ICT) is an essential foundation for learning, and learning to learn supports all learning activities.
 
