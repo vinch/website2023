@@ -39,7 +39,7 @@ Ce qui m’a le plus surpris, c’est tout ce qui existe en open data chez nous.
 
 S’y ajoutent les horaires de la SNCB et du TEC, la carte des zones inondables, la météo et quelques autres.
 
-![Le même endroit vu de quatre façons : photo aérienne, contours des bâtiments, relevé laser et Living BLC](/articles/living-blc/quatre-etapes.webp) *La Grand-Place, de la donnée au résultat. Sur la photo elle est en chantier, dans Living BLC elle est dessinée comme elle sera après les travaux. Données : Service public de Wallonie, CC BY 4.0.*
+![Le même endroit vu de quatre façons : photo aérienne, contours des bâtiments, relevé laser et Living BLC](/articles/living-blc/quatre-etapes.webp) *La Grand-Place, de la donnée au résultat. Sur la photo elle est en chantier, dans Living BLC elle est dessinée comme elle sera après les travaux.*
 
 Public ne veut pas dire pratique. Le LiDAR se télécharge par province entière, soit deux fichiers de 3,7 et 4,9 Go pour le Hainaut, et le serveur ne permet pas d’en demander un morceau. Le script lit donc le fichier pendant qu’il arrive, garde le rectangle de la commune, jette le reste et raccroche dès qu’il a ce qu’il lui faut.
 
@@ -125,3 +125,5 @@ Voilà ce que je ferais :
 L’IA a écrit le code, mais elle n’aurait rien pu faire sans des années de relevés publiés gratuitement par la Région, ni sans les bénévoles d’OpenStreetMap. Merci à eux, et au [Cercle d’histoire](https://www.cheblc.org/) pour les remparts.
 
 Le résultat est sur [livingblc.be](https://livingblc.be). Si vous habitez Braine, allez voir votre maison et dites-moi ce qui cloche.
+
+*Données des images : Service public de Wallonie, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).*
