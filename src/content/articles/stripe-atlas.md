@@ -17,10 +17,9 @@ When some people (mainly friends and family) became interested in what we were b
 
 Our most serious options were to establish our business in Belgium (as most of the founders are located there) or in the USA. At this point, we applied for Stripe Atlas, without really knowing if (and when) we would be selected.
 
-So why pick the US?
--------------------
+## So why pick the US?
 
-The main advantage to establish a business in the USA is to become a global company. As our business is 100% SaaS with potential customers everywhere on the globe, that makes a lot of sense for us.
+The main advantage of establishing a business in the USA is to become a global company. As our business is 100% SaaS with potential customers everywhere on the globe, that makes a lot of sense for us.
 
 Also, if you’re really serious and ambitious about your business (as I think you should be), having an American company can be a big advantage if you want to raise money with a top US investor at some point. Investors are generally not looking for reasons to invest in your business, but for reasons not to invest in your business. For an American investor, not being an American company (and especially not a Delaware one) can be a very good reason to eliminate you without even looking at what you’re doing.
 
@@ -32,13 +31,12 @@ You also realize that you don’t really need public financial help if you don�
 
 _Can someone please explain to me why this profession still exists and why it’s useful?_
 
-Now compare all this to the $500 required by Stripe Atlas, with no questions asked, and you understand why we jumped in the Stripe Atlas train as soon as we got accepted.
+Now compare all this to the $500 required by Stripe Atlas, with no questions asked, and you understand why we jumped on the Stripe Atlas train as soon as we got accepted.
 
-![Our company is based in Delaware but we might never go there for our entire life.](/articles/stripe-atlas/our-company-is-based-in-delaware-but-we.jpg)
-*Our company is based in Delaware but we might never go there for our entire life.*
+![Our company is based in Delaware but we might never go there in our entire lives.](/articles/stripe-atlas/our-company-is-based-in-delaware-but-we.jpg)
+*Our company is based in Delaware but we might never go there in our entire lives.*
 
-What happens once you’re on the Stripe Atlas train?
----------------------------------------------------
+## What happens once you’re on the Stripe Atlas train?
 
 The entire process took about two weeks and was concluded by the reception of our [EIN](https://en.wikipedia.org/wiki/Employer_Identification_Number) at the end of December. It would have probably taken less than 10 days if we weren’t so slow to read, discuss and sign all the legal documents they handed us (it was during the holidays and we were all very busy eating and drinking).
 
@@ -50,13 +48,12 @@ _Yes, we are in 2020, no need to print/sign/scan anymore._
 
 After that, we were introduced to a lawyer on [UpCounsel](https://www.upcounsel.com) and had to pay an extra $250 for a Stripe Atlas post-incorporation package. We had to decide how many total shares our company would have, how many each founder would have, how much time we would vest, what would be the vesting cliff date and how our vesting would accelerate in case of a triggering event (like the acquisition of our company).
 
-$250 is very cheap for putting all these things on official paper. As a comparison, we were asked about €1,500 for something similar in Belgium.
+$250 is very cheap for putting all these things on official paper. As a comparison, we were asked for about €1,500 for something similar in Belgium.
 
 To be able to receive money from our investors, the last step of our process was to write convertible note contracts. A [convertible note](https://techcrunch.com/2012/04/07/convertible-note-seed-financings/) is a short-term debt that converts into equity. Investors loan money to a startup as its first round of funding and rather than get their money back with interest, they receive shares of the company after the first round of funding (typically a seed or a Series A round).
 
 We decided to go for an improved form of convertible notes called [SAFE](https://www.ycombinator.com/documents/) because they are more entrepreneur-friendly while still being as good as the old thing for the investors. We mainly had to decide what would be the valuation cap and the discount for our super early investors and that was it, we were ready to roll!
 
-Now boarding
-------------
+## Now boarding
 
 In conclusion, I would say that Stripe Atlas was a great facilitator and I recommend it to anyone without a shadow of a doubt. It was super useful to have their support while doing all these things that are very unfamiliar for us simple citizens with zero legal or financial experience. It helped us focus on our main mission which is to build [an amazing product](https://ludus.one) that people want to use and pay for.

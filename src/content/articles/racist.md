@@ -1,7 +1,7 @@
 ---
 title: "We are all racists"
 date: "2021-08-30"
-excerpt: "It's time to admit it."
+excerpt: "It’s time to admit it."
 image: "/articles/racist/cover.webp"
 language: "en"
 txId: "1Ab1eBIxMvEhu2CCWbyYbSVEI-L0q_r9wHrMDX4wg7Q"
@@ -15,4 +15,4 @@ Does that mean we are bad people? Certainly not. [This is not binary.](https://v
 
 My personal story is that I was born in Belgium to an Italian father and a Belgian mother. I know that when people see my last name, they have some assumptions about me even if they are mostly unintentional. Would I have had more opportunities in my life and my career if my full name was Vincent Bataille? I will never know, but it’s not the point. I’m a white man, I have no right to complain because the world is made to be simple for someone like me. My point was that if even someone like me can feel some discomfort from being a bit outside of the norm, imagine what people of color must endure every day.
 
-I’ll be completely honest with you: I can't tell if I’ll ever need to or want to take action against my unintentional racism. At this very moment, I really want to make a change, but in a few weeks, I may have completely forgotten to have read this book and wrote this article. I'll be back in my very comfortable white-dominated world where everything is easy for me, and where I don't really have to care about what less fortunate people have to go through. That said, I'm convinced that the fact that I've just recognized my racism was definitely the most difficult thing to accomplish, and if I was able to do that, there's no reason to think I can't do more.
+I’ll be completely honest with you: I can’t tell if I’ll ever need to or want to take action against my unintentional racism. At this very moment, I really want to make a change, but in a few weeks, I may have completely forgotten having read this book and written this article. I’ll be back in my very comfortable white-dominated world where everything is easy for me, and where I don’t really have to care about what less fortunate people have to go through. That said, I’m convinced that the fact that I’ve just recognized my racism was definitely the most difficult thing to accomplish, and if I was able to do that, there’s no reason to think I can’t do more.

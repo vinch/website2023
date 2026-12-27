@@ -11,7 +11,7 @@ At the beginning of 2015, I decided to start reading books on a regular basis an
 
 ## “How to Win Friends and Influence People” by Dale Carnegie (1936)
 
-I discovered this book by reading [an article on Joel Gascoigne’s blog](http://joel.is/50-books-that-transformed-my-business-and-my-life/) about a year ago. Joel is the CEO of [Buffer](https://buffer.com/) and I’m very interested in knowing what kind of books successful people like to read. It was his #1 pick and I definitely wanted to know how a simple book could have such an influence on his life and his business. It exactly had the same kind of impact on me when I read it and it changed for good the way I behave and interact with people.
+I discovered this book by reading [an article on Joel Gascoigne’s blog](http://joel.is/50-books-that-transformed-my-business-and-my-life/) about a year ago. Joel is the CEO of [Buffer](https://buffer.com/) and I’m very interested in knowing what kind of books successful people like to read. It was his #1 pick and I definitely wanted to know how a simple book could have such an influence on his life and his business. It had exactly the same kind of impact on me when I read it and it changed for good the way I behave and interact with people.
 
 ![How to Win Friends and Influence People](/articles/best-books-2015/how-to-win-friends-and-influence-people.webp)
 
@@ -23,25 +23,25 @@ Ed Catmull is the co-founder of [Pixar](http://www.pixar.com/) (with [John Lasse
 
 ## “Naked Statistics: Stripping the Dread from the Data” by Charles Wheelan (2013)
 
-[An article by Noah Weiss](https://medium.com/@noah_weiss/50-articles-and-books-that-will-make-you-a-great-product-manager-aad5babee2f7), VP of Product Management at [Foursquare](https://foursquare.com/), made me discover this book. It explains with well-chosen examples the most important concepts of statistics. I remember I didn’t like very much my statistics courses at the university but I think I would have loved them if I had Charles Wheelan as a professor back then. In 2016, I’ll try to read [Naked Economics](http://www.amazon.com/Naked-Economics-Undressing-Science-Revised/dp/0393337642) by the same author.
+[An article by Noah Weiss](https://medium.com/@noah_weiss/50-articles-and-books-that-will-make-you-a-great-product-manager-aad5babee2f7), VP of Product Management at [Foursquare](https://foursquare.com/), made me discover this book. It explains with well-chosen examples the most important concepts of statistics. I remember I didn’t like my statistics courses at university very much but I think I would have loved them if I had Charles Wheelan as a professor back then. In 2016, I’ll try to read [Naked Economics](http://www.amazon.com/Naked-Economics-Undressing-Science-Revised/dp/0393337642) by the same author.
 
 ![Naked Statistics: Stripping the Dread from the Data](/articles/best-books-2015/naked-statistics-stripping-the-dread.webp)
 
 ## “Quiet: The Power of Introverts in a World That Can’t Stop Talking” by Susan Cain (2012)
 
-I watched [Susan Cain’s TED talk](https://www.ted.com/talks/susan_cain_the_power_of_introverts) a few years ago and loved it so I decided to read the book as well. I’m myself an introvert and I always had a hard time to accept it because I thought it was something negative, especially in this modern world where talking louder than everyone else is seen as a great asset. Thanks to Susan Cain, I know that being an introvert is not a bad thing but can actually be a pretty good thing.
+I watched [Susan Cain’s TED talk](https://www.ted.com/talks/susan_cain_the_power_of_introverts) a few years ago and loved it so I decided to read the book as well. I’m an introvert myself and I always had a hard time accepting it because I thought it was something negative, especially in this modern world where talking louder than everyone else is seen as a great asset. Thanks to Susan Cain, I know that being an introvert is not a bad thing but can actually be a pretty good thing.
 
-![Quiet: The Power of Introverts in a World That Can't Stop Talking](/articles/best-books-2015/quiet-the-power-of-introverts-in-a-world.webp)
+![Quiet: The Power of Introverts in a World That Can’t Stop Talking](/articles/best-books-2015/quiet-the-power-of-introverts-in-a-world.webp)
 
 ## “The Innovator’s Dilemma: The Revolutionary Book That Will Change the Way You Do Business” by Clayton M. Christensen (1997)
 
-A must read for all the entrepreneurs out there. In this book, Clayton M. Christensen explains that you should invest time and money in unready disruptive technologies soon enough if you don’t want your company to die prematurely. It means that you shouldn’t always listen to your customers as they will push you to use your resources to improve the existing, and not to create new things. Remember the quote by Henry Ford with the faster horses? Even if [we are unsure Ford ever said it](https://hbr.org/2011/08/henry-ford-never-said-the-fast), this book is pretty much about that.
+A must-read for all the entrepreneurs out there. In this book, Clayton M. Christensen explains that you should invest time and money in unready disruptive technologies soon enough if you don’t want your company to die prematurely. It means that you shouldn’t always listen to your customers as they will push you to use your resources to improve the existing, and not to create new things. Remember the quote by Henry Ford with the faster horses? Even if [we are unsure Ford ever said it](https://hbr.org/2011/08/henry-ford-never-said-the-fast), this book is pretty much about that.
 
-![The Innovator's Dilemma: The Revolutionary Book That Will Change the Way You Do Business](/articles/best-books-2015/the-innovator-s-dilemma-the.webp)
+![The Innovator’s Dilemma: The Revolutionary Book That Will Change the Way You Do Business](/articles/best-books-2015/the-innovator-s-dilemma-the.webp)
 
 ## “Sapiens: A Brief History of Humankind” by Yuval Noah Harari (2014)
 
-I choose this one as the best book I read in 2015. It’s the history of humankind explained in a few hundred pages. It will make you understand the world we live in, why things are how they are now and how simple events in the past could have changed everything. This book was extremely enlightening to me and I felt more complete after reading it.
+I chose this one as the best book I read in 2015. It’s the history of humankind explained in a few hundred pages. It will make you understand the world we live in, why things are how they are now and how simple events in the past could have changed everything. This book was extremely enlightening to me and I felt more complete after reading it.
 
 ![Sapiens: A Brief History of Humankind](/articles/best-books-2015/sapiens-a-brief-history-of-humankind.webp)
 
@@ -53,7 +53,7 @@ I choose this one as the best book I read in 2015. It’s the history of humanki
 
 ## “What If?: Serious Scientific Answers to Absurd Hypothetical Questions” by Randall Munroe (2014)
 
-The funniest book I read last year. Randall Munroe is an ex-NASA engineer and the author of the famous comic [xkcd](http://xkcd.com/). In “What If?”, he tries to answer absurd questions with real science, like “_From what height would you need to drop a steak for it to be cooked when it hit the ground?_“, “_How quickly would the ocean’s drain if a circular portal 10 meters in radius leading into space was created at the bottom of Challenger Deep, the deepest spot in the ocean? How would the Earth change as the water is being drained?_” or “_What would happen if you tried to hit a baseball pitched at 90% the speed of light?_”
+The funniest book I read last year. Randall Munroe is an ex-NASA engineer and the author of the famous comic [xkcd](http://xkcd.com/). In “What If?”, he tries to answer absurd questions with real science, like “_From what height would you need to drop a steak for it to be cooked when it hit the ground?_”, “_How quickly would the oceans drain if a circular portal 10 meters in radius leading into space was created at the bottom of Challenger Deep, the deepest spot in the ocean? How would the Earth change as the water is being drained?_” or “_What would happen if you tried to hit a baseball pitched at 90% the speed of light?_”
 
 ![What If?: Serious Scientific Answers to Absurd Hypothetical Questions](/articles/best-books-2015/what-if-serious-scientific-answers-to.webp)
 

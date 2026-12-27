@@ -15,10 +15,10 @@ J’aime écrire, c’est quelque chose qui me permet de m’évader, de me rela
 
 ![Writer](/articles/ecriture/cover.webp)
 
-En tout cas, ce défi ne sera pas simple à tenir. Je devrai me dégager pas mal de temps pour le réaliser mais je pense avoir trouvé le bon moyen pour arriver à mes fins : **passer moins de temps sur Facebook**. Je ne sais pas si c’est moi qui devient vieux ou si ça a vraiment changé, mais je prends de moins en moins de plaisir à aller m’y promener.
+En tout cas, ce défi ne sera pas simple à tenir. Je devrai me dégager pas mal de temps pour le réaliser mais je pense avoir trouvé le bon moyen pour arriver à mes fins : **passer moins de temps sur Facebook**. Je ne sais pas si c’est moi qui deviens vieux ou si ça a vraiment changé, mais je prends de moins en moins de plaisir à aller m’y promener.
 
-Quand aux sujets que je vais aborder, ils seront divers, à l’image de ce qu’a toujours été ce blog : **sans véritable ligne directrice**. Toutefois, je peux vous dire à coup sûr que j’y discuterai des bouquins que je lis, des nouvelles technologies qui m’ont tapé dans l’œil, des startups que j’apprécie, de ma nouvelle vie en Catalogne et du nouveau défi professionnel qui m’attend là-bas.
+Quant aux sujets que je vais aborder, ils seront divers, à l’image de ce qu’a toujours été ce blog : **sans véritable ligne directrice**. Toutefois, je peux vous dire à coup sûr que j’y discuterai des bouquins que je lis, des nouvelles technologies qui m’ont tapé dans l’œil, des startups que j’apprécie, de ma nouvelle vie en Catalogne et du nouveau défi professionnel qui m’attend là-bas.
 
 J’ignore si j’ai encore beaucoup de lecteurs réguliers, m’étant fait très épisodique durant ces dernières années (6 articles en 2015 et 3 en 2014) mais même si ce n’est plus trop le cas, je n’abandonnerai pas l’exercice car je sens qu’il me fera le plus grand bien.
 
-D’avance bonne année et à dans quelques jours donc !
+D’avance, bonne année et à dans quelques jours donc !

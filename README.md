@@ -5,7 +5,7 @@ Le site de Vincent Battaglia, en [SvelteKit](https://svelte.dev/docs/kit) 3 et S
 ```sh
 npm install
 npm run dev     # http://localhost:5173
-npm run check   # types Svelte + TypeScript
+npm run check   # types Svelte + TypeScript, et typographie des articles
 npm run build   # site statique dans build/
 ```
 
@@ -35,6 +35,8 @@ txId: ""
 
 Le texte en Markdown.
 ```
+
+La façon d'écrire (ton, typographie, choix de mots) est dans [ECRITURE.md](ECRITURE.md). `npm run articles` vérifie ce qui peut l'être, et `npm run articles -- --fix` le corrige.
 
 Les images sont dans `static/articles/<slug>/` et s'appellent par `/articles/<slug>/….webp`, dans le texte comme dans `image`. L'adresse est complétée en `https://vinch.be/…` pour les partages et le flux RSS. `image` ne sert qu'aux partages : pour la montrer dans la page, la remettre dans le texte.
 
