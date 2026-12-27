@@ -11,7 +11,7 @@
     fr: {
       title: "Vinch, Vincent Battaglia",
       description:
-        "Vincent Battaglia, dit Vinch : entrepreneur technique et créatif. Mangeur Perdu, Ludus, Rehuman, Living BLC, Encore, Mezzaterra, Chaos Warriors.",
+        "Vincent Battaglia, dit Vinch : entrepreneur technique et créatif. Mangeur Perdu, Living BLC, Encore, Rehuman, Ludus, Mezzaterra, Chaos Warriors.",
       portrait: "Vincent Battaglia",
       cta: "Voir les projets",
       projects: "Les projets",
@@ -21,7 +21,7 @@
     en: {
       title: "Vinch, Vincent Battaglia",
       description:
-        "Vincent Battaglia, aka Vinch: technical and creative entrepreneur. Mangeur Perdu, Ludus, Rehuman, Living BLC, Encore, Mezzaterra, Chaos Warriors.",
+        "Vincent Battaglia, aka Vinch: technical and creative entrepreneur. Mangeur Perdu, Living BLC, Encore, Rehuman, Ludus, Mezzaterra, Chaos Warriors.",
       portrait: "Vincent Battaglia",
       cta: "See the projects",
       projects: "Projects",
