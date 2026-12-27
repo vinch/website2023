@@ -37,3 +37,5 @@ Le texte en Markdown.
 ```
 
 Les liens `ar://` pointent vers [Arweave](https://arweave.net), où sont stockées les images des anciens articles.
+
+Les images des nouveaux articles sont sur le site, dans `static/articles/<slug>/`, et s'appellent par `/articles/<slug>/….webp`, dans le texte comme dans `image`. L'adresse est complétée en `https://vinch.be/…` pour les partages et le flux RSS. `image` ne sert qu'aux partages : pour la montrer dans la page, la remettre dans le texte.

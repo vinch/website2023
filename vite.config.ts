@@ -27,18 +27,16 @@ const ENGLISH: { has?: object[]; missing?: object[] }[] = [
 /** Les routes Vercel du site bilingue, à placer avant celles de l'adaptateur.
  *  `redirects` : les redirections des load() prérendus (/parcours → /journey…). */
 function languageRoutes(redirects: Route[]) {
-  // Ce qu'on ne réécrit jamais : les fichiers (/_app, /fonts, /projects, /logo.svg, /rss.xml…),
+  // Ce qu'on ne réécrit jamais : les fichiers (/_app, et toute adresse qui finit par une extension),
   // les adresses déjà réécrites en /_en, et les redirections (/en/…, et celles prérendues),
   // qui doivent rediriger dans les deux langues : Vercel applique la réécriture avant elles. Une adresse inconnue est réécrite, pour tomber sur
   // la 404 anglaise ; une adresse finissant par / ne l'est qu'après la redirection de
   // l'adaptateur vers l'adresse sans /.
   const kept = [
     "_app/",
-    "fonts/",
-    "projects/",
     `${EN_SEGMENT}(?:/|$)`,
     "en(?:/|$)",
-    "[^/]+\\.\\w+$",
+    ".+\\.\\w+$",
     ...redirects.map((route) => `${route.src!.replace(/^\^?\//, "").replace(/\$$/, "")}$`),
   ];
   const page = `^/(?!${kept.join("|")})(.*[^/])$`;
