@@ -44,6 +44,8 @@ function languageRoutes(redirects: Route[]) {
     // Les anciennes adresses en /en, publiques quelques heures : une seule adresse par page.
     { src: "^/en(?:/(.*))?$", status: 308, headers: { Location: "/$1" } },
     ...redirects,
+    // Le Markdown brut des documents partagés : comme leur page, hors des moteurs de recherche.
+    { src: "^/doc/.+\\.md$", headers: { "X-Robots-Tag": "noindex" }, continue: true },
     // Réécritures, sans changer l'adresse du visiteur ; « continue » laisse les routes
     // de l'adaptateur et le système de fichiers traiter l'adresse /_en/… comme les autres.
     ...ENGLISH.flatMap((condition) => [
@@ -95,7 +97,7 @@ export default defineConfig({
       // (/article/x/y), où des chemins relatifs pointeraient au mauvais endroit.
       paths: { relative: false },
       // Les liens du site mènent aux pages françaises : on donne les anglaises au prérendu
-      // (les articles anglais viennent de entries(), dans la route article).
+      // (les articles et les documents anglais viennent de entries(), dans leur route).
       prerender: { entries: ["*", EN, `${EN}/journey`, `${EN}/blog`, `${EN}/404`] },
     }),
   ],

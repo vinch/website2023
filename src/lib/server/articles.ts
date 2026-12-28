@@ -1,4 +1,4 @@
-import { Marked } from "marked";
+import { renderMarkdown, slugOf, splitFrontMatter } from "#lib/server/markdown.ts";
 
 export type ArticleMeta = {
   slug: string;
@@ -22,14 +22,10 @@ const files = import.meta.glob<string>("/src/content/articles/*.md", {
 });
 
 function parse(path: string, raw: string): Article {
-  const slug = path.split("/").pop()!.replace(/\.md$/, "");
-  const match = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
-  if (!match) throw new Error(`${path} : front matter manquant`);
-  const meta: Record<string, string> = {};
-  for (const line of match[1].split("\n")) {
-    const i = line.indexOf(":");
-    meta[line.slice(0, i).trim()] = JSON.parse(line.slice(i + 1).trim());
-  }
+  const slug = slugOf(path);
+  const parts = splitFrontMatter(raw);
+  if (!parts) throw new Error(`${path} : front matter manquant`);
+  const { meta, content } = parts;
   if (!meta.title || !/^\d{4}-\d{2}-\d{2}$/.test(meta.date ?? "")) {
     throw new Error(`${path} : titre ou date invalide`);
   }
@@ -41,7 +37,7 @@ function parse(path: string, raw: string): Article {
     image: meta.image ?? "",
     language: meta.language ?? "fr",
     txId: meta.txId ?? "",
-    content: match[2].trim(),
+    content,
   };
 }
 
@@ -57,36 +53,6 @@ export function getArticle(slug: string): Article | undefined {
   return articles.find((a) => a.slug === slug);
 }
 
-const escapeAttr = (text: string) =>
-  text.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
-
-const markdown = new Marked({
-  renderer: {
-    // Tous les liens des articles s'ouvrent comme des liens externes.
-    link({ href, tokens }) {
-      return `<a href="${href}" rel="external">${this.parser.parseInline(tokens)}</a>`;
-    },
-    // Un paragraphe qui ne contient qu'une image, suivie ou non d'une légende
-    // en italique, devient une figure.
-    paragraph({ tokens }) {
-      const parts = tokens.filter((t) => !(t.type === "text" && !t.raw.trim()));
-      const [image, caption] = parts;
-      if (
-        image?.type === "image" &&
-        (parts.length === 1 || (parts.length === 2 && caption.type === "em"))
-      ) {
-        const img = `<img src="${escapeAttr(image.href)}" alt="${escapeAttr(image.text)}" loading="lazy">`;
-        const figcaption =
-          caption && "tokens" in caption && caption.tokens
-            ? `<figcaption>${this.parser.parseInline(caption.tokens)}</figcaption>`
-            : "";
-        return `<figure class="figure">${img}${figcaption}</figure>\n`;
-      }
-      return `<p>${this.parser.parseInline(tokens)}</p>\n`;
-    },
-  },
-});
-
 const YOUTUBE_LINE =
   /\nhttps:\/\/www\.youtube\.com\/watch\?v=([a-zA-Z0-9_-]+)\n/g;
 
@@ -101,5 +67,5 @@ export function renderArticle(article: Article, { embeds = true } = {}): string 
   const source = embeds
     ? article.content.replace(YOUTUBE_LINE, videoHtml(article.language))
     : article.content;
-  return markdown.parse(source, { async: false });
+  return renderMarkdown(source);
 }
