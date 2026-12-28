@@ -209,7 +209,7 @@
   <ol class="stops">
     {#each stops as stop, i (i)}
       {#if stop.flight}
-        {@const { from, to } = stop.flight}
+        {const { from, to } = $derived(stop.flight)}
         <li class="stop stop--flight">
           <span class="stop__year">{stop.flight.year}</span>
           <span class="stop__track" aria-hidden="true">
@@ -257,15 +257,17 @@
         </li>
       {/if}
       <li
-        class="stop stop--{stop.line}"
-        class:stop--first={i === 0}
-        class:stop--last={i === stops.length - 1}
+        class={[
+          "stop",
+          `stop--${stop.line}`,
+          { "stop--first": i === 0, "stop--last": i === stops.length - 1 },
+        ]}
       >
         <span class="stop__year">{tr(stop.year, lang)}</span>
         <span class="stop__track" aria-hidden="true">
           <span class="rail rail--code"></span>
           {#if foodStart !== -1 && i >= foodStart}
-            <span class="rail rail--food" class:rail--start={i === foodStart}></span>
+            <span class={["rail rail--food", { "rail--start": i === foodStart }]}></span>
           {/if}
           <span class="dot"></span>
         </span>

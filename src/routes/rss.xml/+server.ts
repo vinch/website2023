@@ -1,9 +1,10 @@
+import type { PrerenderOption } from "@sveltejs/kit";
 import { SITE_URL } from "#lib/format.ts";
 import { getArticle, listArticles, renderArticle } from "#lib/server/articles.ts";
 
 const ITEMS_NUMBER = 20;
 
-export const prerender = true;
+export const prerender: PrerenderOption = true;
 
 const cdata = (text: string) => `<![CDATA[${text.replaceAll("]]>", "]]]]><![CDATA[>")}]]>`;
 const escape = (text: string) =>
@@ -12,7 +13,7 @@ const escape = (text: string) =>
 /** Les images et les liens du site (`/articles/…`) en adresses complètes : le flux est lu ailleurs. */
 const absoluteUrls = (html: string) => html.replace(/ (src|href)="\/(?!\/)/g, ` $1="${SITE_URL}/`);
 
-export function GET() {
+export function GET(): Response {
   const items = listArticles()
     .slice(0, ITEMS_NUMBER)
     .map((meta) => {
