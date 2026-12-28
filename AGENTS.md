@@ -18,6 +18,10 @@ Le fonctionnement (langues, thème, format des articles) est dans `README.md`.
 - `npm run articles -- --fix` corrige la typographie. Le reste de la charte se relit à la main, avec la liste « Avant de publier ».
 - Dans un texte écrit par Vincent, corriger les fautes sans réécrire ses phrases.
 
+## Partager un document
+
+Un fichier `.md` dans `src/content/documents/` devient `/doc/<nom>`, listé nulle part (voir `README.md`). Ne pas le corriger ni le réécrire. Relire qu'il ne contient rien de privé : le dépôt est public.
+
 ## Langues
 
 Interface en français et en anglais : chaque texte existe dans les deux. Commentaires, commits et PR en français.
