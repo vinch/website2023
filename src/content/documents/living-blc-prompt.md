@@ -16,7 +16,7 @@ Le résultat doit provoquer un effet « wow ».
 
 **Real geography. Real buildings. Simulated life.**
 
-Nom de travail : **Living Braine**.
+Nom de travail : **Living BLC**.
 
 ## 2. Ta mission en tant qu'agent
 
@@ -162,7 +162,7 @@ Application locale d'abord, puis application statique avec assets sur stockage o
 Structure indicative, à simplifier si pertinent :
 
 ```text
-living-braine/
+living-blc/
   apps/web/
   packages/
     renderer/
@@ -296,7 +296,7 @@ Références : Living Utrecht, Cities: Skylines, SimCity, maquettes architectura
 
 Plein écran, aucune landing page au lancement. Arriver directement au-dessus de Braine-le-Comte.
 
-- En haut à gauche : Living Braine, date, heure, éventuellement météo.
+- En haut à gauche : Living BLC, date, heure, éventuellement météo.
 - En haut à droite : recherche, couches, lieux remarquables, jour/nuit, simulation, réglages graphiques et crédits.
 - En bas à droite : boussole, reset caméra, nord et navigation.
 - En bas à gauche : attribution, statut de simulation, performances en debug.
@@ -352,7 +352,7 @@ Manifest : limites géographiques, fichiers, versions, tailles, niveaux de déta
 
 ## 29. Un moteur générique, pas un projet jetable
 
-Living Braine doit pouvoir devenir le premier projet d'une famille : Living Mons, Nivelles, Namur, Waterloo, Charleroi, Liège. Séparer configurations locales et moteur.
+Living BLC doit pouvoir devenir le premier projet d'une famille : Living Mons, Nivelles, Namur, Waterloo, Charleroi, Liège. Séparer configurations locales et moteur.
 
 ```json
 {
