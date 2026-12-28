@@ -88,7 +88,7 @@
       {/if}
     </header>
 
-    <div class="prose prose--first" class:prose--dropcap={data.dropCap} lang={article.language} bind:this={body}>
+    <div class={["prose prose--first", { "prose--dropcap": data.dropCap }]} lang={article.language} bind:this={body}>
       {@html data.html}
     </div>
 
