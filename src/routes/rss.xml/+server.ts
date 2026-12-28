@@ -1,9 +1,10 @@
+import type { PrerenderOption } from "@sveltejs/kit";
 import { SITE_URL } from "#lib/format.ts";
 import { getArticle, listArticles, renderArticle } from "#lib/server/articles.ts";
 
 const ITEMS_NUMBER = 20;
 
-export const prerender = true;
+export const prerender: PrerenderOption = true;
 
 const cdata = (text: string) => `<![CDATA[${text.replaceAll("]]>", "]]]]><![CDATA[>")}]]>`;
 const escape = (text: string) =>
