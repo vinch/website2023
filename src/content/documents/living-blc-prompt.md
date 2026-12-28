@@ -1,4 +1,4 @@
-# Living Braine — An open-data-powered living 3D city
+# Living BLC — An open-data-powered living 3D city
 
 ## 1. Mission
 
