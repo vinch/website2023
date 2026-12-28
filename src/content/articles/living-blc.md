@@ -17,7 +17,7 @@ La réponse longue est un peu plus intéressante.
 
 ## Un prompt qui attendait son heure
 
-L’idée vient de [Living Utrecht](https://living.aprxi.com/), qui fait la même chose pour la ville d’Utrecht. J’avais un prompt prêt depuis des semaines, un document de près de 500 lignes qui décrivait ce que je voulais pour ma commune. J’avais essayé avec la version précédente de Claude et ce n’était pas incroyable.
+L’idée vient de [Living Utrecht](https://living.aprxi.com/), qui fait la même chose pour la ville d’Utrecht. J’avais un prompt prêt depuis des semaines, [un document de près de 500 lignes](/doc/living-blc-prompt) qui décrivait ce que je voulais pour ma commune. J’avais essayé avec la version précédente de Claude et ce n’était pas incroyable.
 
 Claude Opus 5.6 est sorti le 21 décembre. Le lendemain matin, j’ai redonné le même document dans un dépôt vide. L’historique du projet raconte la suite :
 

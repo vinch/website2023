@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from "$app/state";
+  import LangPill from "#lib/LangPill.svelte";
   import { SITE_URL, formatDate, plainTitle } from "#lib/format.ts";
-  import { LANGUAGE_NAMES } from "#lib/i18n.ts";
   import { currentLang } from "#lib/lang.svelte.ts";
 
   let { data } = $props();
@@ -76,11 +76,7 @@
       <a class="back" href="/blog"><span aria-hidden="true">←</span> {t.back}</a>
       <p class="meta">
         <time datetime={article.date}>{formatDate(article.date, lang)}</time>
-        <span class="lang-pill" title={LANGUAGE_NAMES[article.language]}
-          ><span aria-hidden="true">{article.language.toUpperCase()}</span><span class="visually-hidden"
-            >{LANGUAGE_NAMES[article.language]}</span
-          ></span
-        >
+        <LangPill language={article.language} />
       </p>
       <h1 lang={article.language}>{@html article.title}</h1>
       {#if article.excerpt}
