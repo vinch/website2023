@@ -12,7 +12,7 @@ const escape = (text: string) =>
 /** Les images et les liens du site (`/articles/…`) en adresses complètes : le flux est lu ailleurs. */
 const absoluteUrls = (html: string) => html.replace(/ (src|href)="\/(?!\/)/g, ` $1="${SITE_URL}/`);
 
-export function GET() {
+export function GET(): Response {
   const items = listArticles()
     .slice(0, ITEMS_NUMBER)
     .map((meta) => {

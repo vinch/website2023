@@ -1,6 +1,7 @@
 import { error } from "@sveltejs/kit";
 import { EN_SEGMENT } from "#lib/i18n.ts";
 import { getArticle, listArticles, renderArticle } from "#lib/server/articles.ts";
+import type { EntryGenerator, PageServerLoadEvent } from "./$types";
 
 // La lettrine occupe deux lignes : sous ~120 caractères, le premier paragraphe
 // tient sur une ligne ou presque et la lettrine pend dans le vide.
@@ -14,11 +15,11 @@ function hasDropCap(html: string): boolean {
 }
 
 // Chaque article est prérendu dans les deux interfaces : /article/x et /_en/article/x (adresse interne, voir i18n.ts).
-export function entries() {
+export function entries(): ReturnType<EntryGenerator> {
   return listArticles().flatMap(({ slug }) => [{ slug }, { slug, lang: EN_SEGMENT }]);
 }
 
-export function load({ params }) {
+export function load({ params }: PageServerLoadEvent) {
   const found = getArticle(params.slug);
   if (!found) error(404, "Article introuvable");
   const { content: _content, ...article } = found;
